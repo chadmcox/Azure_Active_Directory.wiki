@@ -1,6 +1,6 @@
 # Here are some of my quick and easy PowerShell cmdlets for Azure AD Service Principals
 
-_All cmdlets will require azureadpreview module version 2.0.2.27_
+_All cmdlets will require azureadpreview module at least version 2.0.2.27_
 
 ## Get a list of Azure AD service principals or applications without owners
 `Get-AzureADServicePrincipal -all $true -PipelineVariable aadsp | where -filterscript {!(get-azureadserviceprincipalowner -objectid $aadsp.objectid)} | `
