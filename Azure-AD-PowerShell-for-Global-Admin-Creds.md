@@ -1,4 +1,4 @@
-## List consented Applications by Global Admins
+## List consented Applications performed by Global Admins
 
 `Get-AzureADDirectoryRole -PipelineVariable role | `
     where RoleTemplateId -eq '62e90394-69f5-4237-9190-012177145e10' | `
