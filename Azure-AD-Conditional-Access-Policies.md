@@ -221,7 +221,7 @@
 ### All Users - Require MFA Device Join/Registration
 * Users
   * Include: All Users
-  * Exclude: Breakglass, _Exclusion Group_, Directory Role (Directory Sync Accounts)
+  * Exclude: Breakglass, _Exclusion Group_
 * Cloud Apps or Actions
   * Select what this policy applies to: User Actions
   * Register or join devices
@@ -234,7 +234,7 @@
 ### All Users - Block Legacy Authentication
 * Users
   * Include: All Users
-  * Exclude: Breakglass, _Exclusion Group_, Directory Role (Directory Sync Accounts)
+  * Exclude: Breakglass, _Exclusion Group_
 * Cloud Apps or Actions
   * Select what this policy applies to: Cloud Apps
   * Include: All Cloud Apps
@@ -248,7 +248,7 @@
 ### All Users - Require MFA for Microsoft Azure Management
 * Users
   * Include: All Users
-  * Exclude: Breakglass, _Exclusion Group_, Directory Role (Directory Sync Accounts)
+  * Exclude: Breakglass, _Exclusion Group_
 * Cloud Apps or Actions
   * Select what this policy applies to: Cloud Apps
   * Include: Microsoft Azure Management
