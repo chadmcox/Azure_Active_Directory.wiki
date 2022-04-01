@@ -86,8 +86,42 @@
   * Block Access
 
 ### Privileged Role Members - User Risk Block All Cloud Apps (low,medium,high)
+* Users
+  * Include: Directory Roles (Privileged Roles)
+  * Exclude: Breakglass, _Exclusion Group_
+* Cloud Apps or Actions
+  * Select what this policy applies to: Cloud apps
+  * Include: All Cloud Apps
+  * Exclude: None
+* Conditions
+  * User risk: High, Medium, Low
+* Grant
+  * Block Access
+
 ### Privileged Role Members - Sign-in Risk Block Security Information Registration (low,medium,high)
+* Users
+  * Include: Directory Roles (Privileged Roles)
+  * Exclude: Breakglass, _Exclusion Group_
+* Cloud Apps or Actions
+  * Select what this policy applies to: User Actions
+  * Register security information
+* Conditions
+  * Sign-in risk: High, Medium, Low
+* Grant
+  * Block Access
+
 ### Directory Sync Account - Block Non Trusted Networks
+* Users
+  * Include: Directory Role - Directory Sync Account
+  * Exclude: Breakglass, _Exclusion Group_
+* Cloud Apps or Actions
+  * Select what this policy applies to: User Actions
+  * Register security information
+* Conditions
+  * Sign-in risk: High, Medium, Low
+* Grant
+  * Block Access
+
 ### Directory Sync Account - Sign-in Risk Block All Cloud Apps (low,medium,high)
 
 ## All Users
