@@ -14,6 +14,7 @@
 ## Guest
 ### Guest - Block Microsoft Azure Management
 ### Guest - Limit Session to 8 hours
+### Guest - Terms of use
 
 ## Directory Roles
 ### Privileged Role Members - Always require MFA
