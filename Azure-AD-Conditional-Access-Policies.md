@@ -12,6 +12,7 @@
 
 # Recommended Policies
 ## Guest
+
 ### Guest - Block Microsoft Azure Management
 * Users
   * Include: All guest and external users
@@ -23,9 +24,24 @@
 * Conditions
 * Grant
   * Block Access
+
 ### Guest - Terms of use and Limit Session to 8 hours
+* Users
+  * Include: All guest and external users
+  * Exclude: Breakglass, _Exclusion Group_
+* Cloud Apps or Actions
+  * Select what this policy applies to: Cloud apps
+  * Include: All Cloud Apps
+  * Exclude: None
+* Conditions
+* Grant
+  * Grant Access
+  * _Terms of Use Created_
+* Session
+  * Sign-in frequency: 8 Hours
 
 ## Directory Roles
+
 ### Privileged Role Members - Always require MFA
 ### Privileged Role Members - Limit Session to 8 hours
 ### Privileged Role Members - Sign-in Risk Block All Cloud Apps (low,medium,high)
