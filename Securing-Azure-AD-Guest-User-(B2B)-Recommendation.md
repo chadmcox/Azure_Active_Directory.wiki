@@ -27,3 +27,4 @@
 * Email one-time passcode: Yes
 
 ## External Identities | Cross-tenant access settings
+No Guidance Yet
