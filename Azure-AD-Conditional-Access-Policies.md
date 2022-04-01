@@ -236,13 +236,27 @@
   * Include: All Users
   * Exclude: Breakglass, _Exclusion Group_, Directory Role (Directory Sync Accounts)
 * Cloud Apps or Actions
-  * Select what this policy applies to: User Actions
-  * Register or join devices
+  * Select what this policy applies to: Cloud Apps
+  * Include: All Cloud Apps
 * Conditions
+  * Client apps
+  * Exchange ActiveSync clients
+  * Other clients
 * Grant
   * Block Access
 
 ### All Users - Require MFA for Microsoft Azure Management
+* Users
+  * Include: All Users
+  * Exclude: Breakglass, _Exclusion Group_, Directory Role (Directory Sync Accounts)
+* Cloud Apps or Actions
+  * Select what this policy applies to: Cloud Apps
+  * Include: Microsoft Azure Management
+* Conditions
+* Grant
+  * Grant Access
+  * Require Multi-Factor Authentication
+  * Require all the selected controls
 
 ## Workload Identities
 ### Workload Identities - Block Non Trusted Networks
