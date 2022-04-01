@@ -276,7 +276,6 @@
 * Name: Blocked IP Addresses
 * Upload list of IP's from here: [tor-exit-nodes.lst](https://raw.githubusercontent.com/SecOps-Institute/Tor-IP-Addresses/master/tor-exit-nodes.lst)
 * **Do not select** mark as trusted location
-
 * Create Conditional Access Policy:
 * Users
   * Include: All Users
@@ -294,8 +293,7 @@
 * Name: Block Countries
 * Select Determine location by IP addresses (IPv4 Only)
 * Select the Countries where signins should not be coming from.
-* Use the following KQL to validate
-
+* Use the following KQL to validate (click here)
 * Create Conditional Access Policy:
 * Users
   * Include: All Users
