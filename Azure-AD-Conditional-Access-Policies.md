@@ -41,10 +41,50 @@
   * Sign-in frequency: 8 Hours
 
 ## Directory Roles
+### My list of "Privileged Roles" for these policies
+* Global Administrator
+* Privileged Role Administrator
+* Security Administrator
+* Application Administrator
+* Privileged Authentication Administrator
+* Cloud Application Administrator
+* Conditional Access Administrator
+* Authentication Administrator
+* Hybrid Identity Administrator
+* Password Administrator
+* User Administrator
+* Exchange Administrator
+* SharePoint Administrator
 
-### Privileged Role Members - Always require MFA
-### Privileged Role Members - Limit Session to 8 hours
+### Privileged Role Members - Always require MFA and Limit Session
+* Users
+  * Include: Directory Roles (Privileged Roles)
+  * Exclude: Breakglass, _Exclusion Group_
+* Cloud Apps or Actions
+  * Select what this policy applies to: Cloud apps
+  * Include: All Cloud Apps
+  * Exclude: None
+* Conditions
+* Grant
+  * Grant Access
+  * Require Multi-Factor Authentication
+  * Require all the selected controls
+* Session
+  * Sign-in frequency 2 Hours
+
 ### Privileged Role Members - Sign-in Risk Block All Cloud Apps (low,medium,high)
+* Users
+  * Include: Directory Roles (Privileged Roles)
+  * Exclude: Breakglass, _Exclusion Group_
+* Cloud Apps or Actions
+  * Select what this policy applies to: Cloud apps
+  * Include: All Cloud Apps
+  * Exclude: None
+* Conditions
+  * Sign-in risk: High, Medium, Low
+* Grant
+  * Block Access
+
 ### Privileged Role Members - User Risk Block All Cloud Apps (low,medium,high)
 ### Privileged Role Members - Sign-in Risk Block Security Information Registration (low,medium,high)
 ### Directory Sync Account - Block Non Trusted Networks
