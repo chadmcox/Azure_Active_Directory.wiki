@@ -214,12 +214,34 @@
   * Select what this policy applies to: User Actions
   * Register security information
 * Conditions
-  * Sign-in risk: Medium, Low
+  * Sign-in risk: Medium, High
 * Grant
   * Block Access
 
 ### All Users - Require MFA Device Join/Registration
+* Users
+  * Include: All Users
+  * Exclude: Breakglass, _Exclusion Group_, Directory Role (Directory Sync Accounts)
+* Cloud Apps or Actions
+  * Select what this policy applies to: User Actions
+  * Register or join devices
+* Conditions
+* Grant
+  * Grant Access
+  * Require Multi-Factor Authentication
+  * Require all the selected controls
+
 ### All Users - Block Legacy Authentication
+* Users
+  * Include: All Users
+  * Exclude: Breakglass, _Exclusion Group_, Directory Role (Directory Sync Accounts)
+* Cloud Apps or Actions
+  * Select what this policy applies to: User Actions
+  * Register or join devices
+* Conditions
+* Grant
+  * Block Access
+
 ### All Users - Require MFA for Microsoft Azure Management
 
 ## Workload Identities
