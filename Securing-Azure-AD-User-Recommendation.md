@@ -21,5 +21,5 @@
 
 [Enable combined security information registration in Azure Active Directory](https://docs.microsoft.com/en-us/azure/active-directory/authentication/howto-registration-mfa-sspr-combined)
 
-#User Maintenance
+# User Maintenance
 
