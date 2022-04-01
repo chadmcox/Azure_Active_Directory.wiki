@@ -112,17 +112,31 @@
 
 ### Directory Sync Account - Block Non Trusted Networks
 * Users
-  * Include: Directory Role - Directory Sync Account
+  * Include: Directory Role (Directory Sync Account)
   * Exclude: Breakglass, _Exclusion Group_
 * Cloud Apps or Actions
-  * Select what this policy applies to: User Actions
-  * Register security information
+  * Select what this policy applies to: Cloud apps
+  * Include: All Cloud Apps
+  * Exclude: None
 * Conditions
-  * Sign-in risk: High, Medium, Low
+  * Locations: 
+  * Include: All Locations
+  * Excludes: All trusted location
 * Grant
   * Block Access
 
 ### Directory Sync Account - Sign-in Risk Block All Cloud Apps (low,medium,high)
+* Users
+  * Include: Directory Roles (Directory Sync Account)
+  * Exclude: Breakglass, _Exclusion Group_
+* Cloud Apps or Actions
+  * Select what this policy applies to: Cloud apps
+  * Include: All Cloud Apps
+  * Exclude: None
+* Conditions
+  * Sign-in risk: High, Medium, Low
+* Grant
+  * Block Access
 
 ## All Users
 ### All Users - Require MFA for All Cloud Apps
