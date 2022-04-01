@@ -3,8 +3,8 @@
 * There is no way of Blocking Office 365, but allowing Teams.  It reliese on other services.
 * When Blocking Access to All Cloud Apps Always Exclude BeakGlass Accounts
 * When requiring MFA for All Users, All Cloud Apps (including using locations) remember
-* * To exclude Breakglass
-* * It will probably break logic apps, avm, windows 365, linux/windows virtual maching auth, sql integrated auth
+  * To exclude Breakglass
+  * It will probably break logic apps, avm, windows 365, linux/windows virtual maching auth, sql integrated auth
 * All Cloud App blocks can do things like blocking intune or license registration
 
 # Recommended Policies
