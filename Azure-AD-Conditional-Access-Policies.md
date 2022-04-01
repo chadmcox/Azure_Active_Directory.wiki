@@ -38,3 +38,7 @@
 ## Workload Identities
 ### Workload Identities - Block Non Trusted Networks
 ### Workload Identities - Service Principal Risk Block All Cloud Apps
+
+## Other Recommended Policies
+## All Users - Block Tor Exit Nodes
+## All Users - Block Countries with No Users
