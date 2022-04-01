@@ -13,8 +13,17 @@
 # Recommended Policies
 ## Guest
 ### Guest - Block Microsoft Azure Management
-### Guest - Limit Session to 8 hours
-### Guest - Terms of use
+* Users
+  * Include: All guest and external users
+  * Exclude: Breakglass, _Exclusion Group_
+* Cloud Apps or Actions
+  * Select what this policy applies to: Cloud apps
+  * Include: Microsoft Azure Management
+  * Exclude: None
+* Conditions
+* Grant
+  * Block Access
+### Guest - Terms of use and Limit Session to 8 hours
 
 ## Directory Roles
 ### Privileged Role Members - Always require MFA
