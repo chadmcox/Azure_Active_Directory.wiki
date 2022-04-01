@@ -260,6 +260,20 @@
 
 ## Workload Identities
 ### Workload Identities - Block Non Trusted Networks
+* Users
+  * What does this plicy apply to: Workload identities
+  * Include: All owned service principals
+  * Exclude: NA
+* Cloud Apps or Actions
+  * Select what this policy applies to: Cloud Apps
+  * Include: All cloud apps
+* Conditions
+  * Locations
+  * Include: Any locations
+  * Exclude: All trusted locations
+* Grant
+  * Block Access
+
 ### Workload Identities - Service Principal Risk Block All Cloud Apps
 
 ## Other Recommended Policies
