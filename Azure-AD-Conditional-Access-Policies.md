@@ -140,8 +140,35 @@
 
 ## All Users
 ### All Users - Require MFA for All Cloud Apps
+* Users
+  * Include: Directory Roles (Privileged Roles)
+  * Exclude: Breakglass, _Exclusion Group_
+* Cloud Apps or Actions
+  * Select what this policy applies to: Cloud apps
+  * Include: All Cloud Apps
+  * Exclude: None
+* Conditions
+* Grant
+  * Grant Access
+  * Require Multi-Factor Authentication
+  * Require all the selected controls
+
 ### All Users - Require Compliant Device for All Cloud Apps
+* Users
+  * Include: Directory Roles (Privileged Roles)
+  * Exclude: Breakglass, _Exclusion Group_
+* Cloud Apps or Actions
+  * Select what this policy applies to: Cloud apps
+  * Include: All Cloud Apps
+  * Exclude: None
+* Conditions
+* Grant
+  * Grant Access
+  * Require Multi-Factor Authentication
+  * Require all the selected controls
+
 ### All Users - Sign-in Risk Block All Cloud Apps (high)
+
 ### All Users - User Risk Block All Cloud Apps (high)
 ### All Users - Sign-in Risk Block Microsoft Azure Management (low,medium,high)
 ### All Users - Sign-in Risk Block Security Information Registration (medium,high)
