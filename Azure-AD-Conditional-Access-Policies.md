@@ -141,7 +141,7 @@
 ## All Users
 ### All Users - Require MFA for All Cloud Apps
 * Users
-  * Include: Directory Roles (Privileged Roles)
+  * Include: All Users
   * Exclude: Breakglass, _Exclusion Group_, Directory Role (Directory Sync Accounts)
 * Cloud Apps or Actions
   * Select what this policy applies to: Cloud apps
@@ -155,7 +155,7 @@
 
 ### All Users - Require Compliant Device for All Cloud Apps
 * Users
-  * Include: Directory Roles (Privileged Roles)
+  * Include: All Users
   * Exclude: Breakglass, _Exclusion Group_, Directory Role (Directory Sync Accounts)
 * Cloud Apps or Actions
   * Select what this policy applies to: Cloud apps
@@ -168,10 +168,56 @@
   * Require all the selected controls
 
 ### All Users - Sign-in Risk Block All Cloud Apps (high)
+* Users
+  * Include: All Users
+  * Exclude: Breakglass, _Exclusion Group_
+* Cloud Apps or Actions
+  * Select what this policy applies to: Cloud apps
+  * Include: All Cloud Apps
+  * Exclude: None
+* Conditions
+  * Sign-in risk: High
+* Grant
+  * Block Access
 
 ### All Users - User Risk Block All Cloud Apps (high)
+* Users
+  * Include: All Users
+  * Exclude: Breakglass, _Exclusion Group_
+* Cloud Apps or Actions
+  * Select what this policy applies to: Cloud apps
+  * Include: All Cloud Apps
+  * Exclude: None
+* Conditions
+  * User risk: High
+* Grant
+  * Block Access
+
 ### All Users - Sign-in Risk Block Microsoft Azure Management (low,medium,high)
+* Users
+  * Include: All Users
+  * Exclude: Breakglass, _Exclusion Group_
+* Cloud Apps or Actions
+  * Select what this policy applies to: Cloud apps
+  * Include: Microsoft Azure Management
+  * Exclude: None
+* Conditions
+  * Sign-in risk: high, medium, low
+* Grant
+  * Block Access
+
 ### All Users - Sign-in Risk Block Security Information Registration (medium,high)
+* Users
+  * Include: All Users
+  * Exclude: Breakglass, _Exclusion Group_
+* Cloud Apps or Actions
+  * Select what this policy applies to: User Actions
+  * Register security information
+* Conditions
+  * Sign-in risk: Medium, Low
+* Grant
+  * Block Access
+
 ### All Users - Require MFA Device Join/Registration
 ### All Users - Block Legacy Authentication
 ### All Users - Require MFA for Microsoft Azure Management
