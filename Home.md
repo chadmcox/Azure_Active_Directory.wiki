@@ -1,3 +1,13 @@
+## My Recommended Azure AD Configuration
+* [Azure AD User](https://github.com/chadmcox/Azure_Active_Directory/wiki/Azure-AD-User)
+* [Azure AD Guest User (B2B)](https://github.com/chadmcox/Azure_Active_Directory/wiki/Azure-AD-Guest-User-(B2B))
+* [Azure AD Groups](https://github.com/chadmcox/Azure_Active_Directory/wiki/Azure-AD-Groups)
+* [Azure AD Conditional Access Policies](https://github.com/chadmcox/Azure_Active_Directory/wiki/Azure-AD-Conditional-Access-Policies)
+* [Azure AD Identity Protection](https://github.com/chadmcox/Azure_Active_Directory/wiki/Azure-AD-Identity-Protection)
+* [Azure AD Multi Factor Authentication](https://github.com/chadmcox/Azure_Active_Directory/wiki/Azure-AD-Multi-Factor-Authentication)
+* [Azure AD Self Service Password Reset](https://github.com/chadmcox/Azure_Active_Directory/wiki/Azure-AD-Self-Service-Password-Reset)
+
+
 ## Must Reads
 * [DEV-0537 criminal actor targeting organizations for data exfiltration and destruction](https://www.microsoft.com/security/blog/2022/03/22/dev-0537-criminal-actor-targeting-organizations-for-data-exfiltration-and-destruction/)
 * [Detecting Abuse of Authentication Mechanism](https://media.defense.gov/2020/Dec/17/2002554125/-1/-1/0/AUTHENTICATION_MECHANISMS_CSA_U_OO_198854_20.PDF)
