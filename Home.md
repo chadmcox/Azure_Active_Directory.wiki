@@ -19,3 +19,4 @@
 * [Office 365 Blog - EVERYTHING ABOUT MICROSOFT 365 SECURITY](https://o365blog.com/)
 
 ## Useful Articles
+[Create a resilient access control management strategy with Azure Active Directory](https://docs.microsoft.com/en-us/azure/active-directory/authentication/concept-resilient-controls)
