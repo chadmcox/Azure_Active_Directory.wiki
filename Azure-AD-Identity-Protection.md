@@ -9,9 +9,11 @@
 
 ## Identity Protection User risk policy
 * Conditional Access Policy is created, Leave this OFF
+* [Reference Azure AD Conditional Access Link](https://github.com/chadmcox/Azure_Active_Directory/wiki/Azure-AD-Conditional-Access-Policies)
 
 ## Identity Protection Sign-in risk policy
 * Conditional Access Policy is created, Leave this OFF
+* [Reference Azure AD Conditional Access Link](https://github.com/chadmcox/Azure_Active_Directory/wiki/Azure-AD-Conditional-Access-Policies)
 
 ## Identity Protection MFA registration policy
 * Assignments
