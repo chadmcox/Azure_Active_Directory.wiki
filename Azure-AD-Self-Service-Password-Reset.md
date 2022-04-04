@@ -41,6 +41,7 @@ Navigate Users / User Settings / User Features
 # EnforceCloudPasswordPolicyForPasswordSyncedUsers
 [EnforceCloudPasswordPolicyForPasswordSyncedUsers](https://docs.microsoft.com/en-us/azure/active-directory/hybrid/how-to-connect-password-hash-synchronization#enforcecloudpasswordpolicyforpasswordsyncedusers)
 * Make sure to run this to allow Azure AD Password policy to take place.  Will need to make sure the password policy matches the on premise policy. This setting is to make sure users will get expired password prompts in Azure AD.
+
 `Set-MsolDirSyncFeature -Feature EnforceCloudPasswordPolicyForPasswordSyncedUsers`
 
 _Once enabled, Azure AD does not go to each synchronized user to remove the DisablePasswordExpiration value from the PasswordPolicies attribute. Instead, the DisablePasswordExpiration value is removed from PasswordPolicies during the next password hash sync for each user, upon their next password change in on-premises AD._
@@ -59,9 +60,12 @@ _Once enabled, Azure AD does not go to each synchronized user to remove the Disa
 
 # ForcePasswordChangeOnLogOn
 * Need to make sure for new users the user gets prompted to change at first use in the cloud
+
 `Set-ADSyncAADCompanyFeature -ForcePasswordChangeOnLogOn $true`
 
 _Forcing a user to change their password on next logon requires a password change at the same time. Azure AD Connect will not pick up the force password change flag by itself; it is supplemental to the detected password change that occurs during password hash sync._
+
+Also, creds migrated from one domain to another using ADMT usually get flagged, I recommend stoping the aadconnect during migrations and making sure the migrated account is correct.
 
 # EnforceChangePasswordPolicy
 
