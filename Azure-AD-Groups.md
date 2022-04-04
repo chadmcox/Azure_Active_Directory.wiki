@@ -2,7 +2,7 @@
 
 ## Group General Settings
 
-[(Click Here General Settings Blade)](https://portal.azure.com/#blade/Microsoft_AAD_IAM/GroupsManagementMenuBlade/General)
+[(Click Here to open General Settings Blade)](https://portal.azure.com/#blade/Microsoft_AAD_IAM/GroupsManagementMenuBlade/General)
 
 ### Self Service Group Management
 * Owners can manage group membership requests in the Access Panel: Recommended Yes
@@ -18,7 +18,7 @@
 
 ## Group Expiration Settings
 
-[Click Here Group Expiration Settings](https://portal.azure.com/#blade/Microsoft_AAD_IAM/GroupsManagementMenuBlade/Lifecycle)
+[Click Here to open Group Expiration Settings](https://portal.azure.com/#blade/Microsoft_AAD_IAM/GroupsManagementMenuBlade/Lifecycle)
 
 * Group lifetime (in days) : Recommended 365
 * Email contact for groups with no owners
