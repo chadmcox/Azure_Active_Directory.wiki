@@ -9,6 +9,8 @@
 * Create a security group for each policy that can be used to exclude users, this is better than making changes to those policies.
   * apply access reviews to those groups
 * Follow proper change control
+* At minimum always license Role members with Azure AD Premium 2.
+* To use conditional access policies azure ad premium 1 license are required
 
 # Goals
 * Protect Privileged Credentials
@@ -81,6 +83,7 @@
   * Sign-in frequency 2 Hours
 
 ### Privileged Role Members - Sign-in Risk Block All Cloud Apps (low,medium,high)
+_Requires P2 License_
 * Users
   * Include: Directory Roles (Privileged Roles)
   * Exclude: Breakglass, _Exclusion Group_
@@ -94,6 +97,7 @@
   * Block Access
 
 ### Privileged Role Members - User Risk Block All Cloud Apps (low,medium,high)
+_Requires P2 License_
 * Users
   * Include: Directory Roles (Privileged Roles)
   * Exclude: Breakglass, _Exclusion Group_
@@ -107,6 +111,7 @@
   * Block Access
 
 ### Privileged Role Members - Sign-in Risk Block Security Information Registration (low,medium,high)
+_Requires P2 License_
 * Users
   * Include: Directory Roles (Privileged Roles)
   * Exclude: Breakglass, _Exclusion Group_
@@ -134,6 +139,7 @@
   * Block Access
 
 ### Directory Sync Account - Sign-in Risk Block All Cloud Apps (low,medium,high)
+_Requires P2 License_
 * Users
   * Include: Directory Roles (Directory Sync Account)
   * Exclude: Breakglass, _Exclusion Group_
@@ -177,6 +183,7 @@
   * Require all the selected controls
 
 ### All Users - Sign-in Risk Block All Cloud Apps (high)
+_Requires P2 License_
 * Users
   * Include: All Users
   * Exclude: Breakglass, _Exclusion Group_
@@ -190,6 +197,7 @@
   * Block Access
 
 ### All Users - User Risk Block All Cloud Apps (high)
+_Requires P2 License_
 * Users
   * Include: All Users
   * Exclude: Breakglass, _Exclusion Group_
@@ -203,6 +211,7 @@
   * Block Access
 
 ### All Users - Sign-in Risk Block Microsoft Azure Management (low,medium,high)
+_Requires P2 License_
 * Users
   * Include: All Users
   * Exclude: Breakglass, _Exclusion Group_
@@ -216,6 +225,7 @@
   * Block Access
 
 ### All Users - Sign-in Risk Block Security Information Registration (medium,high)
+_Requires P2 License_
 * Users
   * Include: All Users
   * Exclude: Breakglass, _Exclusion Group_
