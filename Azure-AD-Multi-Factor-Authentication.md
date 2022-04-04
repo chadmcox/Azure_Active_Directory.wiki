@@ -46,5 +46,5 @@ Navigate to Users / Per user MFA
 
 * Everything else is for MFA Server
 
-[Click here to go to Authentication Methods](https://github.com/chadmcox/Azure_Active_Directory/wiki/Azure-AD-Authentication-Methods)
+[Click here to go to Authentication Methods for additional settings](https://github.com/chadmcox/Azure_Active_Directory/wiki/Azure-AD-Authentication-Methods)
 
