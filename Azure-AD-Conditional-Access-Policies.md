@@ -1,6 +1,6 @@
 # Notes
 * There is no way to Block Exchange Online or Sharepoint Online without blocking Teams
-* There is no way of Blocking Office 365, but allowing Teams.  It reliese on other services.
+* There is no way of Blocking Office 365, but allowing Teams.  It relies on other services.
 * When Blocking Access to All Cloud Apps Always Exclude BeakGlass Accounts
 * When requiring MFA for All Users, All Cloud Apps (including using locations) remember
   * To exclude Breakglass
@@ -9,6 +9,12 @@
 * Create a security group for each policy that can be used to exclude users, this is better than making changes to those policies.
   * apply access reviews to those groups
 * Follow proper change control
+
+# Goals
+* Protect Privileged Credentials
+* Require trusted devices
+* Do not depend on trusted networks / locations
+* Always require multifactor
 
 # Recommended Policies
 
