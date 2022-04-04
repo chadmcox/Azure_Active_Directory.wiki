@@ -45,7 +45,19 @@ Navigate Users / User Settings / User Features
 
 _Once enabled, Azure AD does not go to each synchronized user to remove the DisablePasswordExpiration value from the PasswordPolicies attribute. Instead, the DisablePasswordExpiration value is removed from PasswordPolicies during the next password hash sync for each user, upon their next password change in on-premises AD._
 
+## Validate Password Policy
+* In the Microsoft 365 admin center, go to the Security & privacy tab under Org Settings. [(Click Here)](https://admin.microsoft.com/Adminportal/Home?source=applauncher#/Settings/SecurityPrivacy/:/Settings/L1/PasswordPolicy)
+* If you aren't a global admin, you won't see the Security and privacy option.
+* Select Password expiration policy.
+* If you don't want users to have to change passwords, uncheck the box next to Set user passwords to expire after a number of days.
+* Type how often passwords should expire. Choose a number of days from 14 to 730. (Make Sure it matches on premise Active Directory)
+* In the second box type when users are notified that their password will expire, and then select Save. Choose a number of days from 1 to 30.
+
 # ForcePasswordChangeOnLogOn
+* Need to make sure for new users the user gets prompted to change at first use in the cloud
+* PS: Set-ADSyncAADCompanyFeature -ForcePasswordChangeOnLogOn $true
+
+_Forcing a user to change their password on next logon requires a password change at the same time. Azure AD Connect will not pick up the force password change flag by itself; it is supplemental to the detected password change that occurs during password hash sync._
 
 # EnforceChangePasswordPolicy
 
