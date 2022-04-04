@@ -21,7 +21,7 @@ Navigate to Users / Per user MFA
 * Recommend using conditional access policies
 
 # Multi-Factor Authentication
-[Click Here MFA Settings](https://portal.azure.com/#blade/Microsoft_AAD_IAM/MultifactorAuthenticationMenuBlade/AccountLockout/fromProviders/)
+[Click Here to open MFA Settings blade](https://portal.azure.com/#blade/Microsoft_AAD_IAM/MultifactorAuthenticationMenuBlade/AccountLockout/fromProviders/)
 
 ## Account lockout
 ### Account lockout
