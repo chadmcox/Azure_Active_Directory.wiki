@@ -4,6 +4,7 @@
 
 ## Notes
 * Clear all old alerts prior to leveraging:  [Scripts to help with this](https://github.com/chadmcox/Azure_Active_Directory/tree/master/Identity%20Protection)
+* Old alerts could lead to unexpected behavior when users log in
 
 
 ## Identity Protection User risk policy
