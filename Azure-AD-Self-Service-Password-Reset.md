@@ -11,7 +11,7 @@ Navigate Users / User Settings / User Features
 ### Password Reset Properties
 [click here for Password Reset Properties](https://portal.azure.com/#blade/Microsoft_AAD_IAM/PasswordResetMenuBlade/Properties)
 
-### Password reset | Authentication methods
+### Password reset Authentication methods
 * Number of methods required to reset: 2
 * Methods available to users: Methods available to users
   * Recommend: Mobile app notification
