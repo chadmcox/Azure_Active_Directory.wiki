@@ -3,6 +3,8 @@
 ## Users Service Settings
 [Click Here for Service Settings](https://account.activedirectory.windowsazure.com/UserManagement/MfaSettings.aspx)
 
+Navigate to Users / Per user MFA
+
 ### app passwords
 * Do not allow users to create app passwords to sign in to non-browser apps
 
