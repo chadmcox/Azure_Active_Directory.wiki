@@ -30,3 +30,7 @@
 No Guidance Yet
 
 # Guest Maintenance
+* Should not be members of Azure Directory Roles
+* Membership to Azure roles should be limited
+* Unaccepted guest users should be deleted after 30 days
+* Guest with no sign-ins after 90 days should be deleted.
