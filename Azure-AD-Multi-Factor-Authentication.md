@@ -11,9 +11,9 @@
 
 ### verification options
 * Methods available to users:
-  * Recommend Text message to phone
-  * Notification through mobile app
-  * Verification code from mobile app or hardware token
+  * Recommend: Text message to phone
+  * Recommend: Notification through mobile app
+  * Recommend: Verification code from mobile app or hardware token
 
 ### remember multi-factor authentication on trusted device
 * Recommend using conditional access policies
