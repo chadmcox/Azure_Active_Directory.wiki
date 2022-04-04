@@ -1,6 +1,6 @@
 # Multi-Factor Authentication
 
-## Service Settings
+## Users Service Settings
 [Click Here for Service Settings](https://account.activedirectory.windowsazure.com/UserManagement/MfaSettings.aspx)
 
 ### app passwords
