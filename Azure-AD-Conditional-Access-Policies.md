@@ -311,3 +311,6 @@
   * Include: Block Countries
 * Grant
   * Block Access
+
+## Reference
+* [Enable Azure multifactor authentication for Azure Virtual Desktop](https://docs.microsoft.com/en-us/azure/virtual-desktop/set-up-mfa)
