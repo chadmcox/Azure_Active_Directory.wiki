@@ -1,7 +1,7 @@
 # Multi-Factor Authentication
 
 ## Users Service Settings
-[Click Here for Service Settings](https://account.activedirectory.windowsazure.com/UserManagement/MfaSettings.aspx)
+[Click Here to open Service Settings](https://account.activedirectory.windowsazure.com/UserManagement/MfaSettings.aspx)
 
 Navigate to Users / Per user MFA
 
@@ -46,5 +46,5 @@ Navigate to Users / Per user MFA
 
 * Everything else is for MFA Server
 
-[Click here to go to Authentication Methods for additional settings](https://github.com/chadmcox/Azure_Active_Directory/wiki/Azure-AD-Authentication-Methods)
+[Click here to go to Authentication Methods Wiki for additional settings](https://github.com/chadmcox/Azure_Active_Directory/wiki/Azure-AD-Authentication-Methods)
 
