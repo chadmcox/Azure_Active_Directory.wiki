@@ -22,3 +22,11 @@
 * Controls
   * Require Azure AD MFA registration
 * Enforce policy: On
+
+## Identity Protection Users at risk detected alerts
+* Add users that need to be notified
+* Alert on user risk level at or above: Recommended High
+
+## Identity Protection Weekly digest
+* Add users that need to be notified
+* Alert on user risk level at or above: Yes
