@@ -17,3 +17,32 @@
 
 ### remember multi-factor authentication on trusted device
 * Recommend using conditional access policies
+
+# Multi-Factor Authentication
+[Click Here MFA Settings](https://portal.azure.com/#blade/Microsoft_AAD_IAM/MultifactorAuthenticationMenuBlade/AccountLockout/fromProviders/)
+
+## Account lockout
+### Account lockout
+* Number of MFA denials to trigger account lockout
+* Minutes until account lockout counter is reset
+* Minutes until account is automatically unblocked
+
+## Block/unblock users
+
+## Fraud alert
+
+### Fraud alert
+* Allow users to submit fraud alerts: On
+* Automatically block users who report fraud On
+
+## Notifications
+* Recipient's Email Address: Add in DL or email of team responsible
+
+## Phone call settings
+* MFA caller ID number (US phone number only): Use a number associated with Company (like help desk)
+
+
+* Everything else is for MFA Server
+
+[Click here to go to Authentication Methods](https://github.com/chadmcox/Azure_Active_Directory/wiki/Azure-AD-Authentication-Methods)
+
