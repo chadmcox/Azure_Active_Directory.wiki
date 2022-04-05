@@ -31,7 +31,7 @@ _App Admin, Cloud App Admin, Global Admin are required for consent. More than li
 [Click here to open the User consent settings blade](https://portal.azure.com/#blade/Microsoft_AAD_IAM/ConsentPoliciesMenuBlade/UserSettings)
 ### User consent for applications
 * Recommended: Do not allow user consent An administrator will be required for all apps.
-* At Minimum: Allow user consent for apps from verified publishers, for selected permissions (Recommended)
+* At Minimum: Allow user consent for apps from verified publishers, for selected permissions 
 
 ### Group owner consent for apps accessing data
 * Recommended: Do not allow group owner consent
