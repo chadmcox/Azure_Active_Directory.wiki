@@ -40,7 +40,23 @@ _App Admin, Cloud App Admin, Global Admin are required for consent. More than li
 ### Classify permissions
 * Low
 
+[OpenID Connect (OIDC) permissions](https://docs.microsoft.com/en-us/graph/permissions-reference)
 Graph Permission Reference: [Click Here](https://docs.microsoft.com/en-us/graph/permissions-reference)
 
 How to grant consent for a Single User instead of the entire org:
 [Grant consent on behalf of a single user by using PowerShell](https://docs.microsoft.com/en-us/azure/active-directory/manage-apps/grant-consent-single-user)
+
+## Configure risk-based step-up consent
+[Configure risk-based step-up consent using PowerShell](https://docs.microsoft.com/en-us/azure/active-directory/manage-apps/configure-risk-based-step-up-consent)
+* In Powershell using azureadpreview module
+`
+$consentSettingsTemplateId = "dffd5d46-495d-40a9-8e21-954ff55e198a" # Consent Policy Settings
+$settings = Get-AzureADDirectorySetting -All $true | Where-Object { $_.TemplateId -eq $consentSettingsTemplateId }
+if (-not $settings) {
+    $template = Get-AzureADDirectorySettingTemplate -Id $consentSettingsTemplateId
+    $settings = $template.CreateDirectorySetting()
+}
+$riskBasedConsentEnabledValue = $settings.Values | ? { $_.Name -eq "BlockUserConsentForRiskyApps" }
+`
+
+
