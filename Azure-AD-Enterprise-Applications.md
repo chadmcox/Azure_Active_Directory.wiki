@@ -33,9 +33,14 @@ _App Admin, Cloud App Admin, Global Admin are required for consent. More than li
 * Recommended: Do not allow user consent An administrator will be required for all apps.
 * At Minimum: Allow user consent for apps from verified publishers, for selected permissions (Recommended)
 
-## Group owner consent for apps accessing data
+### Group owner consent for apps accessing data
 * Recommended: Do not allow group owner consent
 
+## Consent and permissions Permission classifications
+### Classify permissions
+* Low
 
+Graph Permission Reference: [Click Here](https://docs.microsoft.com/en-us/graph/permissions-reference)
 
-
+How to grant consent for a Single User instead of the entire org:
+[Grant consent on behalf of a single user by using PowerShell](https://docs.microsoft.com/en-us/azure/active-directory/manage-apps/grant-consent-single-user)
