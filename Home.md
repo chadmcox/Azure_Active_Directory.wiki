@@ -6,7 +6,7 @@
 * [Azure AD Identity Protection](https://github.com/chadmcox/Azure_Active_Directory/wiki/Azure-AD-Identity-Protection)
 * [Azure AD Multi Factor Authentication](https://github.com/chadmcox/Azure_Active_Directory/wiki/Azure-AD-Multi-Factor-Authentication)
 * [Azure AD Self Service Password Reset](https://github.com/chadmcox/Azure_Active_Directory/wiki/Azure-AD-Self-Service-Password-Reset)
-* [Detect and Remediate Illicit Consent Grants](https://docs.microsoft.com/en-us/microsoft-365/security/office-365-security/detect-and-remediate-illicit-consent-grants?view=o365-worldwide)
+
 
 ## Must Reads
 * [DEV-0537 criminal actor targeting organizations for data exfiltration and destruction](https://www.microsoft.com/security/blog/2022/03/22/dev-0537-criminal-actor-targeting-organizations-for-data-exfiltration-and-destruction/)
@@ -18,7 +18,7 @@
 * [Azure Active Directory operations reference guide](https://docs.microsoft.com/en-us/azure/active-directory/fundamentals/active-directory-ops-guide-intro)
 * [Office 365 Blog - EVERYTHING ABOUT MICROSOFT 365 SECURITY](https://o365blog.com/)
 * [Security roadmap - Top priorities for the first 30 days, 90 days, and beyond](https://docs.microsoft.com/en-us/microsoft-365/security/office-365-security/security-roadmap?view=o365-worldwide)
-* 
+* [Detect and Remediate Illicit Consent Grants](https://docs.microsoft.com/en-us/microsoft-365/security/office-365-security/detect-and-remediate-illicit-consent-grants?view=o365-worldwide)
 
 ## Useful Articles
 [Create a resilient access control management strategy with Azure Active Directory](https://docs.microsoft.com/en-us/azure/active-directory/authentication/concept-resilient-controls)
