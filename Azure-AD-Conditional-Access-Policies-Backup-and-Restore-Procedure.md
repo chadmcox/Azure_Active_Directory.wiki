@@ -1,6 +1,9 @@
 # Conditional Access Backup and Restore Procedure
 
-# Notes: 
+## Objective:
+* Backup and restore Conditional Access Policies in Azure AD
+* Backup and restore Conditional Access Named Location in Azure AD
+## Notes: 
 These two cmdlets are junk "New-MgIdentityConditionalAccessPolicy" and "New-MgIdentityConditionalAccessPolicy"
 ## Backup Policies
 ### Using PowerShell
