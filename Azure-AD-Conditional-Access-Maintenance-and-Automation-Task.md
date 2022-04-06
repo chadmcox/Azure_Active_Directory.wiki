@@ -76,3 +76,6 @@ PS C:\backup> get-content '.\2022_04_06 All Users - Block Legacy Authentication.
 PS C:\backup> Invoke-MgGraphRequest -Method POST -uri "https://graph.microsoft.com/v1.0/identity/conditionalAccess/policies" `
         -ContentType "application/json" -Body ($restorePolicy | convertto-json -Depth 99)
 ```
+## Backup Named Locations
+
+## Restore Named Locations
