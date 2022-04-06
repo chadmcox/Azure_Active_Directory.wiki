@@ -14,9 +14,10 @@ install.module Microsoft.Graph`
 
 * Sign-in to the tenant with an account with Global Admins, Conditional Access Admins, or Security Admins
 * Will also need to provide the permissions and consent
-'
+`
+
 Connect-MgGraph -Scopes "Policy.Read.All", "Policy.ReadWrite.ConditionalAccess", "Directory.ReadWrite.All", "Directory.AccessAsUser.All"
-'
+`
 * Backup the policies
 '
 
