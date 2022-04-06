@@ -42,7 +42,7 @@ PS C:\backup> $caps | foreach {$cap = $_;$cap | convertto-json -Depth 99 | out-f
 
 ```
 
-*Should look something like this in the folder
+* Should look something like this in the folder
 ```
 PS C:\backup> dir | select name
 
@@ -55,3 +55,4 @@ Name
 2022_04_06 All Users - Require MFA for All Cloud Apps.json           
 ```
 
+## Restore
