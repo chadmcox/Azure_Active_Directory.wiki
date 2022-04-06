@@ -49,7 +49,7 @@ How to grant consent for a Single User instead of the entire org:
 ## Configure risk-based step-up consent
 [Configure risk-based step-up consent using PowerShell](https://docs.microsoft.com/en-us/azure/active-directory/manage-apps/configure-risk-based-step-up-consent)
 * In Powershell using azureadpreview module
-`
+```
 $consentSettingsTemplateId = "dffd5d46-495d-40a9-8e21-954ff55e198a" # Consent Policy Settings
 $settings = Get-AzureADDirectorySetting -All $true | Where-Object { $_.TemplateId -eq $consentSettingsTemplateId }
 if (-not $settings) {
@@ -57,6 +57,6 @@ if (-not $settings) {
     $settings = $template.CreateDirectorySetting()
 }
 $riskBasedConsentEnabledValue = $settings.Values | ? { $_.Name -eq "BlockUserConsentForRiskyApps" }
-`
+```
 
 
