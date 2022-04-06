@@ -1,4 +1,7 @@
 # Conditional Access Policies Backup and Restore Procedure
+
+# Notes: 
+These two cmdlets are junk "New-MgIdentityConditionalAccessPolicy" and "New-MgIdentityConditionalAccessPolicy"
 ## Backup
 ### Using PowerShell
 
