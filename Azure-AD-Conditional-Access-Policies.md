@@ -18,6 +18,11 @@
 * Do not depend on trusted networks / locations
 * Always require multifactor
 
+# Important
+Before Making any changes to any conditional access policy Make sure to be familiar with backing them up and being able to restore them. I have created instructions on how to do that.
+
+[Click Here to Open How to Back up and Restore Conditional Access Policies](https://github.com/chadmcox/Azure_Active_Directory/wiki/Azure-AD-Conditional-Access-Policies-Backup-and-Restore)
+
 # Recommended Policies
 
 ## Guest
