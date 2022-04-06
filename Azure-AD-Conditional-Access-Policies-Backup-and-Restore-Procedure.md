@@ -38,3 +38,17 @@ PS C:\backup> Invoke-MgGraphRequest -Method GET -uri "https://graph.microsoft.co
 PS C:\backup> $caps | foreach {$cap = $_;$cap | convertto-json -Depth 99 | out-file ".\$(Get-Date -Format "yyyy_MM_dd") $($cap.displayname -replace("/"," ")).json"}
 
 ```
+
+*Should look something like this in the folder
+```
+PS C:\backup> dir | select name
+
+Name                                                                                                            
+----                                                                                                            
+2022_04_06 All Users - Block Legacy Authentication.json                                                         
+2022_04_06 All Users - Block Tor Exit Nodes.json                                                                
+2022_04_06 All Users - Require Compliant Device for All Cloud Apps.json                                         
+2022_04_06 All Users - Require MFA Device Join Registration.json                                                
+2022_04_06 All Users - Require MFA for All Cloud Apps.json           
+```
+
