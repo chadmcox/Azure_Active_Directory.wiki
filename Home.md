@@ -2,6 +2,7 @@
 * [Azure AD User](https://github.com/chadmcox/Azure_Active_Directory/wiki/Azure-AD-User)
 * [Azure AD Guest User (B2B)](https://github.com/chadmcox/Azure_Active_Directory/wiki/Azure-AD-Guest-User-(B2B))
 * [Azure AD Groups](https://github.com/chadmcox/Azure_Active_Directory/wiki/Azure-AD-Groups)
+* [Azure AD Enterprise Applications](https://github.com/chadmcox/Azure_Active_Directory/wiki/Azure-AD-Enterprise-Applications)
 * [Azure AD Conditional Access Policies](https://github.com/chadmcox/Azure_Active_Directory/wiki/Azure-AD-Conditional-Access-Policies)
 * [Azure AD Identity Protection](https://github.com/chadmcox/Azure_Active_Directory/wiki/Azure-AD-Identity-Protection)
 * [Azure AD Multi Factor Authentication](https://github.com/chadmcox/Azure_Active_Directory/wiki/Azure-AD-Multi-Factor-Authentication)
