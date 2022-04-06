@@ -56,3 +56,20 @@ Name
 ```
 
 ## Restore
+### Using PowerShell
+
+* Sign-in to the tenant with an account with Global Admins, Conditional Access Admins, or Security Admins
+* Will also need to provide the permissions and consent
+```
+PS C:\backup> Connect-MgGraph -Scopes "Policy.Read.All", "Policy.ReadWrite.ConditionalAccess", "Directory.ReadWrite.All", "Directory.AccessAsUser.All"
+```
+
+* Read the file and import the policy
+```
+# Read the json and store in a variable as an object
+PS C:\backup> get-content '.\2022_04_06 All Users - Block Legacy Authentication.json' | convertfrom-json -OutVariable restorePolicy
+
+# Using graph import the contents of the json
+PS C:\backup> Invoke-MgGraphRequest -Method POST -uri "https://graph.microsoft.com/v1.0/identity/conditionalAccess/policies" `
+        -ContentType "application/json" -Body ($restorePolicy | convertto-json -Depth 99)
+```
