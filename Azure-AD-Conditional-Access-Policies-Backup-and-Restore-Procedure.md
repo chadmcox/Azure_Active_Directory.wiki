@@ -3,16 +3,15 @@
 ### Using PowerShell
 * This will require the Microsoft.Graph.Authentication modules
 
-`
-#check to see if module installed
+`#check to see if module installed
 get-module Microsoft.Graph.Authentication -listavailable
 
 #if not installed, then install it
 install.module Microsoft.Graph.Authentication
 
 #or install all the microsoft.graph modules
-install.module Microsoft.Graph
-`
+install.module Microsoft.Graph`
+
 * Sign-in to the tenant with an account with Global Admins, Conditional Access Admins, or Security Admins
 * Will also need to provide the permissions and consent
 '
