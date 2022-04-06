@@ -1,8 +1,8 @@
-# Conditional Access Policies Backup and Restore Procedure
+# Conditional Access Backup and Restore Procedure
 
 # Notes: 
 These two cmdlets are junk "New-MgIdentityConditionalAccessPolicy" and "New-MgIdentityConditionalAccessPolicy"
-## Backup
+## Backup Policies
 ### Using PowerShell
 
 * This will require the Microsoft.Graph.Authentication modules
@@ -55,7 +55,7 @@ Name
 2022_04_06 All Users - Require MFA for All Cloud Apps.json           
 ```
 
-## Restore
+## Restore Policies
 ### Using PowerShell
 
 * Sign-in to the tenant with an account with Global Admins, Conditional Access Admins, or Security Admins
