@@ -117,8 +117,12 @@ get-content 'c:\backup\named locations\2022_04_06 Tor Exit Nodes.json' | convert
 # import named location
 Invoke-MgGraphRequest -Method POST -Uri "https://graph.microsoft.com/v1.0/identity/conditionalAccess/namedLocations" -Body ($restoreNameLocation | convertto-json -Depth 99)
 ```
+## Automate Exclusion of BreakGlass / Emergency Access Account.
+
 
 ## Automate Exclusion Group Creation for Conditional Access Policies.
 ### Create New Admin Unit
+
 ### Create Group Admin Role and Scope to Admin Unit
+
 ### Create a Group for each Conditional Access Policy and assign to policy and admin unit
