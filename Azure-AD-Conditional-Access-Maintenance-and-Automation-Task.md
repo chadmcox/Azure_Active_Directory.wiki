@@ -183,6 +183,3 @@ Invoke-MgGraphRequest -Uri $Uri -Method PATCH -ContentType "application/json" -b
 
 }
 ```
-### Create Group Admin Role and Scope to Admin Unit
-
-### Create a Group for each Conditional Access Policy and assign to policy and admin unit
