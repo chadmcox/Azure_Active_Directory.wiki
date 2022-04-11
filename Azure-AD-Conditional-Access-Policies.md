@@ -204,6 +204,7 @@ _Note: this policy will more than likely break on premise sync accounts, make su
   * Grant Access
   * Require Require device to be marked as compliant
   * Require all the selected controls
+
 _Note: this policy will more than likely break on premise sync accounts, make sure they are in the excludion group._
 
 ### All Users - Sign-in Risk Block All Cloud Apps (high)
