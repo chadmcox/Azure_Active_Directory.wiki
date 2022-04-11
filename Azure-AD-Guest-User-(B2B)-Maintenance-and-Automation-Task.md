@@ -4,7 +4,7 @@
 
 ## How to create a guest user report
 ### Using PowerShell
-* Link to the powershell script:  [(Click Here)](https://github.com/chadmcox/Azure_Active_Directory/blob/master/Guest/create-aadmgguestreport.ps1)
+* Link to the PowerShell script:  [(Click Here)](https://github.com/chadmcox/Azure_Active_Directory/blob/master/Guest/create-aadmgguestreport.ps1)
 
 ## Remove Guest Users not logged in after XX days
 
