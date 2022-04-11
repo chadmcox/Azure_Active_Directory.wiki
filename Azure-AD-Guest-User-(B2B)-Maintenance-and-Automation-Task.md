@@ -34,7 +34,7 @@ $removalthreshold = 250
 * Create a runbook following these instructions: [Click Here](https://github.com/chadmcox/Azure_Active_Directory/tree/master/Maintenance%20Task#create-a-powershell-runbooks)
 * [Use this runbook (runbook-removeAADUnacceptedGuest.ps1)](https://github.com/chadmcox/Azure_Active_Directory/blob/master/Maintenance%20Task/runbook-removeAADUnacceptedGuest.ps1)
 * Update the following values in the script:
-  * notsignedonindays is the number of days since a guest has logged in, anything older than that value will be removed
+  * notacceptedindays is the number of days since a was invited and not accepted, anything older than that value will be removed
 ```
 #this is the number of days a guest account has to accept before, they are considered to be deleted.
 $notacceptedindays = 30
