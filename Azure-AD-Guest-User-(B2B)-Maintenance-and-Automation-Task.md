@@ -11,12 +11,12 @@
 
 ### Create a reoccuring job using a Azure Automation Account
 * If you haven't already created a Azure Automation Account follow these instructions to set up (can use previous created account): [Click Here](_https://github.com/chadmcox/Azure_Active_Directory/tree/master/Maintenance%20Task#create-automation-account)
-* Create a runbook following these instructions: [Click Here](https://github.com/chadmcox/Azure_Active_Directory/tree/master/Maintenance%20Task#create-a-powershell-runbooks)
-* [Use this runbook (runbook-removeAADStaleGuest.ps1)](https://github.com/chadmcox/Azure_Active_Directory/blob/master/Maintenance%20Task/runbook-removeAADStaleGuest.ps1)
+* Create a runbook following these instructions: [Click Here](_https://github.com/chadmcox/Azure_Active_Directory/tree/master/Maintenance%20Task#create-a-powershell-runbooks)
+* [Use this runbook (runbook-removeAADStaleGuest.ps1)](_https://github.com/chadmcox/Azure_Active_Directory/blob/master/Maintenance%20Task/runbook-removeAADStaleGuest.ps1)
 * Update the following values in the script:
   * notsignedonindays is the number of days since a guest has logged in, anything older than that value will be removed
 ```
-#this is the number of days a guest account has to accept before, they are considered to be deleted.
+#this is the number of days a guest account has to sign in before, they are considered to be deleted.
 $notsignedonindays = 120
 ```
    * removalthreshold is used to limit the number of guest deleted on a particular day
@@ -30,6 +30,21 @@ $removalthreshold = 250
 ### Using PowerShell
 
 ### Create a reoccuring job using a Azure Automation Account
+* If you haven't already created a Azure Automation Account follow these instructions to set up (can use previous created account): [Click Here](_https://github.com/chadmcox/Azure_Active_Directory/tree/master/Maintenance%20Task#create-automation-account)
+* Create a runbook following these instructions: [Click Here](_https://github.com/chadmcox/Azure_Active_Directory/tree/master/Maintenance%20Task#create-a-powershell-runbooks)
+* [Use this runbook (runbook-removeAADStaleGuest.ps1)](_https://github.com/chadmcox/Azure_Active_Directory/blob/master/Maintenance%20Task/runbook-removeAADUnacceptedGuest.ps1)
+* Update the following values in the script:
+  * notsignedonindays is the number of days since a guest has logged in, anything older than that value will be removed
+```
+#this is the number of days a guest account has to accept before, they are considered to be deleted.
+$notacceptedindays = 30
+```
+   * removalthreshold is used to limit the number of guest deleted on a particular day
+```
+#this is a standard theshold, only the number provided below will be returned and deleted.
+$removalthreshold = 100
+```
+* Have this runbook run at minimum weekly
 
 ## Identify and remove guest users using personal email addresses
 ### Using PowerShell
