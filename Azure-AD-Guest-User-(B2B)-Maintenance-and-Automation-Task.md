@@ -11,6 +11,11 @@
 ### Create a reoccuring job using a Azure Automation Account
 
 ## Remove Guest Users that have not accepted invite and is currently pending after XX days
+### Using PowerShell
+
+### Create a reoccuring job using a Azure Automation Account
 
 ## Identify and remove guest users using personal email addresses
+### Using PowerShell
 
+### Create a reoccuring job using a Azure Automation Account
