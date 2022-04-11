@@ -7,7 +7,7 @@
 
 ### Create a reoccuring job using a Azure Automation Account
 
-## Remove Guest Users not loeeged in after XX days
+## Remove Guest Users not logged in after XX days
 ### Using PowerShell
 
 ### Create a reoccuring job using a Azure Automation Account
