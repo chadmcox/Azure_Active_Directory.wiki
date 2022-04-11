@@ -34,3 +34,5 @@ No Guidance Yet
 * Membership to Azure roles should be limited
 * Unaccepted guest users should be deleted after 30 days
 * Guest with no sign-ins after 90 days should be deleted.
+
+[Click here to review Guest Maintenance and Automation Task](https://github.com/chadmcox/Azure_Active_Directory/wiki/Azure-AD-Guest-User-(B2B)-Maintenance-and-Automation-Task)
