@@ -355,4 +355,4 @@ _Requires P2 License_
 * [Recommendations for conditional access and multi-factor authentication in Microsoft Flow](https://support.microsoft.com/en-us/topic/recommendations-for-conditional-access-and-multi-factor-authentication-in-microsoft-flow-15e7e8bc-1106-2e89-899b-7c292fbf1736)
 * [Assign a Conditional Access policy for Cloud PCs](https://docs.microsoft.com/en-us/windows-365/enterprise/set-conditional-access-policies)
 * [Claus - conditional access guidance december 2021](https://www.linkedin.com/posts/claus-jespersen-25b0422_conditional-access-guidance-december-2021-ugcPost-6872879150634450944-TXP5/)
-[AlexFilipin - ConditionalAccess](https://github.com/AlexFilipin/ConditionalAccess)
+* [AlexFilipin - ConditionalAccess](https://github.com/AlexFilipin/ConditionalAccess)
