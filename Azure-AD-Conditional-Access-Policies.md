@@ -40,6 +40,20 @@
 * Grant
   * Block Access
 
+### Guest - Sign-in Risk Block All Cloud Apps (low,medium,high)
+_Requires P2 License_
+* Users
+  * Include: All guest and external users
+  * Exclude: Breakglass, _Exclusion Group_
+* Cloud Apps or Actions
+  * Select what this policy applies to: Cloud apps
+  * Include: All Cloud Apps
+  * Exclude: None
+* Conditions
+  * Sign-in risk: High, Medium, Low
+* Grant
+  * Block Access
+
 ### Guest - Terms of use and Limit Session to 8 hours
 * Users
   * Include: All guest and external users
