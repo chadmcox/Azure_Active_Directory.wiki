@@ -10,7 +10,7 @@
 ### Using PowerShell
 
 ### Create a reoccuring job using a Azure Automation Account
-* If you haven't already created a Azure Automation Account follow these instructions to set up (can use previous created account): [Click Here](https://github.com/chadmcox/Azure_Active_Directory/tree/master/Maintenance%20Task#create-automation-account)
+* If you haven't already created a Azure Automation Account follow these instructions to set up (can use previous created account): [Click Here](_https://github.com/chadmcox/Azure_Active_Directory/tree/master/Maintenance%20Task#create-automation-account)
 * Create a runbook following these instructions: [Click Here](https://github.com/chadmcox/Azure_Active_Directory/tree/master/Maintenance%20Task#create-a-powershell-runbooks)
 * [Use this runbook (runbook-removeAADStaleGuest.ps1)](https://github.com/chadmcox/Azure_Active_Directory/blob/master/Maintenance%20Task/runbook-removeAADStaleGuest.ps1)
 * Update the following values in the script:
