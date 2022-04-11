@@ -9,6 +9,12 @@
 ## Remove Guest Users not logged in after XX days
 
 ### Using PowerShell
+* Copy the script locally [(click here for script)](https://github.com/chadmcox/Azure_Active_Directory/blob/master/Guest/remove-aadstaleguest.ps1)
+* Run the script and provide the parameters notsignedonindays and removalthreshold
+
+```
+PS C:\> remove-aadstaleguest.ps1 -notsignedonindays 120 -removalthreshold 1000
+```
 
 ### Create a reoccuring job using a Azure Automation Account
 * If you haven't already created a Azure Automation Account follow these instructions to set up (can use previous created account): [Click Here](https://github.com/chadmcox/Azure_Active_Directory/tree/master/Maintenance%20Task#create-automation-account)
