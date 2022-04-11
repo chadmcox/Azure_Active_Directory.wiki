@@ -11,6 +11,7 @@
 * Follow proper change control
 * At minimum always license Role members with Azure AD Premium 2.
 * To use conditional access policies azure ad premium 1 license are required
+* On Premise synced "service accounts" should be the exception not the rule.
 
 # Goals
 * Protect Privileged Credentials
@@ -188,6 +189,8 @@ _Requires P2 License_
   * Require Multi-Factor Authentication
   * Require all the selected controls
 
+_Note: this policy will more than likely break on premise sync accounts, make sure they are in the excludion group._
+
 ### All Users - Require Compliant Device for All Cloud Apps
 * Users
   * Include: All Users
@@ -201,6 +204,7 @@ _Requires P2 License_
   * Grant Access
   * Require Require device to be marked as compliant
   * Require all the selected controls
+_Note: this policy will more than likely break on premise sync accounts, make sure they are in the excludion group._
 
 ### All Users - Sign-in Risk Block All Cloud Apps (high)
 _Requires P2 License_
