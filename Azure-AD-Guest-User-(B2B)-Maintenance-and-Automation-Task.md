@@ -65,6 +65,8 @@ $removalthreshold = 100
 
 ### Notes: 
 [Taking over a viral tenant](https://www.linkedin.com/pulse/taking-over-viral-tenant-bulugbe-babafemi/)
+
+[Single Azure AD tenant for large enterprises, part 4: Azure AD Viral tenants](https://blog.astashin.com/blog/Bring-em-all-in-p4/)
 ## Identify and remove guest users using personal email addresses
 ### Using PowerShell
 
