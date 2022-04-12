@@ -54,9 +54,9 @@ $removalthreshold = 100
 * Have this runbook run at minimum weekly
 
 ## Identify and remidiate viral guest accounts
-* Viral guest account is an account that was created prior to October 2021, where a viral tenant was created due to a domain was added but not verified and a user with that domain name was invited as a guest.  
+* Viral guest account is an account that was created prior to October 2021, where a viral tenant was created and a domain was added but not verified. Then a user with that domain name in their email address was invited as a guest to your tenant or another tenant.  
 * The issue with a viral tenant is a process has been created to take over or hijack these viral tenants to reclaim the non verifired domain.
-* In doing so the user who takes over a tenant is able to grant themselves privileges that allow control over the b2b guest user account that can be used to log into any resources that account has access to.
+* In doing so the user who takes over a viral tenant is able to grant themselves privileges that allow control over the b2b guest user account that can be used to log into any resources that account has access to.
 ### How to resolve
 * Enable External User One Time Use Password (MS is rolling this out as default behavior)
 * Remove all stale guest users. (follow previous guidance)
