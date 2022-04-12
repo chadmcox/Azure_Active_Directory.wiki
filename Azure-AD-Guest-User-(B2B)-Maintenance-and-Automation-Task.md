@@ -58,7 +58,7 @@ $removalthreshold = 100
 * The issue with a viral tenant is a process has been created to take over or hijack these viral tenants to reclaim the non verifired domain.
 * In doing so the user who takes over a viral tenant is able to grant themselves privileges that allow control over the b2b guest user account that can be used to log into any resources that account has access to.
 ### How to resolve
-* Enable External User One Time Use Password (MS is rolling this out as default behavior)
+* Enable External User One Time Use Password (MS is rolling this out as default behavior)  [Link: Enable email one-time passcode](https://docs.microsoft.com/en-us/azure/active-directory/external-identities/one-time-passcode#enable-email-one-time-passcode)
 * Remove all stale guest users. (follow previous guidance)
 * Run this script to scan AAD for Active Viral Guest users  [click here for create-aadguestisviralreport.ps1](https://raw.githubusercontent.com/chadmcox/Azure_Active_Directory/master/Guest/create-aadguestisviralreport.ps1)
 * Reset the invite status for all Active viral users. (script in progress)
