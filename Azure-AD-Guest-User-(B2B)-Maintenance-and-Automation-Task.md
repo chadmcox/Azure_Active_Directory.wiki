@@ -53,6 +53,18 @@ $removalthreshold = 100
 ```
 * Have this runbook run at minimum weekly
 
+## Identify and remidiate viral guest accounts
+* Viral guest account is an account that was created prior to October 2021, where a viral tenant was created due to a domain was added but not verified and a user with that domain name was invited as a guest.  
+* The issue with a viral tenant is a process has been created to take over or hijack these viral tenants to reclaim the non verifired domain.
+* In doing so the user who takes over a tenant is able to grant themselves privileges that allow control over the b2b guest user account that can be used to log into any resources that account has access to.
+### How to resolve
+* Enable External User One Time Use Password (MS is rolling this out as default behavior)
+* Remove all stale guest users. (follow previous guidance)
+* Run this script to scan AAD for Active Viral Guest users  [click here for create-aadguestisviralreport.ps1](https://raw.githubusercontent.com/chadmcox/Azure_Active_Directory/master/Guest/create-aadguestisviralreport.ps1)
+* Reset the invite status for all Active viral users. (script in progress)
+
+### Notes: 
+[Taking over a viral tenant](https://www.linkedin.com/pulse/taking-over-viral-tenant-bulugbe-babafemi/)
 ## Identify and remove guest users using personal email addresses
 ### Using PowerShell
 
