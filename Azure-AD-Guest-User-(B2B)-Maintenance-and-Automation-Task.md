@@ -62,6 +62,7 @@ $removalthreshold = 100
 * Remove all stale guest users. (follow previous guidance)
 * Run this script to scan AAD for Active Viral Guest users  [click here for create-aadguestisviralreport.ps1](https://raw.githubusercontent.com/chadmcox/Azure_Active_Directory/master/Guest/create-aadguestisviralreport.ps1)
 * Reset the invite status for all Active viral users. (script in progress)
+  * [Use PowerShell to reset redemption status](https://docs.microsoft.com/en-us/azure/active-directory/external-identities/reset-redemption-status#use-powershell-to-reset-redemption-status)
 
 ### Notes: 
 [Taking over a viral tenant](https://www.linkedin.com/pulse/taking-over-viral-tenant-bulugbe-babafemi/)
