@@ -86,6 +86,7 @@ _Requires P2 License_
 * User Administrator
 * Exchange Administrator
 * SharePoint Administrator
+* Helpdesk Administrator
 
 ### Privileged Role Members - Always require MFA and Limit Session
 * Users
