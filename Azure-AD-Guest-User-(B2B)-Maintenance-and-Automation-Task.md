@@ -2,7 +2,9 @@
 
 ## Notes:
 In my guest script area i have examples of how to do this with the microsoft.graph cmdlets
-[Guest](https://github.com/chadmcox/Azure_Active_Directory/tree/master/Guest#microsoftgraph-cmd-for-guest-b2b-objects)
+
+[Click here to open - Guest](https://github.com/chadmcox/Azure_Active_Directory/tree/master/Guest#microsoftgraph-cmd-for-guest-b2b-objects)
+
 ## How to create a guest user report
 ### Using PowerShell
 * Link to the PowerShell script that will create a report:  [(Click Here)](https://github.com/chadmcox/Azure_Active_Directory/blob/master/Guest/create-aadmgguestreport.ps1)
