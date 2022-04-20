@@ -26,6 +26,7 @@
 * 
 
 # Recommended Policies
+* to import all these policies [click here for script](https://raw.githubusercontent.com/chadmcox/Azure_Active_Directory/master/Conditional%20Access%20Policy/Import-AADRecommendedConditionalAccessPolicies.ps1)
 
 ## Guest
 
