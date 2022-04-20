@@ -36,3 +36,6 @@ No Guidance Yet
 * Guest with no sign-ins after 90 days should be deleted.
 
 [Click here to review Guest Maintenance and Automation Task](https://github.com/chadmcox/Azure_Active_Directory/wiki/Azure-AD-Guest-User-(B2B)-Maintenance-and-Automation-Task)
+
+
+* (https://docs.microsoft.com/en-us/azure/active-directory/external-identities/cross-tenant-access-overview#cross-tenant-sign-in-activity-powershell-script)[Cross-tenant sign-in activity PowerShell script]
