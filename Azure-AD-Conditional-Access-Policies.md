@@ -196,7 +196,7 @@ _Note: this policy will more than likely break on premise sync accounts, make su
 ### All Users - Require Compliant Device for All Cloud Apps
 * Users
   * Include: All Users
-  * Exclude: Breakglass, _Exclusion Group_, Directory Role (Directory Sync Accounts)
+  * Exclude: Guest, Breakglass, _Exclusion Group_, Directory Role (Directory Sync Accounts)
 * Cloud Apps or Actions
   * Select what this policy applies to: Cloud apps
   * Include: All Cloud Apps
@@ -213,7 +213,7 @@ _Note: this policy will more than likely break on premise sync accounts, make su
 _Requires P2 License_
 * Users
   * Include: All Users
-  * Exclude: Breakglass, _Exclusion Group_
+  * Exclude: Guest, Breakglass, _Exclusion Group_
 * Cloud Apps or Actions
   * Select what this policy applies to: Cloud apps
   * Include: All Cloud Apps
@@ -227,7 +227,7 @@ _Requires P2 License_
 _Requires P2 License_
 * Users
   * Include: All Users
-  * Exclude: Breakglass, _Exclusion Group_
+  * Exclude: Guests, Breakglass, _Exclusion Group_
 * Cloud Apps or Actions
   * Select what this policy applies to: Cloud apps
   * Include: All Cloud Apps
