@@ -105,6 +105,25 @@ _Requires P2 License_
 * Session
   * Sign-in frequency 2 Hours
 
+### Privileged Role Members - Block Legacy Authentication
+* Users
+  * Include: Directory Roles (Privileged Roles)
+  * Exclude: Breakglass, _Exclusion Group_
+* Cloud Apps or Actions
+  * Select what this policy applies to: Cloud apps
+  * Include: All Cloud Apps
+  * Exclude: None
+* Conditions
+  * Client apps
+    * Exchange ActiveSync clients
+    * Other clients
+* Grant
+  * Grant Access
+  * Require Multi-Factor Authentication
+  * Require all the selected controls
+* Session
+  * Sign-in frequency 2 Hours
+
 ### Privileged Role Members - Sign-in Risk Block All Cloud Apps (low,medium,high)
 _Requires P2 License_
 * Users
