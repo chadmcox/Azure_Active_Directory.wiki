@@ -118,11 +118,7 @@ _Requires P2 License_
     * Exchange ActiveSync clients
     * Other clients
 * Grant
-  * Grant Access
-  * Require Multi-Factor Authentication
-  * Require all the selected controls
-* Session
-  * Sign-in frequency 2 Hours
+  * Block Access
 
 ### Privileged Role Members - Sign-in Risk Block All Cloud Apps (low,medium,high)
 _Requires P2 License_
