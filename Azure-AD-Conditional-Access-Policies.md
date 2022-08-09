@@ -346,6 +346,19 @@ _Missing the new Microsoft Security Portal_
   * Require Multi-Factor Authentication
   * Require all the selected controls
 
+### Privileged Roles and Select Users - Allow Access to Microsoft Graph PowerShell and Explorer
+* Use the following KQL to query log analytics to get a list of users using [Click Here](https://github.com/chadmcox/Azure_Active_Directory/blob/master/Log%20Analytics/find-msolusage.kql)
+* Create a new Azure AD Group (name it something like _Graph CAP Exclusion_) and place the users allowed to access those endpoints into the group.  This group will be used for a exclusion to the conditional access policy.
+* Create a new conditional access policy
+* Users
+  * Include: All Users
+  * Exclude: Breakglass, _Exclusion Group_, Directory Roles (Privileged Roles), _Graph CAP Exclusion_
+* Cloud Apps or Actions
+  * Select what this policy applies to: Microsoft Graph PowerShell, Graph Explorer
+* Conditions
+* Grant
+  * Block Access
+
 ## Workload Identities
 
 ### Workload Identities - Block Non Trusted Networks
