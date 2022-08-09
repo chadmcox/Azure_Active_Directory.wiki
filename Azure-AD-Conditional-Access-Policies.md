@@ -319,6 +319,19 @@ _Requires P2 License_
   * Require Multi-Factor Authentication
   * Require all the selected controls
 
+### All Users - Require MFA for Microsoft Graph PowerShell
+* Users
+  * Include: All Users
+  * Exclude: Breakglass, _Exclusion Group_
+* Cloud Apps or Actions
+  * Select what this policy applies to: Cloud Apps
+  * Include: Microsoft Graph PowerShell
+* Conditions
+* Grant
+  * Grant Access
+  * Require Multi-Factor Authentication
+  * Require all the selected controls
+
 ## Workload Identities
 
 ### Workload Identities - Block Non Trusted Networks
