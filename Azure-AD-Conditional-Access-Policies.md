@@ -347,7 +347,7 @@ _Missing the new Microsoft Security Portal_
   * Require all the selected controls
 
 ### Privileged Roles and Select Users - Allow Access to Microsoft Graph PowerShell and Explorer
-* Use the following KQL to query log analytics to get a list of users using [Click Here](https://github.com/chadmcox/Azure_Active_Directory/blob/master/Log%20Analytics/find-msolusage.kql)
+* Use the following KQL to query log analytics to get a list of users using (allowed to use) the endpoints [Click Here](https://github.com/chadmcox/Azure_Active_Directory/blob/master/Log%20Analytics/find-msolusage.kql)
 * Create a new Azure AD Group (name it something like _Graph CAP Exclusion_) and place the users allowed to access those endpoints into the group.  This group will be used for a exclusion to the conditional access policy.
 * Create a new conditional access policy
 * Users
