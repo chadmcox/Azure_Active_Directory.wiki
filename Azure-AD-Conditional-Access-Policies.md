@@ -265,7 +265,6 @@ _Requires P2 License_
   * Sign-in risk: high, medium, low
 * Grant
   * Block Access
-
 * Log Analytics Query can be found here to look for impacted users: [query-AIPRiskAzureManagement.kql](https://github.com/chadmcox/Azure_Active_Directory/blob/master/Log%20Analytics/query-AIPRiskAzureManagement.kql)
 
 ### All Users - Sign-in Risk Block Security Information Registration (medium,high)
