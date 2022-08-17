@@ -44,6 +44,7 @@
 
 ### Guest - Sign-in Risk Block All Cloud Apps (low,medium,high)
 _Requires P2 License_
+* Log Analytics query can be found here to look for impacted users: [query-AIPRiskyGuest.kql](https://github.com/chadmcox/Azure_Active_Directory/blob/master/Log%20Analytics/query-AIPRiskyGuest.kql)
 * Users
   * Include: All guest and external users
   * Exclude: Breakglass, _Exclusion Group_
