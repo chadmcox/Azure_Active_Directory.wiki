@@ -226,6 +226,7 @@ _Note: this policy will more than likely break on premise sync accounts, make su
 
 ### All Users - Sign-in Risk Block All Cloud Apps (high)
 _Requires P2 License_
+* Log Analytics query can be found here to look for impacted users: [query-AIPHighRiskAllCloudApps.kql](https://github.com/chadmcox/Azure_Active_Directory/blob/master/Log%20Analytics/query-AIPHighRiskAllCloudApps.kql)
 * Users
   * Include: All Users
   * Exclude: Guest, Breakglass, _Exclusion Group_
@@ -254,6 +255,7 @@ _Requires P2 License_
 
 ### All Users - Sign-in Risk Block Microsoft Azure Management (low,medium,high)
 _Requires P2 License_
+* Log Analytics Query can be found here to look for impacted users: [query-AIPRiskAzureManagement.kql](https://github.com/chadmcox/Azure_Active_Directory/blob/master/Log%20Analytics/query-AIPRiskAzureManagement.kql)
 * Users
   * Include: All Users
   * Exclude: Breakglass, _Exclusion Group_
@@ -265,7 +267,6 @@ _Requires P2 License_
   * Sign-in risk: high, medium, low
 * Grant
   * Block Access
-* Log Analytics Query can be found here to look for impacted users: [query-AIPRiskAzureManagement.kql](https://github.com/chadmcox/Azure_Active_Directory/blob/master/Log%20Analytics/query-AIPRiskAzureManagement.kql)
 
 ### All Users - Sign-in Risk Block Security Information Registration (medium,high)
 _Requires P2 License_
@@ -308,6 +309,7 @@ _Requires P2 License_
   * Block Access
 
 ### All Users - Require MFA for Microsoft Azure Management
+* Log Analytics Query can be found here to look for impacted users: [query-noMFAAzureManagement.kql](https://github.com/chadmcox/Azure_Active_Directory/blob/master/Log%20Analytics/query-noMFAAzureManagement.kql)
 * Users
   * Include: All Users
   * Exclude: Breakglass, _Exclusion Group_
@@ -319,7 +321,6 @@ _Requires P2 License_
   * Grant Access
   * Require Multi-Factor Authentication
   * Require all the selected controls
-* Log Analytics Query can be found here to look for impacted users: [query-noMFAAzureManagement.kql](https://github.com/chadmcox/Azure_Active_Directory/blob/master/Log%20Analytics/query-noMFAAzureManagement.kql)
 
 ### All Users - Require MFA for Microsoft Graph PowerShell and Explorer
 * Users
