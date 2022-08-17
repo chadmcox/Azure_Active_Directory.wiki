@@ -195,6 +195,7 @@ _Requires P2 License_
 ## All Users
 
 ### All Users - Require MFA for All Cloud Apps
+* Log Analytics query can be found here to look for applications not getting mfa: [query-MFAPercentageperapp.kql](https://github.com/chadmcox/Azure_Active_Directory/blob/master/Log%20Analytics/query-MFAPercentageperapp.kql)
 * Users
   * Include: All Users
   * Exclude: Breakglass, _Exclusion Group_, Directory Role (Directory Sync Accounts)
