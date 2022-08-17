@@ -318,6 +318,7 @@ _Requires P2 License_
   * Grant Access
   * Require Multi-Factor Authentication
   * Require all the selected controls
+* Log Analytics Query can be found here to look for impacted users: [query-noMFAAzureManagement.kql](https://github.com/chadmcox/Azure_Active_Directory/blob/master/Log%20Analytics/query-noMFAAzureManagement.kql)
 
 ### All Users - Require MFA for Microsoft Graph PowerShell and Explorer
 * Users
