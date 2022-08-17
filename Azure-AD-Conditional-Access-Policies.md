@@ -31,6 +31,7 @@
 ## Guest
 
 ### Guest - Block Microsoft Azure Management
+* Log Analytics query can be found here to look for impacted users: [query-GuestAccessingAzureManagement.kql](https://github.com/chadmcox/Azure_Active_Directory/blob/master/Log%20Analytics/query-GuestAccessingAzureManagement.kql)
 * Users
   * Include: All guest and external users
   * Exclude: Breakglass, _Exclusion Group_
