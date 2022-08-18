@@ -326,6 +326,7 @@ _Requires P2 License_
   * Require all the selected controls
 
 ### All Users - Require MFA for Microsoft Graph PowerShell and Explorer
+* Use the following KQL to query log analytics to get a list of users using (allowed to use) the endpoints [Click Here](https://github.com/chadmcox/Azure_Active_Directory/blob/master/Log%20Analytics/find-msolusage.kql)
 * Users
   * Include: All Users
   * Exclude: Breakglass, _Exclusion Group_
