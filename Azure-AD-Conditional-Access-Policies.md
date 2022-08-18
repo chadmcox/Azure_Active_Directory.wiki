@@ -376,6 +376,7 @@ _Missing the new Microsoft Security Portal_
 ## Other Recommended Policies
 
 ### All Users - Block Tor Exit Nodes
+* Use the following KQL to query log analytics to get a list of users coming from Tor Exit Nodes [Click Here](https://github.com/chadmcox/Azure_Active_Directory/blob/master/Log%20Analytics/query-SigninsfromKnownTorExitNodes.kql)
 * Create a New location (IP Ranges)
 * Name: Blocked IP Addresses
 * Upload list of IP's from here: [tor-exit-nodes.lst](https://raw.githubusercontent.com/SecOps-Institute/Tor-IP-Addresses/master/tor-exit-nodes.lst)
