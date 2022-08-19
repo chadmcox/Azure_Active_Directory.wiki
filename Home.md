@@ -24,5 +24,5 @@
 * [Guidance for Azure Active Directory (AD) keyCredential property Information Disclosure in Application and Service Principal APIs](https://msrc-blog.microsoft.com/2021/11/17/guidance-for-azure-active-directory-ad-keycredential-property-information-disclosure-in-application-and-service-principal-apis/)
 
 ## Useful Articles
-[Create a resilient access control management strategy with Azure Active Directory](https://docs.microsoft.com/en-us/azure/active-directory/authentication/concept-resilient-controls)
-[Remediation and Hardening Strategies for  Microsoft 365 to Defend Against APT29 (v1.3)](https://www.mandiant.com/sites/default/files/2022-08/remediation-hardening-strategies-for-m365-defend-against-apt29-white-paper.pdf)
+* [Create a resilient access control management strategy with Azure Active Directory](https://docs.microsoft.com/en-us/azure/active-directory/authentication/concept-resilient-controls)
+* [Remediation and Hardening Strategies for  Microsoft 365 to Defend Against APT29 (v1.3)](https://www.mandiant.com/sites/default/files/2022-08/remediation-hardening-strategies-for-m365-defend-against-apt29-white-paper.pdf)
