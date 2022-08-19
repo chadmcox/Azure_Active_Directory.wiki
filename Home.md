@@ -25,3 +25,4 @@
 
 ## Useful Articles
 [Create a resilient access control management strategy with Azure Active Directory](https://docs.microsoft.com/en-us/azure/active-directory/authentication/concept-resilient-controls)
+[Remediation and Hardening Strategies for  Microsoft 365 to Defend Against APT29 (v1.3)](https://www.mandiant.com/sites/default/files/2022-08/remediation-hardening-strategies-for-m365-defend-against-apt29-white-paper.pdf)
