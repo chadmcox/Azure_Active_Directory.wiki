@@ -412,6 +412,47 @@ _Missing the new Microsoft Security Portal_
 * Grant
   * Block Access
 
+### Service Accounts - Block Untrusted Locations
+* Create Conditional Access Policy:
+* Users
+  * Include: "O365 Service Account Group" , "Azure Service Account Group"
+  * Exclude: Breakglass, _Exclusion Group_
+* Cloud Apps or Actions
+  * Select what this policy applies to: Cloud Apps
+  * Include: All Cloud Apps
+  * Exclude: Office 365
+* Conditions
+  * Include: All Networks
+  * Exclude: Exclude Trusted
+* Grant
+  * Block Access
+
+### O365 Service Accounts - Allow Only Office 365
+* Create Conditional Access Policy:
+* Users
+  * Include: "O365 Service Account Group"
+  * Exclude: Breakglass, _Exclusion Group_
+* Cloud Apps or Actions
+  * Select what this policy applies to: Cloud Apps
+  * Include: All Cloud Apps
+  * Exclude: Office 365
+* Conditions
+* Grant
+  * Block Access
+
+### Azure Service Accounts - Allow Only Azure
+* Create Conditional Access Policy:
+* Users
+  * Include: "Azure Service Account Group"
+  * Exclude: Breakglass, _Exclusion Group_
+* Cloud Apps or Actions
+  * Select what this policy applies to: Cloud Apps
+  * Include: All Cloud Apps
+  * Exclude: Microsoft Azure Management
+* Conditions
+* Grant
+  * Block Access
+
 ## Reference
 * [Configure Conditional Access in Microsoft Defender for Endpoint](https://docs.microsoft.com/en-us/microsoft-365/security/defender-endpoint/configure-conditional-access?view=o365-worldwide)
 * [Recommended Microsoft Defender for Cloud Apps policies for SaaS apps](https://docs.microsoft.com/en-us/microsoft-365/security/office-365-security/mcas-saas-access-policies?view=o365-worldwide)
