@@ -369,49 +369,35 @@ _Missing the new Microsoft Security Portal_
 ## Workload Identities
 
 ### Workload Identities - Block Non Trusted Networks
-*not ready yet
+* Users or Workload identities
+  * What does this apply to?  Workload identities
+  * Include: All owned service principals
+  * Exclude: 
+* Cloud Apps or Actions
+  * Select what this policy applies to: Cloud Apps
+  * Include: All cloud apps
+* Conditions
+  * Locations
+  * Include: Any Location
+  * Exclude: All trusted locations
+* Grant
+  * Block Access
 
 ### Workload Identities - Service Principal Risk Block All Cloud Apps
-*not ready yet
-
-## Other Recommended Policies
-
-### All Users - Block Tor Exit Nodes
-* Use the following KQL to query log analytics to get a list of users coming from Tor Exit Nodes [Click Here](https://github.com/chadmcox/Azure_Active_Directory/blob/master/Log%20Analytics/query-SigninsfromKnownTorExitNodes.kql)
-* Create a New location (IP Ranges)
-* Name: Blocked IP Addresses
-* Upload list of IP's from here: [tor-exit-nodes.lst](https://raw.githubusercontent.com/SecOps-Institute/Tor-IP-Addresses/master/tor-exit-nodes.lst)
-* **Do not select** mark as trusted location
-* Create Conditional Access Policy:
-* Users
-  * Include: All Users
-  * Exclude: Breakglass, _Exclusion Group_
+* Users or Workload identities
+  * What does this apply to?  Workload identities
+  * Include: All owned service principals
+  * Exclude: 
 * Cloud Apps or Actions
   * Select what this policy applies to: Cloud Apps
-  * Include: All Cloud Apps
+  * Include: All cloud apps
 * Conditions
-  * Include: Blocked IP Addresses
+  * Service principal risk
+  * Include: High, Medium, Low
 * Grant
   * Block Access
 
-### All Users - Block Countries with No Users
-* Create a New location (Countries)
-* Name: Block Countries
-* Select Determine location by IP addresses (IPv4 Only)
-* Select the Countries where signins should not be coming from.
-* Use the following KQL to validate (click here)
-* Create Conditional Access Policy:
-* Users
-  * Include: All Users
-  * Exclude: Breakglass, _Exclusion Group_
-* Cloud Apps or Actions
-  * Select what this policy applies to: Cloud Apps
-  * Include: All Cloud Apps
-* Conditions
-  * Include: Block Countries
-* Grant
-  * Block Access
-
+## User Based "Service Accounts" Recommended Policies
 ### Service Accounts - Block Untrusted Locations
 * Create Conditional Access Policy:
 * Users
@@ -452,6 +438,45 @@ _Missing the new Microsoft Security Portal_
 * Conditions
 * Grant
   * Block Access
+## Other Recommended Policies
+
+### All Users - Block Tor Exit Nodes
+* Use the following KQL to query log analytics to get a list of users coming from Tor Exit Nodes [Click Here](https://github.com/chadmcox/Azure_Active_Directory/blob/master/Log%20Analytics/query-SigninsfromKnownTorExitNodes.kql)
+* Create a New location (IP Ranges)
+* Name: Blocked IP Addresses
+* Upload list of IP's from here: [tor-exit-nodes.lst](https://raw.githubusercontent.com/SecOps-Institute/Tor-IP-Addresses/master/tor-exit-nodes.lst)
+* **Do not select** mark as trusted location
+* Create Conditional Access Policy:
+* Users
+  * Include: All Users
+  * Exclude: Breakglass, _Exclusion Group_
+* Cloud Apps or Actions
+  * Select what this policy applies to: Cloud Apps
+  * Include: All Cloud Apps
+* Conditions
+  * Include: Blocked IP Addresses
+* Grant
+  * Block Access
+
+### All Users - Block Countries with No Users
+* Create a New location (Countries)
+* Name: Block Countries
+* Select Determine location by IP addresses (IPv4 Only)
+* Select the Countries where signins should not be coming from.
+* Use the following KQL to validate (click here)
+* Create Conditional Access Policy:
+* Users
+  * Include: All Users
+  * Exclude: Breakglass, _Exclusion Group_
+* Cloud Apps or Actions
+  * Select what this policy applies to: Cloud Apps
+  * Include: All Cloud Apps
+* Conditions
+  * Include: Block Countries
+* Grant
+  * Block Access
+
+
 
 ## Reference
 * [Configure Conditional Access in Microsoft Defender for Endpoint](https://docs.microsoft.com/en-us/microsoft-365/security/defender-endpoint/configure-conditional-access?view=o365-worldwide)
