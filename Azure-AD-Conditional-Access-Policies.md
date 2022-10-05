@@ -242,6 +242,21 @@ _Requires P2 License_
 * Grant
   * Block Access
 
+### All Users - Sign-in Risk Require MFA for All Cloud Apps (Medium)
+_Requires P2 License_
+* Log Analytics query can be found here to look for impacted users: [query-AIPHighRiskAllCloudApps.kql](https://github.com/chadmcox/Azure_Active_Directory/blob/master/Log%20Analytics/query-AIPHighRiskAllCloudApps.kql)
+* Users
+  * Include: All Users
+  * Exclude: Guest, Breakglass, _Exclusion Group_
+* Cloud Apps or Actions
+  * Select what this policy applies to: Cloud apps
+  * Include: All Cloud Apps
+  * Exclude: None
+* Conditions
+  * Sign-in risk: High
+* Grant
+  * Block Access
+
 ### All Users - User Risk Block All Cloud Apps (high)
 _Requires P2 License_
 * Users
