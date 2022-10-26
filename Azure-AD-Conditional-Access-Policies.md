@@ -43,6 +43,9 @@
 * Grant
   * Block Access
 
+_if guest accounts need access make sure that mfa is forced on them_ 
+[Enforce multi-factor authentication for B2B guest users](https://learn.microsoft.com/en-us/azure/active-directory/external-identities/b2b-tutorial-require-mfa)
+
 ### Guest - Sign-in Risk Block All Cloud Apps (low,medium,high)
 _Requires P2 License_
 * Log Analytics query can be found here to look for impacted users: [query-AIPRiskyGuest.kql](https://github.com/chadmcox/Azure_Active_Directory/blob/master/Log%20Analytics/query-AIPRiskyGuest.kql)
