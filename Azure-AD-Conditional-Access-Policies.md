@@ -314,7 +314,6 @@ _Ideally SOC would investigate, self remediation using password change only if c
   * Block Access
 
 ### All Users - Sign-in Risk Block Microsoft Azure Management (low,medium,high)
-_Not needed if "All Users - Sign-in Risk Require MFA for All Cloud Apps (low,Medium,High)" is being used with no conditions_
 * Requires P2 License
 * Log Analytics Query can be found here to look for impacted users: [query-AIPRiskAzureManagement.kql](https://github.com/chadmcox/Azure_Active_Directory/blob/master/Log%20Analytics/query-AIPRiskAzureManagement.kql)
 * Users
