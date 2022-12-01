@@ -63,6 +63,7 @@ _Requires P2 License_
 _Ideally use a block over MFA, but MFA can be used if non spammable MFA is used_
 
 ### Guest - Always require MFA
+_added 12/1/2022_
 * Users
   * Include: Guest
   * Exclude: Breakglass, _Exclusion Group_
@@ -216,19 +217,21 @@ _Requires P2 License_
 
 _Note: this policy will more than likely break on premise sync accounts, make sure they are in the excludion group._
 
-### All Users - Require Compliant Device for All Cloud Apps
+### All Users - Require Compliant Device for Office 365
+_updated 12/1/2022
 * Users
   * Include: All Users
   * Exclude: Guest, Breakglass, _Exclusion Group_, Directory Role (Directory Sync Accounts)
 * Cloud Apps or Actions
   * Select what this policy applies to: Cloud apps
-  * Include: All Cloud Apps
+  * Include: Office 365
   * Exclude: None
 * Conditions
 * Grant
   * Grant Access
-  * Require Require device to be marked as compliant
-  * Require all the selected controls
+  * Require device to be marked as compliant
+  * Require Hybrid Azure AD joined device
+  * Require one of the selected controls
 
 _Note: this policy will more than likely break on premise sync accounts, make sure they are in the excludion group._
 
@@ -247,7 +250,8 @@ _Requires P2 License_
 * Grant
   * Block Access
 
-### All Users - Sign-in Risk Require MFA for All Cloud Apps (Medium)
+### All Users - Sign-in Risk Require MFA for All Cloud Apps (low,Medium,High)
+_block is preferred unless non spammable MFA methods are used_
 _Requires P2 License_
 * Log Analytics query can be found here to look for impacted users: [query-AIPHighRiskAllCloudApps.kql](https://github.com/chadmcox/Azure_Active_Directory/blob/master/Log%20Analytics/query-AIPHighRiskAllCloudApps.kql)
 * Users
@@ -263,6 +267,7 @@ _Requires P2 License_
   * Block Access
 
 ### All Users - User Risk Block All Cloud Apps (high)
+_Ideally SOC would investigate, self remediation using password change only if confidant in users MFA strengths_
 _Requires P2 License_
 * Users
   * Include: All Users
