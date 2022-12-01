@@ -46,7 +46,7 @@
 _if guest accounts need access make sure that mfa is forced on them_ 
 [Enforce multi-factor authentication for B2B guest users](https://learn.microsoft.com/en-us/azure/active-directory/external-identities/b2b-tutorial-require-mfa)
 
-### Guest - Sign-in Risk Block All Cloud Apps (low,medium,high)
+### Guest - Sign-in Risk Block All Cloud Apps (medium,high)
 _Requires P2 License_
 * Log Analytics query can be found here to look for impacted users: [query-AIPRiskyGuest.kql](https://github.com/chadmcox/Azure_Active_Directory/blob/master/Log%20Analytics/query-AIPRiskyGuest.kql)
 * Users
@@ -60,10 +60,11 @@ _Requires P2 License_
   * Sign-in risk: High, Medium, Low
 * Grant
   * Block Access
+_Ideally use a block over MFA, but MFA can be used if non spammable MFA is used_
 
-### Guest - Terms of use and Limit Session to 8 hours
+### Guest - Always require MFA
 * Users
-  * Include: All guest and external users
+  * Include: Guest
   * Exclude: Breakglass, _Exclusion Group_
 * Cloud Apps or Actions
   * Select what this policy applies to: Cloud apps
@@ -72,9 +73,10 @@ _Requires P2 License_
 * Conditions
 * Grant
   * Grant Access
-  * _Terms of Use Created_
-* Session
-  * Sign-in frequency: 8 Hours
+  * Require Multi-Factor Authentication
+  * Require all the selected controls
+
+
 
 ## Directory Roles
 
@@ -153,7 +155,7 @@ _Requires P2 License_
 * Grant
   * Block Access
 
-### Privileged Role Members - Sign-in Risk Block Security Information Registration (low,medium,high)
+### Privileged Role Members - Require Compliant Devices
 _Requires P2 License_
 * Users
   * Include: Directory Roles (Privileged Roles)
@@ -175,11 +177,11 @@ _Requires P2 License_
   * Include: All Cloud Apps
   * Exclude: None
 * Conditions
-  * Locations: 
-  * Include: All Locations
-  * Excludes: All trusted location
 * Grant
-  * Block Access
+  * Grant Access
+  * Require device to be marked as compliant
+  * Require Hybrid Azure AD joined device
+  * Require one of the selected controls
 
 ### Directory Sync Account - Sign-in Risk Block All Cloud Apps (low,medium,high)
 _Requires P2 License_
