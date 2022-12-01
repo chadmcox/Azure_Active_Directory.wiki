@@ -31,7 +31,7 @@
 ## Guest
 
 ### Guest - Block Microsoft Azure Management
-* Log Analytics query can be found here to look for impacted users: [query-GuestAccessingAzureManagement.kql](https://github.com/chadmcox/Azure_Active_Directory/blob/master/Log%20Analytics/query-GuestAccessingAzureManagement.kql)
+* Log Analytics query can be found here to use to find possible impacted users: [query-GuestAccessingAzureManagement.kql](https://github.com/chadmcox/Azure_Active_Directory/blob/master/Log%20Analytics/query-GuestAccessingAzureManagement.kql)
 * Users
   * Include: All guest and external users
   * Exclude: Breakglass, _Exclusion Group_
@@ -43,12 +43,9 @@
 * Grant
   * Block Access
 
-_if guest accounts need access make sure that mfa is forced on them_ 
-[Enforce multi-factor authentication for B2B guest users](https://learn.microsoft.com/en-us/azure/active-directory/external-identities/b2b-tutorial-require-mfa)
-
 ### Guest - Sign-in Risk Block All Cloud Apps (medium,high)
-_Requires P2 License_
-* Log Analytics query can be found here to look for impacted users: [query-AIPRiskyGuest.kql](https://github.com/chadmcox/Azure_Active_Directory/blob/master/Log%20Analytics/query-AIPRiskyGuest.kql)
+* Requires P2 License
+* Log Analytics query can be found here to use to find possible impacted users: [query-AIPRiskyGuest.kql](https://github.com/chadmcox/Azure_Active_Directory/blob/master/Log%20Analytics/query-AIPRiskyGuest.kql)
 * Users
   * Include: All guest and external users
   * Exclude: Breakglass, _Exclusion Group_
@@ -76,8 +73,6 @@ _added 12/1/2022_
   * Grant Access
   * Require Multi-Factor Authentication
   * Require all the selected controls
-
-
 
 ## Directory Roles
 
@@ -129,7 +124,7 @@ _added 12/1/2022_
   * Block Access
 
 ### Privileged Role Members - Sign-in Risk Block All Cloud Apps (low,medium,high)
-_Requires P2 License_
+* Requires P2 License
 * Users
   * Include: Directory Roles (Privileged Roles)
   * Exclude: Breakglass, _Exclusion Group_
@@ -143,7 +138,7 @@ _Requires P2 License_
   * Block Access
 
 ### Privileged Role Members - User Risk Block All Cloud Apps (low,medium,high)
-_Requires P2 License_
+* Requires P2 License
 * Users
   * Include: Directory Roles (Privileged Roles)
   * Exclude: Breakglass, _Exclusion Group_
@@ -158,6 +153,7 @@ _Requires P2 License_
 
 ### Privileged Role Members - Require Compliant Devices
 _added 12/1/2022_
+* Requires Intune License and Compliance Policies Created
 * Users
   * Include: Directory Roles (Privileged Roles)
   * Exclude: Breakglass, _Exclusion Group_
@@ -170,6 +166,7 @@ _added 12/1/2022_
   * Block Access
 
 ### Directory Sync Account - Block Non Trusted Networks
+* Requires Named Locations to be created and trusted 
 * Users
   * Include: Directory Role (Directory Sync Account)
   * Exclude: Breakglass, _Exclusion Group_
@@ -178,11 +175,12 @@ _added 12/1/2022_
   * Include: All Cloud Apps
   * Exclude: None
 * Conditions
+  * Locations
+  * Include: Any Location
+  * Exclude: All trusted locations
 * Grant
-  * Grant Access
-  * Require device to be marked as compliant
-  * Require Hybrid Azure AD joined device
-  * Require one of the selected controls
+  * Block Access
+
 
 ### Directory Sync Account - Sign-in Risk Block All Cloud Apps (low,medium,high)
 _Requires P2 License_
