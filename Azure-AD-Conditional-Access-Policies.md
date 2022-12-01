@@ -158,12 +158,15 @@ _added 12/1/2022_
   * Include: Directory Roles (Privileged Roles)
   * Exclude: Breakglass, _Exclusion Group_
 * Cloud Apps or Actions
-  * Select what this policy applies to: User Actions
-  * Register security information
+  * Select what this policy applies to: Cloud apps
+  * Include: All Cloud Apps
+  * Exclude: None
 * Conditions
-  * Sign-in risk: High, Medium, Low
 * Grant
-  * Block Access
+  * Grant Access
+  * Require device to be marked as compliant
+  * Require Hybrid Azure AD joined device
+  * Require one of the selected controls
 
 ### Directory Sync Account - Block Non Trusted Networks
 * Requires Named Locations to be created and trusted 
@@ -183,7 +186,7 @@ _added 12/1/2022_
 
 
 ### Directory Sync Account - Sign-in Risk Block All Cloud Apps (low,medium,high)
-_Requires P2 License_
+* Requires P2 License
 * Users
   * Include: Directory Roles (Directory Sync Account)
   * Exclude: Breakglass, _Exclusion Group_
@@ -199,6 +202,7 @@ _Requires P2 License_
 ## Devices
 ### All Devices - Require Compliant Device for Office 365
 _updated 12/1/2022_
+* Requires Intune License and Compliance Policies Created
 * Users
   * Include: All Users
   * Exclude: Guest, Breakglass, _Exclusion Group_, Directory Role (Directory Sync Accounts)
@@ -263,12 +267,10 @@ _added 12/1/2022_
 
 _Note: this policy will more than likely break on premise sync accounts, make sure the Directory Sync Accounts Role is in the exclusion group._
 
-
-
 ### All Users - Sign-in Risk Block All Cloud Apps (high)
 _block is preferred unless non spammable MFA methods are used_
-_Requires P2 License_
-* Log Analytics query can be found here to look for impacted users: [query-AIPHighRiskAllCloudApps.kql](https://github.com/chadmcox/Azure_Active_Directory/blob/master/Log%20Analytics/query-AIPHighRiskAllCloudApps.kql)
+* Requires P2 License
+* Log Analytics query can be found here to use to find possible impacted users: [query-AIPHighRiskAllCloudApps.kql](https://github.com/chadmcox/Azure_Active_Directory/blob/master/Log%20Analytics/query-AIPHighRiskAllCloudApps.kql)
 * Users
   * Include: All Users
   * Exclude: Guest, Breakglass, _Exclusion Group_
@@ -282,7 +284,7 @@ _Requires P2 License_
   * Block Access
 
 ### All Users - Sign-in Risk Require MFA for All Cloud Apps (low,Medium,High)
-_Requires P2 License_
+* Requires P2 License
 * Log Analytics query can be found here to look for impacted users: [query-AIPHighRiskAllCloudApps.kql](https://github.com/chadmcox/Azure_Active_Directory/blob/master/Log%20Analytics/query-AIPHighRiskAllCloudApps.kql)
 * Users
   * Include: All Users
@@ -298,7 +300,7 @@ _Requires P2 License_
 
 ### All Users - User Risk Block All Cloud Apps (high)
 _Ideally SOC would investigate, self remediation using password change only if confidant in users MFA strengths_
-_Requires P2 License_
+* Requires P2 License
 * Users
   * Include: All Users
   * Exclude: Guests, Breakglass, _Exclusion Group_
@@ -312,7 +314,8 @@ _Requires P2 License_
   * Block Access
 
 ### All Users - Sign-in Risk Block Microsoft Azure Management (low,medium,high)
-_Requires P2 License_
+_Not needed if "All Users - Sign-in Risk Require MFA for All Cloud Apps (low,Medium,High)" is being used with no conditions_
+* Requires P2 License
 * Log Analytics Query can be found here to look for impacted users: [query-AIPRiskAzureManagement.kql](https://github.com/chadmcox/Azure_Active_Directory/blob/master/Log%20Analytics/query-AIPRiskAzureManagement.kql)
 * Users
   * Include: All Users
@@ -327,7 +330,7 @@ _Requires P2 License_
   * Block Access
 
 ### All Users - Sign-in Risk Block Security Information Registration (medium,high)
-_Requires P2 License_
+* Requires P2 License
 * Users
   * Include: All Users
   * Exclude: Breakglass, _Exclusion Group_
@@ -398,7 +401,6 @@ _Not needed if "All Users - Require MFA for All Cloud Apps" was implemented with
 
 ### All Users - Require MFA for Defender Management Endpoints
 _Not needed if "All Users - Require MFA for All Cloud Apps" was implemented without any conditions_
-_Missing the new Microsoft Security Portal_
 * Users
   * Include: All Users
   * Exclude: Breakglass, _Exclusion Group_
@@ -411,7 +413,7 @@ _Missing the new Microsoft Security Portal_
   * Require Multi-Factor Authentication
   * Require all the selected controls
 
-### Privileged Role Members and Select Users - Allow Access to Microsoft Graph PowerShell and Explorer
+### Privileged Role Members and Select Users - Allow Access to Microsoft Graph PowerShell and Graph Explorer
 * Use the following KQL to query log analytics to get a list of users using (allowed to use) the endpoints [Click Here](https://github.com/chadmcox/Azure_Active_Directory/blob/master/Log%20Analytics/find-msolusage.kql)
 * Create a new Azure AD Group (name it something like _Graph CAP Exclusion_) and place the users allowed to access those endpoints into the group.  This group will be used for a exclusion to the conditional access policy.
 * Create a new conditional access policy
