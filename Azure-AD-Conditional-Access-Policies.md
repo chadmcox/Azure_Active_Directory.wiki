@@ -156,7 +156,6 @@ _Requires P2 License_
   * Block Access
 
 ### Privileged Role Members - Require Compliant Devices
-_Requires P2 License_
 * Users
   * Include: Directory Roles (Privileged Roles)
   * Exclude: Breakglass, _Exclusion Group_
