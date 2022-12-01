@@ -198,27 +198,9 @@ _Requires P2 License_
 * Grant
   * Block Access
 
-## All Users
-
-### All Users - Require MFA for All Cloud Apps
-* Log Analytics query can be found here to look for applications not getting mfa: [query-MFAPercentageperapp.kql](https://github.com/chadmcox/Azure_Active_Directory/blob/master/Log%20Analytics/query-MFAPercentageperapp.kql)
-* Users
-  * Include: All Users
-  * Exclude: Breakglass, _Exclusion Group_, Directory Role (Directory Sync Accounts)
-* Cloud Apps or Actions
-  * Select what this policy applies to: Cloud apps
-  * Include: All Cloud Apps
-  * Exclude: None
-* Conditions
-* Grant
-  * Grant Access
-  * Require Multi-Factor Authentication
-  * Require all the selected controls
-
-_Note: this policy will more than likely break on premise sync accounts, make sure they are in the excludion group._
-
-### All Users - Require Compliant Device for Office 365
-_updated 12/1/2022
+## Devices
+### All Devices - Require Compliant Device for Office 365
+_updated 12/1/2022_
 * Users
   * Include: All Users
   * Exclude: Guest, Breakglass, _Exclusion Group_, Directory Role (Directory Sync Accounts)
@@ -233,9 +215,60 @@ _updated 12/1/2022
   * Require Hybrid Azure AD joined device
   * Require one of the selected controls
 
-_Note: this policy will more than likely break on premise sync accounts, make sure they are in the excludion group._
+### All Devices - Block Exchange ActiveSync
+_added 12/1/2022_
+* Users
+  * Include: All Users
+  * Exclude: Breakglass, _Exclusion Group_,
+* Cloud Apps or Actions
+  * Select what this policy applies to: Cloud apps
+  * Include: Office 365 Exchange Online
+  * Exclude: None
+* Conditions
+   * Client apps
+   * Exchange ActiveSync clients
+* Grant
+  * Block Access
+
+### Unmanaged Devices - No Persistent Browser Session
+_added 12/1/2022_
+* Users
+  * Include: All Users
+  * Exclude: Breakglass, _Exclusion Group_,
+* Cloud Apps or Actions
+  * Select what this policy applies to: Cloud apps
+  * Include: All cloud apps
+  * Exclude: None
+* Conditions
+   * Filter for device
+   * device.isCompliant -ne True -or device.trustType -ne "ServerAD"
+* Session
+  * Sign-in frequency: 1 Hour
+  * Persistent browser session: Never persistent
+
+## All Users
+
+### All Users - Require MFA for All Cloud Apps
+* Log Analytics query can be found here to look for applications not getting mfa: [query-MFAPercentageperapp.kql](https://github.com/chadmcox/Azure_Active_Directory/blob/master/Log%20Analytics/query-MFAPercentageperapp.kql)
+* Users
+  * Include: All Users
+  * Exclude: Breakglass, _Exclusion Group_, Directory Role (Directory Sync Accounts), Guest
+* Cloud Apps or Actions
+  * Select what this policy applies to: Cloud apps
+  * Include: All Cloud Apps
+  * Exclude: None
+* Conditions
+* Grant
+  * Grant Access
+  * Require Multi-Factor Authentication
+  * Require all the selected controls
+
+_Note: this policy will more than likely break on premise sync accounts, make sure the Directory Sync Accounts Role is in the exclusion group._
+
+
 
 ### All Users - Sign-in Risk Block All Cloud Apps (high)
+_block is preferred unless non spammable MFA methods are used_
 _Requires P2 License_
 * Log Analytics query can be found here to look for impacted users: [query-AIPHighRiskAllCloudApps.kql](https://github.com/chadmcox/Azure_Active_Directory/blob/master/Log%20Analytics/query-AIPHighRiskAllCloudApps.kql)
 * Users
@@ -251,7 +284,6 @@ _Requires P2 License_
   * Block Access
 
 ### All Users - Sign-in Risk Require MFA for All Cloud Apps (low,Medium,High)
-_block is preferred unless non spammable MFA methods are used_
 _Requires P2 License_
 * Log Analytics query can be found here to look for impacted users: [query-AIPHighRiskAllCloudApps.kql](https://github.com/chadmcox/Azure_Active_Directory/blob/master/Log%20Analytics/query-AIPHighRiskAllCloudApps.kql)
 * Users
@@ -337,6 +369,7 @@ _Requires P2 License_
   * Block Access
 
 ### All Users - Require MFA for Microsoft Azure Management
+_Not needed if "All Users - Require MFA for All Cloud Apps" was implemented without any conditions_
 * Log Analytics Query can be found here to look for impacted users: [query-noMFAAzureManagement.kql](https://github.com/chadmcox/Azure_Active_Directory/blob/master/Log%20Analytics/query-noMFAAzureManagement.kql)
 * Users
   * Include: All Users
@@ -351,6 +384,7 @@ _Requires P2 License_
   * Require all the selected controls
 
 ### All Users - Require MFA for Microsoft Graph PowerShell and Explorer
+_Not needed if "All Users - Require MFA for All Cloud Apps" was implemented without any conditions_
 * Use the following KQL to query log analytics to get a list of users using (allowed to use) the endpoints [Click Here](https://github.com/chadmcox/Azure_Active_Directory/blob/master/Log%20Analytics/find-msolusage.kql)
 * Users
   * Include: All Users
@@ -365,6 +399,7 @@ _Requires P2 License_
   * Require all the selected controls
 
 ### All Users - Require MFA for Defender Management Endpoints
+_Not needed if "All Users - Require MFA for All Cloud Apps" was implemented without any conditions_
 _Missing the new Microsoft Security Portal_
 * Users
   * Include: All Users
