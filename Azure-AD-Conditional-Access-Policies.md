@@ -294,7 +294,7 @@ _block is preferred unless non spammable MFA methods are used_
   * Include: All Cloud Apps
   * Exclude: None
 * Conditions
-  * Sign-in risk: High
+  * Sign-in risk: High, Medium, Low
 * Grant
   * Block Access
 
