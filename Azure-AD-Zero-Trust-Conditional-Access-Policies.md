@@ -14,6 +14,21 @@ SigninLogs
 ### Conditional Access Policy Settings
 * Start Here
 ## Always require MFA from untrusted networks
+Protection Level: Starting
+### Log Analytics Query
+```
+let timerange=14d;
+AADNonInteractiveUserSignInLogs
+| union SigninLogs
+| where TimeGenerated > ago(timerange)
+| where NetworkLocationDetails !contains "trustedNamedLocation" and UserType <> "Guest"
+| where ResultType == 0 and AuthenticationRequirement == "singleFactorAuthentication"
+| where AppDisplayName  <> "Windows Sign In" and AppDisplayName <> "Microsoft Authentication Broker" and AppDisplayName <> 'Microsoft Account Controls V2'
+| extend TrustedLocation = tostring(iff(NetworkLocationDetails contains 'trustedNamedLocation', 'trustedNamedLocation',''))
+| distinct AppDisplayName,UserPrincipalName,ConditionalAccessStatus,AuthenticationRequirement, TrustedLocation, Category
+```
+### Conditional Access Policy Settings
+* Start Here
 ## Block clients that do not support modern authentication
 ## High risk users must change password
 ## Require approved apps on mobile devices
