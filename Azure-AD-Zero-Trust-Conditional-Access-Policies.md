@@ -1,32 +1,32 @@
-#Zero Trust Conditional Access Policies
+# Zero Trust Conditional Access Policies
 
-##Require MFA when sign-in risk is medium or high
+## Require MFA when sign-in risk is medium or high
 Protection Level: Starting
-###Log Analytics Query
+### Log Analytics Query
 ```
 //something
 ```
-###Conditional Access Policy Settings
+### Conditional Access Policy Settings
 * Start Here
-##Always require MFA from untrusted networks
-##Block clients that do not support modern authentication
-##High risk users must change password
-##Require approved apps on mobile devices
-##Require app protection on mobile devices
-##Require MFA when sign-in risk is low, medium, or high
-##Require compliant PCs and mobile devices for Office 365
-##No Persistent Browser and 1 Hour Session for Unmanaged Devices
-##Always require MFA
-##Block when sign-in risk is high
-##Block when user risk is high
-##Require privileged user to MFA
-##Block privileged user if sign-in risk is low, medium or high
-##Block Directory Sync Role Accounts from signing in from non trusted networks
-##Require guest to MFA for High and Medium Sign-in Risk
-##Require guest to MFA
-##Block access to SharePoint Online from apps on unmanaged devices
-##Use app-enforced Restrictions for browser access to Sharepoint Online
-##Block Exchange Active Sync
-##Monitor traffic from Unmanaged Devices using monitor only app control
-##Block download of files labeled with sensitive or classified from unmanaged devices using block downloads app control
-##Block download of files labeled classified from all devices
+## Always require MFA from untrusted networks
+## Block clients that do not support modern authentication
+## High risk users must change password
+## Require approved apps on mobile devices
+## Require app protection on mobile devices
+## Require MFA when sign-in risk is low, medium, or high
+## Require compliant PCs and mobile devices for Office 365
+## No Persistent Browser and 1 Hour Session for Unmanaged Devices
+## Always require MFA
+## Block when sign-in risk is high
+## Block when user risk is high
+## Require privileged user to MFA
+## Block privileged user if sign-in risk is low, medium or high
+## Block Directory Sync Role Accounts from signing in from non trusted networks
+## Require guest to MFA for High and Medium Sign-in Risk
+## Require guest to MFA
+## Block access to SharePoint Online from apps on unmanaged devices
+## Use app-enforced Restrictions for browser access to Sharepoint Online
+## Block Exchange Active Sync
+## Monitor traffic from Unmanaged Devices using monitor only app control
+## Block download of files labeled with sensitive or classified from unmanaged devices using block downloads app control
+## Block download of files labeled classified from all devices
