@@ -46,6 +46,17 @@ AADNonInteractiveUserSignInLogs
 ### Conditional Access Policy Settings
 * Start Here
 ## High risk users must change password
+Protection Level: Starting
+### Log Analytics Query
+```
+let timerange=14d;
+SigninLogs
+| where TimeGenerated > ago(timerange)
+| where RiskState == "atRisk" and RiskLevelAggregated == "high"
+| project AppDisplayName, UserPrincipalName, RiskLevelAggregated, RiskLevelDuringSignIn, RiskState, RiskDetail,IsRisky, RiskEventTypes_V2,MfaDetail,ConditionalAccessStatus,AuthenticationRequirement,ResultType
+```
+### Conditional Access Policy Settings
+* Start Here
 ## Require approved apps on mobile devices
 ## Require app protection on mobile devices
 ## Require MFA when sign-in risk is low, medium, or high
