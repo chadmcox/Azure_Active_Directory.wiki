@@ -4,10 +4,8 @@
 Protection Level: Starting
 ### Log Analytics Query
 ```
-let timerange=14d;
 SigninLogs
-| where TimeGenerated > ago(timerange)
-| where ResultType == 0
+| where TimeGenerated > ago(14d) and ResultType == 0
 | where RiskLevelDuringSignIn in ("high","medium")
 | project AppDisplayName, UserPrincipalName, RiskLevelAggregated, RiskLevelDuringSignIn, RiskState, RiskDetail, RiskEventTypes_V2, ConditionalAccessStatus, AuthenticationRequirement, Category
 ```
@@ -17,10 +15,9 @@ SigninLogs
 Protection Level: Starting
 ### Log Analytics Query
 ```
-let timerange=14d;
 AADNonInteractiveUserSignInLogs
 | union SigninLogs
-| where TimeGenerated > ago(timerange)
+| where TimeGenerated > ago(14d)
 | where NetworkLocationDetails !contains "trustedNamedLocation" and UserType <> "Guest"
 | where ResultType == 0 and AuthenticationRequirement == "singleFactorAuthentication"
 | where AppDisplayName  <> "Windows Sign In" and AppDisplayName <> "Microsoft Authentication Broker" and AppDisplayName <> 'Microsoft Account Controls V2'
@@ -34,10 +31,9 @@ AADNonInteractiveUserSignInLogs
 Protection Level: Starting
 ### Log Analytics Query
 ```
-let timerange=14d;
 AADNonInteractiveUserSignInLogs
 | union SigninLogs
-| where TimeGenerated > ago(timerange) and ResultType == 0
+| where TimeGenerated > ago(14d) and ResultType == 0
 | extend ClientAppUsed = iff(isempty(ClientAppUsed) == true, "Unknown", ClientAppUsed)  
 | extend isLegacyAuth = case(ClientAppUsed contains "Browser", "No", ClientAppUsed contains "Mobile Apps and Desktop clients", "No", ClientAppUsed contains "Exchange ActiveSync", "Yes", ClientAppUsed contains "Exchange Online PowerShell","Yes", ClientAppUsed contains "Unknown", "Unknown", "Yes") 
 | where isLegacyAuth == "Yes"
@@ -49,9 +45,8 @@ AADNonInteractiveUserSignInLogs
 Protection Level: Starting
 ### Log Analytics Query
 ```
-let timerange=14d;
 SigninLogs
-| where TimeGenerated > ago(timerange)
+| where TimeGenerated > ago(14d)
 | where RiskState == "atRisk" and RiskLevelAggregated == "high"
 | project AppDisplayName, UserPrincipalName, RiskLevelAggregated, RiskLevelDuringSignIn, RiskState, RiskDetail,IsRisky, RiskEventTypes_V2,MfaDetail,ConditionalAccessStatus,AuthenticationRequirement,ResultType
 ```
@@ -60,6 +55,16 @@ SigninLogs
 ## Require approved apps on mobile devices
 ## Require app protection on mobile devices
 ## Require MFA when sign-in risk is low, medium, or high
+Protection Level: Enterprise
+### Log Analytics Query
+```
+SigninLogs
+| where TimeGenerated > ago(14d) and ResultType == 0
+| where RiskLevelDuringSignIn in ("high","medium","low")
+| project AppDisplayName, UserPrincipalName, RiskLevelAggregated, RiskLevelDuringSignIn, RiskState, RiskDetail, RiskEventTypes_V2, ConditionalAccessStatus, AuthenticationRequirement, Category
+```
+### Conditional Access Policy Settings
+* Start Here
 ## Require compliant PCs and mobile devices for Office 365
 ## No Persistent Browser and 1 Hour Session for Unmanaged Devices
 ## Always require MFA
