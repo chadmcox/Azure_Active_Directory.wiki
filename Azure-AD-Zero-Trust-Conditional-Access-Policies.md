@@ -4,7 +4,12 @@
 Protection Level: Starting
 ### Log Analytics Query
 ```
-//something
+let timerange=30d;
+SigninLogs
+| where TimeGenerated > ago(timerange)
+| where ResultType == 0
+| where RiskLevelDuringSignIn in ("high","medium")
+| project AppDisplayName, UserPrincipalName, RiskLevelAggregated, RiskLevelDuringSignIn, RiskState, RiskDetail, RiskEventTypes_V2, ConditionalAccessStatus, AuthenticationRequirement, Category
 ```
 ### Conditional Access Policy Settings
 * Start Here
