@@ -111,6 +111,17 @@ SigninLogs
 ## Block access to SharePoint Online from apps on unmanaged devices
 ## Use app-enforced Restrictions for browser access to Sharepoint Online
 ## Block Exchange Active Sync
+Protection Level: Starting
+### Log Analytics Query
+```
+AADNonInteractiveUserSignInLogs
+| union SigninLogs
+| where TimeGenerated > ago(14d)
+| where ClientAppUsed contains "Exchange ActiveSync"
+| distinct   UserDisplayName, UserPrincipalName, AppDisplayName, ClientAppUsed, UserAgent, Category
+```
+### Conditional Access Policy Settings
+* Start Here
 ## Monitor traffic from Unmanaged Devices using monitor only app control
 ## Block download of files labeled with sensitive or classified from unmanaged devices using block downloads app control
 ## Block download of files labeled classified from all devices
