@@ -85,6 +85,21 @@ AADNonInteractiveUserSignInLogs
 ### Conditional Access Policy Settings
 * Start Here
 ## No Persistent Browser and 1 Hour Session for Unmanaged Devices
+Protection Level: Enterprise
+### Log Analytics Query
+```
+SigninLogs
+| where TimeGenerated > ago(14d) and ResultType == 0 and UserType <> "Guest"
+| extend trustType = tostring(DeviceDetail.trustType)
+| extend isCompliant = tostring(DeviceDetail.isCompliant)
+| extend deviceName = tostring(DeviceDetail.displayName)
+| extend os = tostring(DeviceDetail.operatingSystem)
+| extend TrustedLocation = tostring(iff(NetworkLocationDetails contains 'trustedNamedLocation', 'trustedNamedLocation',''))
+| where isCompliant <> 'true' and trustType <> "Hybrid Azure AD joined" and ClientAppUsed == "Browser"
+| distinct UserPrincipalName, os, deviceName, trustType, isCompliant, TrustedLocation
+```
+### Conditional Access Policy Settings
+* Start Here
 ## Always require MFA
 ## Block when sign-in risk is high
 ## Block when user risk is high
