@@ -108,6 +108,17 @@ SigninLogs
 ## Block Directory Sync Role Accounts from signing in from non trusted networks
 ## Require guest to MFA for High and Medium Sign-in Risk
 ## Require guest to MFA
+Protection Level: Starting
+### Log Analytics Query
+```
+SigninLogs
+| where TimeGenerated > ago(14d) and UserType == "Guest"
+| where ResultType == 0 and AuthenticationRequirement == "singleFactorAuthentication"
+| distinct AppDisplayName,UserPrincipalName,ConditionalAccessStatus,AuthenticationRequirement,Category
+| summarize apps=make_list(AppDisplayName) by UserPrincipalName,ConditionalAccessStatus,AuthenticationRequirement, Category
+```
+### Conditional Access Policy Settings
+* Start Here
 ## Block access to SharePoint Online from apps on unmanaged devices
 Protection Level: Starting
 ### Log Analytics Query
