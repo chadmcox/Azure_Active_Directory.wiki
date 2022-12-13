@@ -109,6 +109,21 @@ SigninLogs
 ## Require guest to MFA for High and Medium Sign-in Risk
 ## Require guest to MFA
 ## Block access to SharePoint Online from apps on unmanaged devices
+Protection Level: Starting
+### Log Analytics Query
+```
+SigninLogs
+| where TimeGenerated > ago(14d) and ResultType == 0 and UserType <> "Guest" and AppDisplayName == "Office 365 SharePoint Online"
+| extend trustType = tostring(DeviceDetail.trustType)
+| extend isCompliant = tostring(DeviceDetail.isCompliant)
+| extend deviceName = tostring(DeviceDetail.displayName)
+| extend os = tostring(DeviceDetail.operatingSystem)
+| extend TrustedLocation = tostring(iff(NetworkLocationDetails contains 'trustedNamedLocation', 'trustedNamedLocation',''))
+| where isCompliant <> 'true' and trustType <> "Hybrid Azure AD joined" and ClientAppUsed == "Browser"
+| distinct UserPrincipalName, os, deviceName, trustType, isCompliant, TrustedLocation, AppDisplayName
+```
+### Conditional Access Policy Settings
+* Start Here
 ## Use app-enforced Restrictions for browser access to Sharepoint Online
 ## Block Exchange Active Sync
 Protection Level: Starting
