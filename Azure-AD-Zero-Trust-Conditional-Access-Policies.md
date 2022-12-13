@@ -4,7 +4,7 @@
 Protection Level: Starting
 ### Log Analytics Query
 ```
-let timerange=30d;
+let timerange=14d;
 SigninLogs
 | where TimeGenerated > ago(timerange)
 | where ResultType == 0
