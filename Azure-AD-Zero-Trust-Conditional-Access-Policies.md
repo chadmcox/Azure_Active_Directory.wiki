@@ -107,6 +107,17 @@ SigninLogs
 ## Block privileged user if sign-in risk is low, medium or high
 ## Block Directory Sync Role Accounts from signing in from non trusted networks
 ## Require guest to MFA for High and Medium Sign-in Risk
+Protection Level: Starting
+### Log Analytics Query
+```
+SigninLogs
+| where TimeGenerated > ago(14d) and UserType == "Guest" and ResultType == 0
+| where RiskLevelDuringSignIn in ("high","medium")
+| distinct AppDisplayName,UserPrincipalName,ConditionalAccessStatus,AuthenticationRequirement,Category,RiskLevelDuringSignIn,RiskDetail
+| summarize apps=make_list(AppDisplayName) by UserPrincipalName,ConditionalAccessStatus,AuthenticationRequirement, RiskLevelDuringSignIn,RiskDetail
+```
+### Conditional Access Policy Settings
+* Start Here
 ## Require guest to MFA
 Protection Level: Starting
 ### Log Analytics Query
