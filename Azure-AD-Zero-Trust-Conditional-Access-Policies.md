@@ -106,6 +106,18 @@ SigninLogs
 ## Require privileged user to MFA
 ## Block privileged user if sign-in risk is low, medium or high
 ## Block Directory Sync Role Accounts from signing in from non trusted networks
+Protection Level: Starting
+### Log Analytics Query
+```
+AADNonInteractiveUserSignInLogs
+| union SigninLogs
+| where TimeGenerated > ago(14d) 
+| where UserPrincipalName startswith "Sync_"
+| extend TrustedLocation = tostring(iff(NetworkLocationDetails contains 'trustedNamedLocation', 'trustedNamedLocation','')) 
+| distinct IPAddress, TrustedLocation, UserPrincipalName
+```
+### Conditional Access Policy Settings
+* Start Here
 ## Require guest to MFA for High and Medium Sign-in Risk
 Protection Level: Starting
 ### Log Analytics Query
@@ -141,7 +153,7 @@ SigninLogs
 | extend deviceName = tostring(DeviceDetail.displayName)
 | extend os = tostring(DeviceDetail.operatingSystem)
 | extend TrustedLocation = tostring(iff(NetworkLocationDetails contains 'trustedNamedLocation', 'trustedNamedLocation',''))
-| where isCompliant <> 'true' and trustType <> "Hybrid Azure AD joined" and ClientAppUsed == "Browser"
+| where isCompliant <> 'true' and trustType <> "Hybrid Azure AD joined" and ClientAppUsed <> "Browser"
 | distinct UserPrincipalName, os, deviceName, trustType, isCompliant, TrustedLocation, AppDisplayName
 ```
 ### Conditional Access Policy Settings
