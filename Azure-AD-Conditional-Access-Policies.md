@@ -77,20 +77,20 @@ _added 12/1/2022_
 ## Directory Roles
 
 ### My list of "Privileged Roles" for these policies
-* Global Administrator
-* Privileged Role Administrator
-* Security Administrator
 * Application Administrator
-* Privileged Authentication Administrator
+* Authentication Administrator
 * Cloud Application Administrator
 * Conditional Access Administrator
-* Authentication Administrator
+* Exchange Administrator
+* Global Administrator
+* Helpdesk Administrator
 * Hybrid Identity Administrator
 * Password Administrator
-* User Administrator
-* Exchange Administrator
+* Privileged Authentication Administrator
+* Privileged Role Administrator
+* Security Administrator
 * SharePoint Administrator
-* Helpdesk Administrator
+* User Administrator
 
 ### Privileged Role Members - Always require MFA and Limit Session
 * Users
