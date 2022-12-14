@@ -28,8 +28,7 @@ AADNonInteractiveUserSignInLogs | union SigninLogs | where TimeGenerated > ago(1
 Protection Level: Starting
 ### Log Analytics Query
 ```
-SigninLogs
-| where TimeGenerated > ago(14d) | where RiskState == "atRisk" and RiskLevelAggregated == "high" | project AppDisplayName, UserPrincipalName, RiskLevelAggregated, RiskLevelDuringSignIn, RiskState, RiskDetail,IsRisky, RiskEventTypes_V2, MfaDetail, ConditionalAccessStatus, AuthenticationRequirement, ResultType
+SigninLogs | where TimeGenerated > ago(14d) | where RiskState == "atRisk" and RiskLevelAggregated == "high" | project AppDisplayName, UserPrincipalName, RiskLevelAggregated, RiskLevelDuringSignIn, RiskState, RiskDetail,IsRisky, RiskEventTypes_V2, MfaDetail, ConditionalAccessStatus, AuthenticationRequirement, ResultType
 ```
 ### Conditional Access Policy Settings
 * Start Here
@@ -39,8 +38,7 @@ SigninLogs
 Protection Level: Enterprise
 ### Log Analytics Query
 ```
-SigninLogs
-| where TimeGenerated > ago(14d) and ResultType == 0 | where RiskLevelDuringSignIn in ("high","medium","low") | project AppDisplayName, UserPrincipalName, RiskLevelAggregated, RiskLevelDuringSignIn, RiskState, RiskDetail, RiskEventTypes_V2, ConditionalAccessStatus, AuthenticationRequirement, Category
+SigninLogs | where TimeGenerated > ago(14d) and ResultType == 0 | where RiskLevelDuringSignIn in ("high","medium","low") | project AppDisplayName, UserPrincipalName, RiskLevelAggregated, RiskLevelDuringSignIn, RiskState, RiskDetail, RiskEventTypes_V2, ConditionalAccessStatus, AuthenticationRequirement, Category
 ```
 ### Conditional Access Policy Settings
 * Start Here
@@ -59,8 +57,7 @@ AADNonInteractiveUserSignInLogs | union SigninLogs | where TimeGenerated > ago(1
 Protection Level: Enterprise
 ### Log Analytics Query
 ```
-SigninLogs
-| where TimeGenerated > ago(14d) and ResultType == 0 and UserType <> "Guest" | extend trustType = tostring(DeviceDetail.trustType) | extend isCompliant = tostring(DeviceDetail.isCompliant) | extend deviceName = tostring(DeviceDetail.displayName) | extend os = tostring(DeviceDetail.operatingSystem) | extend TrustedLocation = tostring(iff(NetworkLocationDetails contains 'trustedNamedLocation', 'trustedNamedLocation','')) | where isCompliant <> 'true' and trustType <> "Hybrid Azure AD joined" and ClientAppUsed == "Browser" | distinct UserPrincipalName, os, deviceName, trustType, isCompliant, TrustedLocation
+SigninLogs | where TimeGenerated > ago(14d) and ResultType == 0 and UserType <> "Guest" | extend trustType = tostring(DeviceDetail.trustType) | extend isCompliant = tostring(DeviceDetail.isCompliant) | extend deviceName = tostring(DeviceDetail.displayName) | extend os = tostring(DeviceDetail.operatingSystem) | extend TrustedLocation = tostring(iff(NetworkLocationDetails contains 'trustedNamedLocation', 'trustedNamedLocation','')) | where isCompliant <> 'true' and trustType <> "Hybrid Azure AD joined" and ClientAppUsed == "Browser" | distinct UserPrincipalName, os, deviceName, trustType, isCompliant, TrustedLocation
 ```
 ### Conditional Access Policy Settings
 * Start Here
@@ -107,8 +104,7 @@ AADNonInteractiveUserSignInLogs | union SigninLogs | where TimeGenerated > ago(1
 Protection Level: Starting
 ### Log Analytics Query
 ```
-SigninLogs
-| where TimeGenerated > ago(14d) and UserType == "Guest" and ResultType == 0 | where RiskLevelDuringSignIn in ("high","medium") | distinct AppDisplayName,UserPrincipalName,ConditionalAccessStatus,AuthenticationRequirement,Category,RiskLevelDuringSignIn,RiskDetail | summarize apps=make_list(AppDisplayName) by UserPrincipalName,ConditionalAccessStatus,AuthenticationRequirement, RiskLevelDuringSignIn,RiskDetail
+SigninLogs | where TimeGenerated > ago(14d) and UserType == "Guest" and ResultType == 0 | where RiskLevelDuringSignIn in ("high","medium") | distinct AppDisplayName,UserPrincipalName,ConditionalAccessStatus,AuthenticationRequirement,Category,RiskLevelDuringSignIn,RiskDetail | summarize apps=make_list(AppDisplayName) by UserPrincipalName,ConditionalAccessStatus,AuthenticationRequirement, RiskLevelDuringSignIn,RiskDetail
 ```
 ### Conditional Access Policy Settings
 * Start Here
@@ -116,8 +112,7 @@ SigninLogs
 Protection Level: Starting
 ### Log Analytics Query
 ```
-SigninLogs
-| where TimeGenerated > ago(14d) and UserType == "Guest" | where ResultType == 0 and AuthenticationRequirement == "singleFactorAuthentication" | distinct AppDisplayName,UserPrincipalName,ConditionalAccessStatus,AuthenticationRequirement,Category | summarize apps=make_list(AppDisplayName) by UserPrincipalName,ConditionalAccessStatus,AuthenticationRequirement, Category
+SigninLogs | where TimeGenerated > ago(14d) and UserType == "Guest" | where ResultType == 0 and AuthenticationRequirement == "singleFactorAuthentication" | distinct AppDisplayName,UserPrincipalName,ConditionalAccessStatus,AuthenticationRequirement,Category | summarize apps=make_list(AppDisplayName) by UserPrincipalName,ConditionalAccessStatus,AuthenticationRequirement, Category
 ```
 ### Conditional Access Policy Settings
 * Start Here
@@ -125,9 +120,7 @@ SigninLogs
 Protection Level: Starting
 ### Log Analytics Query
 ```
-SigninLogs
-| where TimeGenerated > ago(14d) and ResultType == 0 and UserType <> "Guest" and AppDisplayName == "Office 365 SharePoint Online" | extend trustType = tostring(DeviceDetail.trustType) | extend isCompliant = tostring(DeviceDetail.isCompliant) | extend deviceName = tostring(DeviceDetail.displayName)
-| extend os = tostring(DeviceDetail.operatingSystem) | extend TrustedLocation = tostring(iff(NetworkLocationDetails contains 'trustedNamedLocation', 'trustedNamedLocation','')) | where isCompliant <> 'true' and trustType <> "Hybrid Azure AD joined" and ClientAppUsed <> "Browser" | distinct UserPrincipalName, os, deviceName, trustType, isCompliant, TrustedLocation, AppDisplayName
+SigninLogs | where TimeGenerated > ago(14d) and ResultType == 0 and UserType <> "Guest" and AppDisplayName == "Office 365 SharePoint Online" | extend trustType = tostring(DeviceDetail.trustType) | extend isCompliant = tostring(DeviceDetail.isCompliant) | extend deviceName = tostring(DeviceDetail.displayName) | extend os = tostring(DeviceDetail.operatingSystem) | extend TrustedLocation = tostring(iff(NetworkLocationDetails contains 'trustedNamedLocation', 'trustedNamedLocation','')) | where isCompliant <> 'true' and trustType <> "Hybrid Azure AD joined" and ClientAppUsed <> "Browser" | distinct UserPrincipalName, os, deviceName, trustType, isCompliant, TrustedLocation, AppDisplayName
 ```
 ### Conditional Access Policy Settings
 * Start Here
@@ -136,8 +129,7 @@ SigninLogs
 Protection Level: Starting
 ### Log Analytics Query
 ```
-AADNonInteractiveUserSignInLogs
-| union SigninLogs | where TimeGenerated > ago(14d) | where ClientAppUsed contains "Exchange ActiveSync" | distinct   UserDisplayName, UserPrincipalName, AppDisplayName, ClientAppUsed, UserAgent, Category
+AADNonInteractiveUserSignInLogs | union SigninLogs | where TimeGenerated > ago(14d) | where ClientAppUsed contains "Exchange ActiveSync" | distinct   UserDisplayName, UserPrincipalName, AppDisplayName, ClientAppUsed, UserAgent, Category
 ```
 ### Conditional Access Policy Settings
 * Start Here
