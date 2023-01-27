@@ -296,7 +296,7 @@ _block is preferred unless non spammable MFA methods are used_
 * Conditions
   * Sign-in risk: High, Medium, Low
 * Grant
-  * Block Access
+  * Require MFA
 
 ### All Users - User Risk Block All Cloud Apps (high)
 _Ideally SOC would investigate, self remediation using password change only if confidant in users MFA strengths_
