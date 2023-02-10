@@ -40,7 +40,7 @@ PS C:\> new-item 'c:\backup\conditional access policies' -type directory
 * Backup the policies
 ```
 # Export Conditional Access policies from graph to variable named caps
-PS C:\> Invoke-MgGraphRequest -Method GET -uri "https://graph.microsoft.com/v1.0/identity/conditionalAccess/policies" -OutputType PSObject | select -ExpandProperty value -OutVariable caps
+PS C:\> Invoke-MgGraphRequest -Method GET -uri "https://graph.microsoft.com/beta/identity/conditionalAccess/policies" -OutputType PSObject | select -ExpandProperty value -OutVariable caps
 
 # Write the conditional access policies to files
 PS C:\> $caps | foreach {$cap = $_;$cap | convertto-json -Depth 99 | out-file "c:\backup\conditional access policies\$(Get-Date -Format "yyyy_MM_dd") $($cap.displayname -replace("/"," ")).json"}
