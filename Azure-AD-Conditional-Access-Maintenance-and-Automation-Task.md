@@ -72,7 +72,7 @@ PS C:\> Connect-MgGraph -Scopes "Policy.Read.All", "Policy.ReadWrite.Conditional
 * Read the file and import the policy
 ```
 # Read the json and store in a variable as an object
-PS C:\> get-content 'c:\backup\conditional access policies\2022_04_06 All Users - Block Legacy Authentication.json' | convertfrom-json -OutVariable restorePolicy
+PS C:\> get-content 'c:\backup\conditional access policies\2022_04_06 All Users - Block Legacy Authentication.json' | convertfrom-json  | select displayName, state, sessionControls, conditions, grantControls -OutVariable restorePolicy
 
 # Using graph import the contents of the json
 PS C:\> Invoke-MgGraphRequest -Method POST -uri "https://graph.microsoft.com/v1.0/identity/conditionalAccess/policies" `
