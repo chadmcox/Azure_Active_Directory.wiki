@@ -37,5 +37,10 @@ No Guidance Yet
 
 [Click here to review Guest Maintenance and Automation Task](https://github.com/chadmcox/Azure_Active_Directory/wiki/Azure-AD-Guest-User-(B2B)-Maintenance-and-Automation-Task)
 
+# Restrict access to Enterprise Applications
+ * All enterprise applications should require assignments.  [Use the following script to find applications not configured](https://github.com/chadmcox/Azure_Active_Directory/tree/master/Applications#get-a-list-of-applications-that-allow-any-user-to-log-into-them)
+
+# Consider the following conditional access policies.
+
 
 * [Cross-tenant sign-in activity PowerShell script](https://docs.microsoft.com/en-us/azure/active-directory/external-identities/cross-tenant-access-overview#cross-tenant-sign-in-activity-powershell-script)
