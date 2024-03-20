@@ -1,6 +1,6 @@
 # Identity Protection
 * This does require Azure AD Premium 2
-[Navigate to the Identity Protection Pane](https://portal.azure.com/#blade/Microsoft_AAD_IAM/IdentityProtectionMenuBlade/Overview)
+* Navigate to the  [Identity Protection Pane](https://portal.azure.com/#blade/Microsoft_AAD_IAM/IdentityProtectionMenuBlade/Overview)
 
 ## Notes
 Clear all old alerts prior to leveraging:  [Scripts to help with this](https://github.com/chadmcox/Azure_Active_Directory/tree/master/Identity%20Protection)
