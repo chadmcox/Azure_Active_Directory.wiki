@@ -72,8 +72,7 @@ This is my current set of recommended risk based conditional access policies
 
 | Users | Cloud Apps or Actions | Conditions | Grant | Session |
 | --------------------- | --------------------- | --------------------- | --------------------- | --------------------- |
-| Include: All Users  <br /> Exclude: BreakGlass  | Include: All Cloud Apps  | User Risk: high <br /> 
-Device Filter: Include All Devices, <br /> Exclude -  isCompliant = True or <br /> TrustType = Microsoft Entra hybrid Joined | Block | |  
+| Include: All Users  <br /> Exclude: BreakGlass  | Include: All Cloud Apps  | User Risk: high <br /> Device Filter: Include All Devices, <br /> Exclude isCompliant = True or <br /> TrustType = Microsoft Entra hybrid Joined | Block | |  
 
 ---
 
