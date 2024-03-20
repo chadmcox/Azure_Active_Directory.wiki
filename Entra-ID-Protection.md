@@ -56,8 +56,8 @@ This is my current set of recommended risk based conditional access policies
 | Include: All Users  <br /> Exclude: BreakGlass  | Include: All Cloud Apps  | User Risk: high | Block | Sign-in frequency: Every time |  
 
 Review Workbook - Impact analysis of risk-based access policies
-* Impact summary of recommended risk-based access policies / High risk users not being blocked - Shows the number of users not being blocked with a high user risk.
-* Impact details: User risk scenarios / High risk users not being blocked by risk-based access policy - shows list of users that would have been impacted if policy is in place
+* Impact summary of recommended risk-based access policies / High risk users not being blocked - Shows the number of users not being blocked by a RBCA.
+* Impact details: User risk scenarios / High risk users not being blocked by risk-based access policy - shows list of users that would have been impacted if a RBCA was in place
 
 ---
 
@@ -73,8 +73,8 @@ Review Workbook - Impact analysis of risk-based access policies
 | Include: All Users  <br /> Exclude: BreakGlass  | Include: All Cloud Apps  | User Risk: high | Require password change | Sign-in frequency: Every time |  
 
 Review Workbook - Impact analysis of risk-based access policies
-* Impact summary of recommended risk-based access policies / High risk users not prompted for password change - Shows the number of users not being prompted to change password with a high user risk.
-* Impact details: User risk scenarios / High risk users not being prompted to change password by risk-based access policy - shows list of users that would have been impacted if policy is in place
+* Impact summary of recommended risk-based access policies / High risk users not prompted for password change - Shows the number of users not being prompted to change password with a RBCA.
+* Impact details: User risk scenarios / High risk users not being prompted to change password by risk-based access policy - shows list of users that would have been impacted if a RBCA was in place
 
 ---
 
