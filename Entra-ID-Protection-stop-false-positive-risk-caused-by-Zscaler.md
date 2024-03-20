@@ -1,11 +1,11 @@
 If you are reading this your organization probably has a conditional access policy in place that only requires multifactor authentication from untrusted networks.  The issue is when an organization leverages solutions like ZScaler or Umbrella it looks like the user is traveling all over the United  States or World.  Unfortunately Entra ID Protection struggles with this and usually starts flagging the sign-in risk which could end up either blocking the user or repeatedly prompts the user to provide MFA and if you trust the location the MFA requirement usually goes away, which makes it seem like not a good solution.
 
-## First my soap box: 
-if you want to do what is truly recommended all sign-ins should require a trusted or compliant device and some sort of multifactor authentication. Which means trusted locations are rarely used by conditional access policies.
+## My recommendation: 
+_if you want to do what is truly recommended all sign-ins should require a trusted or compliant device and some sort of multifactor authentication. Which means trusted locations are rarely used by conditional access policies._
 
-Here is how I have solved this with multiple organizations.
+## Here is how I have solved this with multiple organizations.
 
-## Using this list of IP egress, create a named location.
+# Using this list of IP egress, create a named location.
 
 Zscaler Egress IP ranges and Future Data Centers (18)
 https://config.zscaler.com/zscaler.net/cenr
