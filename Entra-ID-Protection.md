@@ -54,6 +54,10 @@ This is my current set of recommended risk based conditional access policies
 | --------------------- | --------------------- | --------------------- | --------------------- | --------------------- |
 | Include: All Users  <br /> Exclude: BreakGlass  | Include: All Cloud Apps  | User Risk: high | Block | Sign-in frequency: Every time |  
 
+Review Workbook - Impact analysis of risk-based access policies
+* Impact summary of recommended risk-based access policies / High risk users not being blocked - Shows the number of users not being blocked with a high user risk.
+* Impact details: User risk scenarios / High risk users not being blocked by risk-based access policy - shows list of users that would have been impacted if policy is in place
+
 ---
 
 ### High user risk require password change
@@ -66,6 +70,10 @@ This is my current set of recommended risk based conditional access policies
 | Users | Cloud Apps or Actions | Conditions | Grant | Session |
 | --------------------- | --------------------- | --------------------- | --------------------- | --------------------- |
 | Include: All Users  <br /> Exclude: BreakGlass  | Include: All Cloud Apps  | User Risk: high | Require password change | Sign-in frequency: Every time |  
+
+Review Workbook - Impact analysis of risk-based access policies
+* Impact summary of recommended risk-based access policies / High risk users not prompted for password change - Shows the number of users not being prompted to change password with a high user risk.
+* Impact details: User risk scenarios / High risk users not being prompted to change password by risk-based access policy - shows list of users that would have been impacted if policy is in place
 
 ---
 
@@ -89,6 +97,10 @@ This is my current set of recommended risk based conditional access policies
 | --------------------- | --------------------- | --------------------- | --------------------- | --------------------- |
 | Include: All Users  <br /> Exclude: BreakGlass  | Include: All Cloud Apps  | Sign-in Risk: high | Block | Sign-in frequency: Every time |  
 
+Review Workbook - Impact analysis of risk-based access policies
+* Impact summary of recommended risk-based access policies / High risk sign-ins not being blocked - Shows the number of users not being blocked by a RBCA.
+* Impact details: Sign-in risk policy scenarios / High risk sign-ins not being blocked by risk-based access policy - shows list of users that would have been impacted if RBCA was in place
+
 ---
 
 ### Medium and high sign-in require MFA all cloud apps
@@ -101,6 +113,10 @@ This is my current set of recommended risk based conditional access policies
 | --------------------- | --------------------- | --------------------- | --------------------- | --------------------- |
 | Include: All Users  <br /> Exclude: BreakGlass  | Include: All Cloud Apps  | Sign-in Risk: high, Medium | Require Multifactor | Sign-in Frequency: Every time |  
 
+Review Workbook - Impact analysis of risk-based access policies
+* Impact summary of recommended risk-based access policies / High risk sign-ins not remediated using multifactor authentication
+ - Shows the number of users not being prompted to MFA by a RBCA.
+* Impact details: Sign-in risk policy scenarios / High risk sign-ins not self-remediating using multifactor authentication by risk-based access policy - shows list of users that would have been impacted if RBCA was in place
 ---
 
 ### Low, medium and high sign-in risk block register security information
