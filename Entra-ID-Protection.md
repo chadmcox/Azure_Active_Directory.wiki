@@ -55,6 +55,7 @@ This is my current set of recommended risk based conditional access policies
 * Use when self service password reset and password write back is enabled on Entra ID tenant. Including in federation environments
 * Should only be allowed from trusted or compliant devices.
 * User must be registered and enabled for sspr or they are blocked.
+* [Common Conditional Access policy: User risk-based password change](https://learn.microsoft.com/en-us/entra/identity/conditional-access/howto-conditional-access-policy-risk-user)
 
 | Users | Cloud Apps or Actions | Conditions | Grant | Session |
 | --------------------- | --------------------- | --------------------- | --------------------- | --------------------- |
