@@ -87,7 +87,7 @@ This is my current set of recommended risk based conditional access policies
 
 ---
 
-### Medium and High sign-in require MFA all cloud apps
+### Medium and high sign-in require MFA all cloud apps
 * Should be used when users are registered for MFA while using cloud authentication.
 * Is supported when using a federated IDP like Ping, Okta, ADFS, or Duo when enforceMfaByFederatedIdp is set
 * Recommended by CIS
@@ -99,7 +99,7 @@ This is my current set of recommended risk based conditional access policies
 
 ---
 
-### Low, Medium and High sign-in risk block register security information
+### Low, medium and high sign-in risk block register security information
 * Use when wanting to provide most protection to the tenant.
 * Should be set even with federated authentication to protect poorly managed in cloud accounts like shared mailboxes.
 * Goal is to prevent a user from being able to register security information with any kind of sign-in risk.
