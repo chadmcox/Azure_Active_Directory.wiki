@@ -15,7 +15,7 @@ When using federated authentication it is possible to leverage multifactor authe
 * [Set federatedIdpMfaBehavior to enforceMfaByFederatedIdp](https://learn.microsoft.com/en-us/entra/identity/authentication/how-to-migrate-mfa-server-to-mfa-with-federation#set-federatedidpmfabehavior-to-enforcemfabyfederatedidp)
 * [#AzureAD Identity Protection adds support for federated identities! - Microsoft Community Hub](https://techcommunity.microsoft.com/t5/microsoft-entra-blog/azuread-identity-protection-adds-support-for-federated/ba-p/244328)
 
-To self remediate sig-in risk
+To self remediate sign-in risk
 * For cloud authentication user must be registered for Azure MFA
 * Review Workbook - Impact analysis of risk-based access policies / Risky sign-ins remediated by multifactor authentication - shows users that remediated a sign-in risk by providing MFA.
 
