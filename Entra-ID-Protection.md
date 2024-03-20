@@ -109,10 +109,11 @@ This is my current set of recommended risk based conditional access policies
 
 ---
 
-### Low, medium and high block Microsoft Management Endpoints
+### Low, medium and high block Microsoft management endpoints
 * Use when wanting to provide most protection to the tenant.
 * If any chance there is a sign-in risk when a users is trying to manage a component of Microsoft 365 or Azure they should be blocked.
-* Will need to work with a peer to clear the block.
+* Will need to work with a peer to clear the risk.
+* [Here is the list of applications affected by this policy](https://learn.microsoft.com/en-us/entra/identity/conditional-access/concept-conditional-access-cloud-apps#microsoft-admin-portals)
 
 | Users | Cloud Apps or Actions | Conditions | Grant | Session |
 | --------------------- | --------------------- | --------------------- | --------------------- | --------------------- |
@@ -120,18 +121,15 @@ This is my current set of recommended risk based conditional access policies
 
 ---
 
-### Block privileged role members when sign-in risk is low, medium and high
-
+### Low, medium and high sign-in risk block highly privileged role members
+* Use when wanting to provide most protection to the tenant.
+* **Privileged Role Members** = Directory Roles (Application Administrator,Authentication Administrator,Cloud Application Administrator,Conditional Access Administrator,Exchange Administrator,Global Administrator,Helpdesk Administrator,Hybrid Identity Administrator,Password Administrator,Privileged Authentication Administrator,Privileged Role Administrator,Security Administrator,SharePoint Administrator,User Administrator)
+* Include the directory sync account - Directory Role (Directory Sync Account)
+* Will need to work with a peer to clear the risk.
 
 | Users | Cloud Apps or Actions | Conditions | Grant | Session |
 | --------------------- | --------------------- | --------------------- | --------------------- | --------------------- |
 | Include: Role - privileged roles   <br /> Exclude: BreakGlass  | Include: All Cloud Apps  | Sign-in Risk: low, medium, high | Block | Sign-in frequency: Every time |  
-
- **Prereq:** Identity Protection Requires P2 License
-
- **Comment:** Microsoft incident response team says that it is common to see bad actors elevate into a role and usually from a IP/location that is flagged as risky.  This conditional access policy will make sure to block the privileged role member if any risk is detected during sign-in.
- 
- **Log Analytics Queries (KQL) against AAD Signin Logs**
  
 ---
 
