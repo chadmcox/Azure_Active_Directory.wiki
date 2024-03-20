@@ -4,16 +4,11 @@
 
 ## Notes
 * Clear all old alerts prior to leveraging:  [Scripts to help with this](https://github.com/chadmcox/Azure_Active_Directory/tree/master/Identity%20Protection)
-* Old alerts could lead to unexpected behavior when users log in
+* Old alerts could lead to unexpected behavior when users signs-in
 
-
-## Identity Protection User risk policy
-* Conditional Access Policy is created, Leave this OFF
-* [Reference Azure AD Conditional Access Link](https://github.com/chadmcox/Azure_Active_Directory/wiki/Azure-AD-Conditional-Access-Policies)
-
-## Identity Protection Sign-in risk policy
-* Conditional Access Policy is created, Leave this OFF
-* [Reference Azure AD Conditional Access Link](https://github.com/chadmcox/Azure_Active_Directory/wiki/Azure-AD-Conditional-Access-Policies)
+## Legacy Identity Protection Policies
+* User risk policy - should be turned off
+* Sign-in risk policy - should be turned off
 
 ## Identity Protection MFA registration policy
 * Assignments
@@ -30,3 +25,7 @@
 ## Identity Protection Weekly digest
 * Add users that need to be notified
 * Alert on user risk level at or above: Yes
+
+## Identity Protection Settings
+This is something you should use if you have password hash sync enable, included for federated authentication.
+* Allow on-premises password change to reset user risk, select enable
