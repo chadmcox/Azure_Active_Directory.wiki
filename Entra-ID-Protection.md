@@ -39,15 +39,39 @@ This is something you should use if you have password hash sync enable, included
 # Recommended Risk Based Conditional Access Policies
 This is my current set of recommended risk based conditional access policies
 
-### Block all users when user risk is high
+### High user risk block all cloud apps
 * Use when self service password reset and password write back is not enabled on Entra ID tenant.
 * Use when wanting to provide most protection to the tenant.
+* Requires for someone to research and respond to high users risk as they come in. (Usually Security Operations)
+* Allow on-premises password change to reset user risk will help with user risk clean up.
 
 | Users | Cloud Apps or Actions | Conditions | Grant | Session |
 | --------------------- | --------------------- | --------------------- | --------------------- | --------------------- |
 | Include: All Users  <br /> Exclude: BreakGlass  | Include: All Cloud Apps  | User Risk: high | Block | |  
 
-  
+---
+
+### High user risk require password change
+* Use when self service password reset and password write back is enabled on Entra ID tenant. Including in federation environments
+* Should only be allowed from trusted or compliant devices.
+* User must be registered and enabled for sspr or they are blocked.
+
+| Users | Cloud Apps or Actions | Conditions | Grant | Session |
+| --------------------- | --------------------- | --------------------- | --------------------- | --------------------- |
+| Include: All Users  <br /> Exclude: BreakGlass  | Include: All Cloud Apps  | User Risk: high | Require password change | |  
+
+---
+
+### High user risk block all cloud apps when using untrusted or not compliant devices
+* Should be used when leveraging the require password change policy. This policy will make sure users not on trusted or compliant devices will be blocked.
+* Requires for someone to research and respond to high users risk as they come in. (Usually Security Operations)
+* Allow on-premises password change to reset user risk will help with user risk clean up.
+
+| Users | Cloud Apps or Actions | Conditions | Grant | Session |
+| --------------------- | --------------------- | --------------------- | --------------------- | --------------------- |
+| Include: All Users  <br /> Exclude: BreakGlass  | Include: All Cloud Apps  | User Risk: high <br /> 
+Device Filter: Include All Devices, Exclude -  isCompliant = True or TrustType = Microsoft Entra hybrid Joined | Block | |  
+
 ---
 
 ### Block all users when sign-in risk is high
