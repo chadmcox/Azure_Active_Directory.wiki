@@ -44,6 +44,7 @@ This is my current set of recommended risk based conditional access policies
 * Use when wanting to provide most protection to the tenant.
 * Requires for someone to research and respond to high users risk as they come in. (Usually Security Operations)
 * Allow on-premises password change to reset user risk will help with user risk clean up.
+* Recommended by CISA
 
 | Users | Cloud Apps or Actions | Conditions | Grant | Session |
 | --------------------- | --------------------- | --------------------- | --------------------- | --------------------- |
@@ -55,16 +56,17 @@ This is my current set of recommended risk based conditional access policies
 * Use when self service password reset and password write back is enabled on Entra ID tenant. Including in federation environments
 * Should only be allowed from trusted or compliant devices.
 * User must be registered and enabled for sspr or they are blocked.
+* Recommended by CIS
 * [Common Conditional Access policy: User risk-based password change](https://learn.microsoft.com/en-us/entra/identity/conditional-access/howto-conditional-access-policy-risk-user)
 
 | Users | Cloud Apps or Actions | Conditions | Grant | Session |
 | --------------------- | --------------------- | --------------------- | --------------------- | --------------------- |
-| Include: All Users  <br /> Exclude: BreakGlass  | Include: All Cloud Apps  | User Risk: high | Require password change | |  
+| Include: All Users  <br /> Exclude: BreakGlass  | Include: All Cloud Apps  | User Risk: high | Require password change | Sign-in frequency: Every time |  
 
 ---
 
 ### High user risk block all cloud apps when using untrusted or not compliant devices
-* Should be used when leveraging the require password change policy. This policy will make sure users not on trusted or compliant devices will be blocked.
+* Should be used when leveraging the require password change policy. This policy will make sure users not on trusted or compliant devices will be blocked from changing their password.
 * Requires for someone to research and respond to high users risk as they come in. (Usually Security Operations)
 * Allow on-premises password change to reset user risk will help with user risk clean up.
 
@@ -75,19 +77,15 @@ Device Filter: Include All Devices, Exclude -  isCompliant = True or TrustType =
 
 ---
 
-### Block all users when sign-in risk is high
+### High sign-in risk block all cloud apps
+* Should be used when users are not registered for MFA while using cloud authentication.
+* Use when wanting to provide most protection to the tenant.
+* Recommended by CISA
 
 | Users | Cloud Apps or Actions | Conditions | Grant | Session |
 | --------------------- | --------------------- | --------------------- | --------------------- | --------------------- |
 | Include: All Users  <br /> Exclude: BreakGlass  | Include: All Cloud Apps  | Sign-in Risk: high | Block | |  
 
- **Prereq:** Identity Protection Requires P2 License
-
- **Comment:** Microsoft General recommendation is to require MFA.  Every security document from Microsoft incident response team says this is not enough and that blocks must be performed. This policy will block users that are flagged with a high user risk.
- 
- **Log Analytics Queries (KQL) against AAD Signin Logs**
-  * [Possible impact if all user are blocked with high sign-in risk](https://github.com/chadmcox/Azure_Active_Directory/blob/master/Log%20Analytics/Conditional%20Access%20Policy/User%20Scenerios/Possible%20impact%20if%20all%20user%20are%20blocked%20with%20high%20sign-in%20risk.kql)
- 
 ---
 
 ### Block privileged role members when sign-in risk is low, medium and high
