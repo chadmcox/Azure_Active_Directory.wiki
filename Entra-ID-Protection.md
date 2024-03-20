@@ -4,10 +4,11 @@
 
 ## Notes
 Clear all old alerts prior to leveraging:  [Scripts to help with this](https://github.com/chadmcox/Azure_Active_Directory/tree/master/Identity%20Protection)
-* Old alerts could lead to unexpected behavior when users signs-in
+* Old alerts could lead to unexpected behavior when users signs-in.
+
 Make sure all trusted networks have been identified and created in a trusted name location
 * Use the workbook: [Workbook: Impact analysis of risk-based access policies](https://learn.microsoft.com/en-us/entra/id-protection/workbook-risk-based-policy-impact) to identify none trusted networks that are used by multiple users.  Work with network team to make sure they should be trusted.
-* if using Zscaler or some other proxy solution with shared IP egresses, refer to [Entra ID Protection stop false positive risk caused by Zscaler](https://github.com/chadmcox/Azure_Active_Directory/wiki/Entra-ID-Protection-stop-false-positive-risk-caused-by-Zscaler)
+* if using Zscaler or some other proxy solution with shared IP egresses, refer to [Entra ID Protection stop false positive risk caused by Zscaler](https://github.com/chadmcox/Azure_Active_Directory/wiki/Entra-ID-Protection-stop-false-positive-risk-caused-by-Zscaler).
 
 ## Legacy Identity Protection Policies
 * User risk policy - should be turned off
