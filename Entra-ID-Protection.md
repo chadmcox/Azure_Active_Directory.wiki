@@ -14,6 +14,8 @@ Make sure all trusted networks have been identified and created in a trusted nam
 * User risk policy - should be turned off
 * Sign-in risk policy - should be turned off
 
+[Migrate risk policies to Conditional Access](https://learn.microsoft.com/en-us/entra/id-protection/howto-identity-protection-configure-risk-policies#migrate-risk-policies-to-conditional-access)
+
 ## Identity Protection MFA registration policy
 * Assignments
   * Include: All Users
