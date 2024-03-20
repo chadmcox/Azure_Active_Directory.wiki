@@ -98,6 +98,16 @@ This is my current set of recommended risk based conditional access policies
 
 ---
 
+### Low, Medium and High sign-in risk block register security information
+* Use when wanting to provide most protection to the tenant.
+* Goal is to prevent a user from being able to register security information with any kind of sign-in risk.
+
+| Users | Cloud Apps or Actions | Conditions | Grant | Session |
+| --------------------- | --------------------- | --------------------- | --------------------- | --------------------- |
+| Include: All Users   <br /> Exclude: Guest, BreakGlass  | User actions: <br /> Register Security Information  | Sign-in Risk: low, <br /> medium, <br /> high | Block | |  
+
+---
+
 ### Block privileged role members when sign-in risk is low, medium and high
 
 | Users | Cloud Apps or Actions | Conditions | Grant | Session |
@@ -156,15 +166,4 @@ This is my current set of recommended risk based conditional access policies
  
 ---
 
-### Block internal users from register security information when sign in risk is low, medium and high
 
-| Users | Cloud Apps or Actions | Conditions | Grant | Session |
-| --------------------- | --------------------- | --------------------- | --------------------- | --------------------- |
-| Include: All Users   <br /> Exclude: Guest, BreakGlass  | User actions: <br /> Register Security Information  | Sign-in Risk: low, <br /> medium, <br /> high | Block | |  
-
- **Prereq:**
-
- **Comment:** It is common for bad actors to register their own MFA after successfully password sparying an account that hasnt registered MFA already.  This conditional access policy will make sure to block mfa registration if any risk is detected during sign-in.
- 
- **Log Analytics Queries (KQL) against AAD Signin Logs**
-  * [Possible impact if block MFA registration with any sign-in risk](https://github.com/chadmcox/Azure_Active_Directory/blob/master/Log%20Analytics/Conditional%20Access%20Policy/User%20Scenerios/Possible%20impact%20if%20block%20MFA%20registration%20with%20any%20sign-in%20risk.kql)
