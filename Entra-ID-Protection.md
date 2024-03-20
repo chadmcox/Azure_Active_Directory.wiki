@@ -100,6 +100,7 @@ This is my current set of recommended risk based conditional access policies
 
 ### Low, Medium and High sign-in risk block register security information
 * Use when wanting to provide most protection to the tenant.
+* Should be set even with federated authentication to protect poorly managed in cloud accounts like shared mailboxes.
 * Goal is to prevent a user from being able to register security information with any kind of sign-in risk.
 
 | Users | Cloud Apps or Actions | Conditions | Grant | Session |
@@ -108,7 +109,19 @@ This is my current set of recommended risk based conditional access policies
 
 ---
 
+### Low, medium and high block Microsoft Management Endpoints
+* Use when wanting to provide most protection to the tenant.
+* If any chance there is a sign-in risk when a users is trying to manage a component of Microsoft 365 or Azure they should be blocked.
+* Will need to work with a peer to clear the block.
+
+| Users | Cloud Apps or Actions | Conditions | Grant | Session |
+| --------------------- | --------------------- | --------------------- | --------------------- | --------------------- |
+| Include: All users <br /> Exclude: BreakGlass  | Include: Microsoft Admin Portals, <br /> Windows Azure Service Management API | Sign-in Risk: low, <br /> medium, <br /> high | Block |  |  
+
+---
+
 ### Block privileged role members when sign-in risk is low, medium and high
+
 
 | Users | Cloud Apps or Actions | Conditions | Grant | Session |
 | --------------------- | --------------------- | --------------------- | --------------------- | --------------------- |
@@ -133,21 +146,6 @@ This is my current set of recommended risk based conditional access policies
  **Comment:** Microsoft incident response team says that it is common to see bad actors elevate into a role, usually from a IP/location that is flagged as risky and perform action that triggers user risk.  This conditional access policy will make sure to block the privileged role member if any user risk is detected.
  
  **Log Analytics Queries (KQL) against AAD Signin Logs**
- 
----
-
-### Block all users access to Microsoft Management Endpoints (Microsoft Azure Management, Microsoft Graph Command Line Tools and Graph Explorer) when sign-in risk is low, medium and high
-
-| Users | Cloud Apps or Actions | Conditions | Grant | Session |
-| --------------------- | --------------------- | --------------------- | --------------------- | --------------------- |
-| Include: All users <br /> Exclude: BreakGlass  | Include: Microsoft Admin Portals, <br /> Microsoft Azure Management | Sign-in Risk: low, <br /> medium, <br /> high | Block |  |  
-
- **Prereq:** Identity Protection Requires P2 License
-
- **Comment:** This conditional access policy will block users that are trying to access a management endpoint when any sign-in risk is detected.
- 
- **Log Analytics Queries (KQL) against AAD Signin Logs**
-  * [Possible impact if users are blocked for all sign-in risk against microsoft management endpoints](https://github.com/chadmcox/Azure_Active_Directory/blob/master/Log%20Analytics/Conditional%20Access%20Policy/User%20Scenerios/Possible%20impact%20if%20users%20are%20blocked%20for%20all%20sign-in%20risk%20against%20microsoft%20management%20endpoints.kql)
  
 ---
 
