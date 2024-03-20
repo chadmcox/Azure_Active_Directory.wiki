@@ -40,6 +40,7 @@ When using federated authentication it is possible to leverage multifactor authe
 ## Identity protection settings
 This is something you should use if you have password hash sync enable, included for federated authentication.
 * Allow on-premises password change to reset user risk, select enable
+* If enabled Review Workbook - Impact analysis of risk-based access policies / User risk remediated by on-premise password change - _shows the number of users that have leveraged this feature to remediate a user risk._
 
 # Recommended risk based conditional access policies
 This is my current set of recommended risk based conditional access policies
