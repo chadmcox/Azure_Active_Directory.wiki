@@ -10,7 +10,7 @@ Make sure all trusted networks have been identified and created in a trusted nam
 * Use the workbook: [Workbook: Impact analysis of risk-based access policies](https://learn.microsoft.com/en-us/entra/id-protection/workbook-risk-based-policy-impact) to identify non trusted networks that are used by multiple users.  Work with network team to make sure they should be trusted.
 * If using Zscaler or some other proxy solution with shared IP egresses, refer to [Entra ID Protection stop false positive risk caused by Zscaler](https://github.com/chadmcox/Azure_Active_Directory/wiki/Entra-ID-Protection-stop-false-positive-risk-caused-by-Zscaler).
 
-When using federated authentication it is possible to leverage multifactor authentication (supported by Okta, Ping, ADFS and others)
+When using federated authentication it is possible to leverage multifactor authentication (supported by Okta, Ping, ADFS and others) to remediate sign-in risk.
 * [Set federatedIdpMfaBehavior to enforceMfaByFederatedIdp](https://learn.microsoft.com/en-us/entra/identity/authentication/how-to-migrate-mfa-server-to-mfa-with-federation#set-federatedidpmfabehavior-to-enforcemfabyfederatedidp)
 * [#AzureAD Identity Protection adds support for federated identities! - Microsoft Community Hub](https://techcommunity.microsoft.com/t5/microsoft-entra-blog/azuread-identity-protection-adds-support-for-federated/ba-p/244328)
 
