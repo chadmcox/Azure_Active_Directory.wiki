@@ -114,8 +114,7 @@ Review Workbook - Impact analysis of risk-based access policies
 | Include: All Users  <br /> Exclude: BreakGlass  | Include: All Cloud Apps  | Sign-in Risk: high, Medium | Require Multifactor | Sign-in Frequency: Every time |  
 
 Review Workbook - Impact analysis of risk-based access policies
-* Impact summary of recommended risk-based access policies / High risk sign-ins not remediated using multifactor authentication
- - Shows the number of users not being prompted to MFA by a RBCA.
+* Impact summary of recommended risk-based access policies / High risk sign-ins not remediated using multifactor authentication  - Shows the number of users not being prompted to MFA by a RBCA.
 * Impact details: Sign-in risk policy scenarios / High risk sign-ins not self-remediating using multifactor authentication by risk-based access policy - shows list of users that would have been impacted if RBCA was in place
 ---
 
