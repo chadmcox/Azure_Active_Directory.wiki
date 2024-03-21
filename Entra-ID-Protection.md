@@ -4,7 +4,7 @@
 
 ## Notes
 Clear all old user risk prior to enabling any user risk based policy:  
-*[Scripts I wrote to help with this](https://github.com/chadmcox/Azure_Active_Directory/tree/master/Identity%20Protection)
+* [Scripts I wrote to help with this](https://github.com/chadmcox/Azure_Active_Directory/tree/master/Identity%20Protection)
 * Old user risk could lead to unexpected behavior when users signs-in.  Ideally all low and medium risk will be cleaned up via script and all high should be reviewed and manually remediated.
 
 Make sure all trusted networks have been identified and created in a trusted name location
