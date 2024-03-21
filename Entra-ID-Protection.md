@@ -54,6 +54,11 @@ This is something you should use if you have password hash sync enable, included
 
 # Recommended risk based conditional access policies
 This is my current set of recommended risk based conditional access policies
+I have written several KQL queries to run in either the log analytics attached to Entra ID or Defender XDR.
+* [RBCA Impact](https://github.com/chadmcox/Azure_Active_Directory/tree/master/Log%20Analytics/RBCA%20Impact)
+* [Identity Protection Queries](https://github.com/chadmcox/Azure_Active_Directory/tree/master/Log%20Analytics/Identity%20Protection%20Queries)
+* [Defender XDR KQL](https://github.com/chadmcox/Sentinel-and-Defender-Queries/tree/main/Defender)
+
 
 ### High user risk block all cloud apps
 * Use when self service password reset and password write back is not enabled on Entra ID tenant.
