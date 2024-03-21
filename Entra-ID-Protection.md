@@ -181,4 +181,16 @@ Review Workbook - Impact analysis of risk-based access policies
 
 ---
 
+### Low, medium and high sign-in risk block Microsoft Intune Enrollment
+* **Use when wanting to provide most protection to the tenant.**
+* Goal is to prevent a user from being able to register a device with any kind of sign-in risk.
 
+| Users | Cloud Apps or Actions | Conditions | Grant | Session |
+| --------------------- | --------------------- | --------------------- | --------------------- | --------------------- |
+| Include: All Users   <br /> Exclude: Guest, BreakGlass  | Include: Microsoft Intune Enrollment  | Sign-in Risk: low, <br /> medium, <br /> high | Block | Sign-in frequency: Every time |  
+
+---
+
+# References
+* [Advice for incident responders on recovery from systemic identity compromises](https://www.microsoft.com/en-us/security/blog/2020/12/21/advice-for-incident-responders-on-recovery-from-systemic-identity-compromises/)
+* [DEV-0537 criminal actor targeting organizations for data exfiltration and destruction](https://www.microsoft.com/en-us/security/blog/2022/03/22/dev-0537-criminal-actor-targeting-organizations-for-data-exfiltration-and-destruction/)
