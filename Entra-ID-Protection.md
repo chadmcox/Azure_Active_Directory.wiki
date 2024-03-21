@@ -20,7 +20,7 @@ To self remediate sign-in risk
 * Review Workbook - Impact analysis of risk-based access policies / Risky sign-ins remediated by multifactor authentication - shows users that remediated a sign-in risk by providing MFA.
 
 To self remediate user risk
-* Self service password reset and password write back need to be enabled for either cloud authentication and federated authentication.
+* Self service password reset and password write back need to be enabled for either cloud authentication or federated authentication.
 * Review Workbook - Impact analysis of risk-based access policies / User risk remediated by password reset - shows if any users have changed password that reset a user risk
 * MFA does not remediate user risk and could make it so that users are prompted over and over.  Consider using a block over requiring MFA.
 
