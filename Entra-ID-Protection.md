@@ -44,7 +44,7 @@ To self remediate user risk
 
 ## Identity protection weekly digest
 * Add users that need to be notified
-* Alert on user risk level at or above: Yes
+* Send weekly digest emails: Yes
 
 ## Identity protection settings
 This is something you should use if you have password hash sync enable, included for federated authentication.
