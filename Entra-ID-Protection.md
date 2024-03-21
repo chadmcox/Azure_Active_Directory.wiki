@@ -53,8 +53,7 @@ This is something you should use if you have password hash sync enable, included
 * If enabled Review Workbook - Impact analysis of risk-based access policies / User risk remediated by on-premise password change - _shows the number of users that have leveraged this feature to remediate a user risk._
 
 # Recommended risk based conditional access policies
-This is my current set of recommended risk based conditional access policies
-I have written several KQL queries to run in either the log analytics attached to Entra ID or Defender XDR.
+This is my current set of recommended risk based conditional access policies. I have written several KQL queries to run in either the log analytics attached to Entra ID or Defender XDR. These queries will help make decisions on certain policies.
 * [RBCA Impact](https://github.com/chadmcox/Azure_Active_Directory/tree/master/Log%20Analytics/RBCA%20Impact)
 * [Identity Protection Queries](https://github.com/chadmcox/Azure_Active_Directory/tree/master/Log%20Analytics/Identity%20Protection%20Queries)
 * [Defender XDR KQL](https://github.com/chadmcox/Sentinel-and-Defender-Queries/tree/main/Defender)
