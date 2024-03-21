@@ -54,7 +54,8 @@ This is something you should use if you have password hash sync enable, included
 
 ## Workbook - Impact analysis of risk-based access policies
 * Requires Entra ID logs to be integrated with log analytics.
-* This workbook provides information based on successful sign-ins based on specific scenarios.
+* This workbook provides information based on successful sign-ins for specific scenarios.
+* Provides who is not being protected by a RBCA.
 * Provides information about remediation or block results from potential RBCA.
 * Provides untrusted networks that are being accessed by multiple users.
 
