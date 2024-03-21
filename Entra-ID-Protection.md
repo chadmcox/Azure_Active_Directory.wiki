@@ -22,6 +22,7 @@ To self remediate sign-in risk
 To self remediate user risk
 * Self service password reset and password write back need to be enabled for either cloud authentication and federated authentication.
 * Review Workbook - Impact analysis of risk-based access policies / User risk remediated by password reset - shows if any users have changed password that reset a user risk
+* MFA does not remediate user risk and could make it so that users are prompted over and over.  Consider using a block over requiring MFA.
 
 ## Legacy identity protection policies
 * User risk policy - should be turned off
@@ -56,7 +57,7 @@ This is my current set of recommended risk based conditional access policies
 
 ### High user risk block all cloud apps
 * Use when self service password reset and password write back is not enabled on Entra ID tenant.
-* Use when wanting to provide most protection to the tenant.
+* **Use when wanting to provide most protection to the tenant.**
 * Requires for someone to research and respond to high users risk as they come in. (Usually Security Operations)
 * Allow on-premises password change to reset user risk will help with user risk clean up.
 * Recommended by CISA
@@ -73,7 +74,7 @@ Review Workbook - Impact analysis of risk-based access policies
 
 ### High user risk require password change
 * Use when self service password reset and password write back is enabled on Entra ID tenant. Including in federation environments
-* Should only be allowed from trusted or compliant devices.
+* **Should only be allowed from trusted or compliant devices.**
 * User must be registered and enabled for sspr or they are blocked.
 * Recommended by CIS
 * [Common Conditional Access policy: User risk-based password change](https://learn.microsoft.com/en-us/entra/identity/conditional-access/howto-conditional-access-policy-risk-user)
@@ -101,7 +102,7 @@ Review Workbook - Impact analysis of risk-based access policies
 
 ### High sign-in risk block all cloud apps
 * Should be used when users are not registered for MFA while using cloud authentication.
-* Use when wanting to provide most protection to the tenant.
+* **Use when wanting to provide most protection to the tenant.**
 * Recommended by CISA
 
 | Users | Cloud Apps or Actions | Conditions | Grant | Session |
@@ -130,7 +131,7 @@ Review Workbook - Impact analysis of risk-based access policies
 ---
 
 ### Low, medium and high sign-in risk block register security information
-* Use when wanting to provide most protection to the tenant.
+* **Use when wanting to provide most protection to the tenant.**
 * Should be set even with federated authentication to protect poorly managed in cloud accounts like shared mailboxes.
 * Goal is to prevent a user from being able to register security information with any kind of sign-in risk.
 
@@ -141,7 +142,7 @@ Review Workbook - Impact analysis of risk-based access policies
 ---
 
 ### Low, medium and high block Microsoft management endpoints
-* Use when wanting to provide most protection to the tenant.
+* **Use when wanting to provide most protection to the tenant.**
 * If any chance there is a sign-in risk when a users is trying to manage a component of Microsoft 365 or Azure they should be blocked.
 * Will need to work with a peer to clear the risk.
 * [Here is the list of applications affected by this policy](https://learn.microsoft.com/en-us/entra/identity/conditional-access/concept-conditional-access-cloud-apps#microsoft-admin-portals)
@@ -153,7 +154,7 @@ Review Workbook - Impact analysis of risk-based access policies
 ---
 
 ### Low, medium and high sign-in risk block highly privileged role members
-* Use when wanting to provide most protection to the tenant.
+* **Use when wanting to provide most protection to the tenant.**
 * **Privileged Role Members** = Directory Roles (Application Administrator,Authentication Administrator,Cloud Application Administrator,Conditional Access Administrator,Exchange Administrator,Global Administrator,Helpdesk Administrator,Hybrid Identity Administrator,Password Administrator,Privileged Authentication Administrator,Privileged Role Administrator,Security Administrator,SharePoint Administrator,User Administrator)
 * ***Include the directory sync account - Directory Role (Directory Sync Account)***
 * Will need to work with a peer to clear the risk.
@@ -165,7 +166,7 @@ Review Workbook - Impact analysis of risk-based access policies
 ---
 
 ### Low, medium and high user risk block highly privileged role members
-* Use when wanting to provide most protection to the tenant.
+* **Use when wanting to provide most protection to the tenant.**
 * **Privileged Role Members** = Directory Roles (Application Administrator,Authentication Administrator,Cloud Application Administrator,Conditional Access Administrator,Exchange Administrator,Global Administrator,Helpdesk Administrator,Hybrid Identity Administrator,Password Administrator,Privileged Authentication Administrator,Privileged Role Administrator,Security Administrator,SharePoint Administrator,User Administrator)
 * ***Include the directory sync account - Directory Role (Directory Sync Account)***
 * Will need to work with a peer to clear the risk.
