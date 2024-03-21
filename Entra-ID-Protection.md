@@ -48,6 +48,7 @@ To self remediate user risk
 ## Identity protection settings
 This is something you should use if you have password hash sync enable, included for federated authentication.
 * Allow on-premises password change to reset user risk, select enable
+* [Remediate User Risks in Microsoft Entra ID Protection Through On-premises Password Changes](https://techcommunity.microsoft.com/t5/microsoft-entra-blog/remediate-user-risks-in-microsoft-entra-id-protection-through-on/ba-p/3773129)
 * If enabled Review Workbook - Impact analysis of risk-based access policies / User risk remediated by on-premise password change - _shows the number of users that have leveraged this feature to remediate a user risk._
 
 # Recommended risk based conditional access policies
