@@ -4,7 +4,7 @@
 * [Azure AD Groups](https://github.com/chadmcox/Azure_Active_Directory/wiki/Azure-AD-Groups)
 * [Azure AD Enterprise Applications](https://github.com/chadmcox/Azure_Active_Directory/wiki/Azure-AD-Enterprise-Applications)
 * [Azure AD Conditional Access Policies](https://github.com/chadmcox/Azure_Active_Directory/wiki/Azure-AD-Conditional-Access-Policies)
-* [Azure AD Identity Protection](https://github.com/chadmcox/Azure_Active_Directory/wiki/Azure-AD-Identity-Protection)
+* [Entra ID Identity Protection](https://github.com/chadmcox/Azure_Active_Directory/wiki/Entra-ID-Protection)
 * [Azure AD Multi Factor Authentication](https://github.com/chadmcox/Azure_Active_Directory/wiki/Azure-AD-Multi-Factor-Authentication)
 * [Azure AD Self Service Password Reset](https://github.com/chadmcox/Azure_Active_Directory/wiki/Azure-AD-Self-Service-Password-Reset)
 
