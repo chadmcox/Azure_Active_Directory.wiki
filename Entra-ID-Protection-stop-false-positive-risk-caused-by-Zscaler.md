@@ -30,3 +30,6 @@ In Entra ID the workbook section has a new workbook called Impact analysis of ri
 8. Place the policy in report only, test it then follow your change request process and get it enabled.
 	
 Next up will be to set back up the conditional access policy that requires MFA when a medium or high sign-in risk is detected.
+
+I'm also being told that enabling this might be an answer.
+[Understanding Source IP Anchoring](https://help.zscaler.com/zia/understanding-source-ip-anchoring)
