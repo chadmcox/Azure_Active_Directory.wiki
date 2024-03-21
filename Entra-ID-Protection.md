@@ -52,7 +52,7 @@ This is something you should use if you have password hash sync enable, included
 * [Remediate User Risks in Microsoft Entra ID Protection Through On-premises Password Changes](https://techcommunity.microsoft.com/t5/microsoft-entra-blog/remediate-user-risks-in-microsoft-entra-id-protection-through-on/ba-p/3773129)
 * If enabled Review Workbook - Impact analysis of risk-based access policies / User risk remediated by on-premise password change - _shows the number of users that have leveraged this feature to remediate a user risk._
 
-# Workbook - Impact analysis of risk-based access policies
+## Workbook - Impact analysis of risk-based access policies
 * Requires Entra ID logs to be integrated with log analytics.
 * This workbook provides information based on successful sign-ins based on specific scenarios.
 * Provides information about remediation or block results from potential RBCA.
