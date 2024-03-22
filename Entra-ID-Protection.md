@@ -126,7 +126,7 @@ Review Workbook - Impact analysis of risk-based access policies
 
 ---
 
-### Medium and high sign-in require MFA all cloud apps
+### Medium and high sign-in risk require MFA all cloud apps
 * Should be used when users are registered for MFA while using cloud authentication.
 * Is supported when using a federated IDP like Ping, Okta, ADFS, or Duo when enforceMfaByFederatedIdp is set
 * Recommended by CIS
@@ -152,7 +152,7 @@ Review Workbook - Impact analysis of risk-based access policies
 
 ---
 
-### Low, medium and high block Microsoft management endpoints
+### Low, medium and high sign-in risk block Microsoft management endpoints
 * **Use when wanting to provide most protection to the tenant.**
 * If any chance there is a sign-in risk when a users is trying to manage a component of Microsoft 365 or Azure they should be blocked.
 * Will need to work with a peer to clear the risk.
