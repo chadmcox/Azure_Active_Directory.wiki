@@ -25,8 +25,8 @@ To self remediate user risk
 * MFA does not remediate user risk and could make it so that users are prompted over and over.  Consider using a block over requiring MFA.
 
 ## Legacy identity protection policies
-* User risk policy - should be turned off
-* Sign-in risk policy - should be turned off
+* User risk policy - should be Disabled
+* Sign-in risk policy - should be Disabled
 
 [Migrate risk policies to Conditional Access](https://learn.microsoft.com/en-us/entra/id-protection/howto-identity-protection-configure-risk-policies#migrate-risk-policies-to-conditional-access)
 
