@@ -168,7 +168,7 @@ Review Workbook - Impact analysis of risk-based access policies
 ### Low, medium and high sign-in risk block highly privileged role members
 * **Use when wanting to provide most protection to the tenant.**
 * **Privileged Role Members** = Directory Roles (Application Administrator,Authentication Administrator,Cloud Application Administrator,Conditional Access Administrator,Exchange Administrator,Global Administrator,Helpdesk Administrator,Hybrid Identity Administrator,Password Administrator,Privileged Authentication Administrator,Privileged Role Administrator,Security Administrator,SharePoint Administrator,User Administrator)
-* ***Include the directory sync account - Directory Role (Directory Sync Account)***
+* ***Include the directory sync account - Directory Role (Directory Sync Account) or create a separate conditional access policy***
 * Will need to work with a peer to clear the risk.
 
 | Users | Cloud Apps or Actions | Conditions | Grant | Session |
@@ -180,7 +180,7 @@ Review Workbook - Impact analysis of risk-based access policies
 ### Low, medium and high user risk block highly privileged role members
 * **Use when wanting to provide most protection to the tenant.**
 * **Privileged Role Members** = Directory Roles (Application Administrator,Authentication Administrator,Cloud Application Administrator,Conditional Access Administrator,Exchange Administrator,Global Administrator,Helpdesk Administrator,Hybrid Identity Administrator,Password Administrator,Privileged Authentication Administrator,Privileged Role Administrator,Security Administrator,SharePoint Administrator,User Administrator)
-* ***Include the directory sync account - Directory Role (Directory Sync Account)***
+* ***Include the directory sync account - Directory Role (Directory Sync Account) or create a separate conditional access policy***
 * Will need to work with a peer to clear the risk.
 
 | Users | Cloud Apps or Actions | Conditions | Grant | Session |
