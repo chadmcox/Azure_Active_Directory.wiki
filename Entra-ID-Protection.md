@@ -31,6 +31,7 @@ To self remediate user risk
 * Password change will not remediate a sign-in risk
 * When combined it is not an **or** its **and**, which means both risk types have to be meet.
 
+# Identity protection recommended configuration
 ## Legacy identity protection policies
 * User risk policy - should be Disabled
 * Sign-in risk policy - should be Disabled
