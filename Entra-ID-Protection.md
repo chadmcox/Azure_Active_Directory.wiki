@@ -28,9 +28,9 @@ To self remediate user risk
 
 ## Things you should know!!
 * Do not combine user risk policies and sign-in risk policy into the same risk based conditional access policy.  
+* When combined it is not an **or** its **and**, which means both risk types have to be meet.
 * MFA will not remediate a user risk, the user will probably get bombarded with prompts.
 * Password change will not remediate a sign-in risk
-* When combined it is not an **or** its **and**, which means both risk types have to be meet.
 
 # Identity protection recommended configuration
 ## Legacy identity protection policies
