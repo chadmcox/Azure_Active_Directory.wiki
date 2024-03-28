@@ -25,6 +25,12 @@ To self remediate user risk
 * Review Workbook - Impact analysis of risk-based access policies / User risk remediated by password reset - shows if any users have changed password that reset a user risk
 * MFA does not remediate user risk and could make it so that users are prompted over and over.  Consider using a block over requiring MFA.
 
+**Things you should know!!**
+* Do not combine user risk policies and sign-in risk policy into the same risk based conditional access policy.  
+* MFA will not remediate a user risk, the user will probably get bombarded with prompts.
+* Password change will not remediate a sign-in risk
+* When combined it is not a **or** its **and**, which means both risk types have to be meet.
+
 ## Legacy identity protection policies
 * User risk policy - should be Disabled
 * Sign-in risk policy - should be Disabled
