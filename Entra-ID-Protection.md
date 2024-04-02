@@ -37,6 +37,9 @@ To self remediate user risk
 * User risk policy - should be Disabled
 * Sign-in risk policy - should be Disabled
 
+These are set to retire according to article May 2024 will no longer be able to enable and by July 2024 will no longer be able to modify.
+[April's what's new to Entra Id](https://techcommunity.microsoft.com/t5/microsoft-entra-blog/what-s-new-in-microsoft-entra/ba-p/3796391)
+
 [Migrate risk policies to Conditional Access](https://learn.microsoft.com/en-us/entra/id-protection/howto-identity-protection-configure-risk-policies#migrate-risk-policies-to-conditional-access)
 
 ## Identity protection MFA registration policy
