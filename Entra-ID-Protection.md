@@ -78,21 +78,6 @@ This is my current set of recommended risk based conditional access policies. I 
 * [Defender XDR KQL](https://github.com/chadmcox/Sentinel-and-Defender-Queries/tree/main/Defender)
 
 
-### High user risk block all cloud apps
-* Use when self service password reset and password write back is not enabled on Entra ID tenant.
-* **Use when wanting to provide most protection to the tenant.**
-* Requires for someone to research and respond to high users risk as they come in. (Usually Security Operations)
-* Allow on-premises password change to reset user risk will help with user risk clean up.
-* Recommended by CISA
-
-| Users | Cloud Apps or Actions | Conditions | Grant | Session |
-| --------------------- | --------------------- | --------------------- | --------------------- | --------------------- |
-| Include: All Users  <br /> Exclude: BreakGlass  | Include: All Cloud Apps  | User Risk: high | Block | Sign-in frequency: Every time |  
-
-Review Workbook - Impact analysis of risk-based access policies
-* Impact summary of recommended risk-based access policies / High risk users not being blocked - Shows the number of users not being blocked by a RBCA.
-* Impact details: User risk scenarios / High risk users not being blocked by risk-based access policy - shows list of users that would have been impacted if a RBCA was in place
-
 ---
 
 ### High user risk require password change
@@ -120,21 +105,6 @@ Review Workbook - Impact analysis of risk-based access policies
 | Users | Cloud Apps or Actions | Conditions | Grant | Session |
 | --------------------- | --------------------- | --------------------- | --------------------- | --------------------- |
 | Include: All Users  <br /> Exclude: BreakGlass  | Include: All Cloud Apps  | User Risk: high <br /> Device Filter: Include All Devices, <br /> Exclude isCompliant = True or <br /> TrustType = Microsoft Entra hybrid Joined | Block | Sign-in frequency: Every time |  
-
----
-
-### High sign-in risk block all cloud apps
-* Should be used when users are not registered for MFA while using cloud authentication.
-* **Use when wanting to provide most protection to the tenant.**
-* Recommended by CISA
-
-| Users | Cloud Apps or Actions | Conditions | Grant | Session |
-| --------------------- | --------------------- | --------------------- | --------------------- | --------------------- |
-| Include: All Users  <br /> Exclude: BreakGlass  | Include: All Cloud Apps  | Sign-in Risk: high | Block | Sign-in frequency: Every time |  
-
-Review Workbook - Impact analysis of risk-based access policies
-* Impact summary of recommended risk-based access policies / High risk sign-ins not being blocked - Shows the number of users not being blocked by a RBCA.
-* Impact details: Sign-in risk policy scenarios / High risk sign-ins not being blocked by risk-based access policy - shows list of users that would have been impacted if RBCA was in place
 
 ---
 
@@ -207,6 +177,38 @@ Review Workbook - Impact analysis of risk-based access policies
 | Users | Cloud Apps or Actions | Conditions | Grant | Session |
 | --------------------- | --------------------- | --------------------- | --------------------- | --------------------- |
 | Include: All Users   <br /> Exclude: Guest, BreakGlass  | Include: Microsoft Intune Enrollment  | Sign-in Risk: low, <br /> medium, <br /> high | Block | Sign-in frequency: Every time |  
+
+---
+
+### High user risk block all cloud apps
+* Use when self service password reset and password write back is not enabled on Entra ID tenant.
+* **Use when wanting to provide most protection to the tenant.**
+* Requires for someone to research and respond to high users risk as they come in. (Usually Security Operations)
+* Allow on-premises password change to reset user risk will help with user risk clean up.
+* Recommended by CISA
+
+| Users | Cloud Apps or Actions | Conditions | Grant | Session |
+| --------------------- | --------------------- | --------------------- | --------------------- | --------------------- |
+| Include: All Users  <br /> Exclude: BreakGlass  | Include: All Cloud Apps  | User Risk: high | Block | Sign-in frequency: Every time |  
+
+Review Workbook - Impact analysis of risk-based access policies
+* Impact summary of recommended risk-based access policies / High risk users not being blocked - Shows the number of users not being blocked by a RBCA.
+* Impact details: User risk scenarios / High risk users not being blocked by risk-based access policy - shows list of users that would have been impacted if a RBCA was in place
+
+---
+
+### High sign-in risk block all cloud apps
+* Should be used when users are not registered for MFA while using cloud authentication.
+* **Use when wanting to provide most protection to the tenant.**
+* Recommended by CISA
+
+| Users | Cloud Apps or Actions | Conditions | Grant | Session |
+| --------------------- | --------------------- | --------------------- | --------------------- | --------------------- |
+| Include: All Users  <br /> Exclude: BreakGlass  | Include: All Cloud Apps  | Sign-in Risk: high | Block | Sign-in frequency: Every time |  
+
+Review Workbook - Impact analysis of risk-based access policies
+* Impact summary of recommended risk-based access policies / High risk sign-ins not being blocked - Shows the number of users not being blocked by a RBCA.
+* Impact details: Sign-in risk policy scenarios / High risk sign-ins not being blocked by risk-based access policy - shows list of users that would have been impacted if RBCA was in place
 
 ---
 
