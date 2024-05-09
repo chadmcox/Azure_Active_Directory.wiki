@@ -213,6 +213,8 @@ Review Workbook - Impact analysis of risk-based access policies
 ---
 
 # References
+* [Entra ID Protection – Common Microsoft 365 Security Mistakes Series](https://campbell.scot/entra-id-protection-common-microsoft-365-security-mistakes-series/)
+* [New developments in Microsoft Entra ID Protection](https://techcommunity.microsoft.com/t5/microsoft-entra-blog/new-developments-in-microsoft-entra-id-protection/ba-p/4062701)
 * [Advice for incident responders on recovery from systemic identity compromises](https://www.microsoft.com/en-us/security/blog/2020/12/21/advice-for-incident-responders-on-recovery-from-systemic-identity-compromises/)
 * [DEV-0537 criminal actor targeting organizations for data exfiltration and destruction](https://www.microsoft.com/en-us/security/blog/2022/03/22/dev-0537-criminal-actor-targeting-organizations-for-data-exfiltration-and-destruction/)
 * [Token tactics: How to prevent, detect, and respond to cloud token theft](https://www.microsoft.com/en-us/security/blog/2022/11/16/token-tactics-how-to-prevent-detect-and-respond-to-cloud-token-theft/)
