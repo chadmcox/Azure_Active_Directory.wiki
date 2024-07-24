@@ -3,6 +3,8 @@
 * Navigate to the  [Identity Protection Pane](https://portal.azure.com/#blade/Microsoft_AAD_IAM/IdentityProtectionMenuBlade/Overview)
 
 ## Notes
+False positives will clear up as the model recognizes the MFA prompts.  Meaning this is not necessary one concern that has been communicated to me is man in the middle from a proxy may be missed.
+
 Clear all old user risk prior to enabling any user risk based policy:  
 * [Scripts I wrote to help with this](https://github.com/chadmcox/Azure_Active_Directory/tree/master/Identity%20Protection)
 * Old user risk could lead to unexpected behavior when users signs-in.  Ideally all low and medium risk will be cleaned up via script and all high should be reviewed and manually remediated.
