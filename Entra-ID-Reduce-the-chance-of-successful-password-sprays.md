@@ -35,3 +35,4 @@ Identifying and restricting access to PowerShell endpoints that are commonly tar
 * [Password spray investigation](https://learn.microsoft.com/en-us/security/operations/incident-response-playbook-password-spray)
 * [Azure AD and ADFS best practices: Defending against password spray attacks](https://www.microsoft.com/en-us/microsoft-365/blog/2018/03/05/azure-ad-and-adfs-best-practices-defending-against-password-spray-attacks/)
 * [Detect password spray in Azure Identity Protection](https://learn.microsoft.com/en-us/security/operations/incident-response-playbook-password-spray#detect-password-spray-in-azure-identity-protection)
+* [Alert classification for password spray attacks](https://learn.microsoft.com/en-us/defender-xdr/alert-classification-password-spray-attack)
