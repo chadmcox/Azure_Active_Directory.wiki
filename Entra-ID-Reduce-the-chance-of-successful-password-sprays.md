@@ -1,4 +1,4 @@
-## 1. Deploy password protection for on premise accounts for hybrid users
+## 1. Deploy password protection for on premise accounts
 This involves setting up password protection policies that prevent the use of weak or commonly used passwords, which are easily exploited during password spray attacks.
 [link](https://learn.microsoft.com/en-us/entra/identity/authentication/howto-password-ban-bad-on-premises-deploy)
 
