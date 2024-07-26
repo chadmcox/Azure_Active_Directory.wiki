@@ -1,13 +1,37 @@
-1. Deploy password protection for on premise accounts for hybrid users: [link](https://learn.microsoft.com/en-us/entra/identity/authentication/howto-password-ban-bad-on-premises-deploy)
-2. Deploy Identity Protection Risk Based Conditional Access Policies </br>
-   - Enable a Sign-in risk based conditional access policy: [link](https://learn.microsoft.com/en-us/entra/id-protection/howto-identity-protection-configure-risk-policies#sign-in-risk-policy-in-conditional-access) </br>
-   - Enable a user risk based conditional access policy: [link](https://learn.microsoft.com/en-us/entra/id-protection/howto-identity-protection-configure-risk-policies#user-risk-policy-in-conditional-access) </br>
-3. Common Conditional Access policy - Require MFA for all users: [link](https://learn.microsoft.com/en-us/entra/identity/conditional-access/howto-conditional-access-policy-all-users-mfa)
-4. Configure Conditional Access in Microsoft Defender for Endpoint: [link](https://learn.microsoft.com/en-us/defender-endpoint/configure-conditional-access)
-5. Create a device-based Conditional Access policy: [link](https://learn.microsoft.com/en-us/mem/intune/protect/create-conditional-access-intune)
-6. Block legacy authentication with Microsoft Entra Conditional Access: [link](https://learn.microsoft.com/en-us/entra/identity/conditional-access/block-legacy-authentication)
-7. Restrict access to known password spray` d PowerShell endpoints: [link](https://learn.microsoft.com/en-us/schooldatasync/blocking-powershell-for-edu)
+## 1. Deploy password protection for on premise accounts for hybrid users
+This involves setting up password protection policies that prevent the use of weak or commonly used passwords, which are easily exploited during password spray attacks.
+[link](https://learn.microsoft.com/en-us/entra/identity/authentication/howto-password-ban-bad-on-premises-deploy)
 
-Useful resources:
+## 2. Deploy Identity Protection Risk Based Conditional Access Policies
+### Enable a Sign-in risk based conditional access policy
+This policy requires users to complete MFA when a sign-in attempt is deemed risky, such as sign-ins from new devices or locations.
+
+[link](https://learn.microsoft.com/en-us/entra/id-protection/howto-identity-protection-configure-risk-policies#sign-in-risk-policy-in-conditional-access) 
+### Enable a user risk based conditional access policy
+Similar to sign-in risk policies, user risk policies require users to perform actions like password changes or MFA if their account exhibits behaviors indicative of being compromised.
+
+[link](https://learn.microsoft.com/en-us/entra/id-protection/howto-identity-protection-configure-risk-policies#user-risk-policy-in-conditional-access) 
+## 3. Common Conditional Access policy - Require MFA for all users 
+A baseline policy that mandates MFA for all users to reduce the likelihood of unauthorized access.
+
+[link](https://learn.microsoft.com/en-us/entra/identity/conditional-access/howto-conditional-access-policy-all-users-mfa)
+## 4. Configure Conditional Access in Microsoft Defender for Endpoint
+Conditional Access with Defender for Endpoint allows for the evaluation of device risk during the sign-in process, ensuring that only secure devices can access corporate resources.
+
+ [link](https://learn.microsoft.com/en-us/defender-endpoint/configure-conditional-access)
+## 5. Create a device-based Conditional Access policy: 
+This policy restricts access to corporate resources to devices that meet your organization’s compliance standards, such as having up-to-date antivirus software or being managed by your organization.
+
+[link](https://learn.microsoft.com/en-us/mem/intune/protect/create-conditional-access-intune)
+## 6. Block legacy authentication with Microsoft Entra Conditional Access
+Legacy authentication protocols do not support MFA, making them vulnerable to password spray attacks. Blocking these protocols enhances security.
+
+[link](https://learn.microsoft.com/en-us/entra/identity/conditional-access/block-legacy-authentication)
+## 7. Restrict access to known password spray PowerShell endpoints
+Identifying and restricting access to PowerShell endpoints that are commonly targeted in password spray attacks can further protect against unauthorized access attempts.
+
+[link](https://learn.microsoft.com/en-us/schooldatasync/blocking-powershell-for-edu)
+
+## Useful resources:
 * [Password spray investigation](https://learn.microsoft.com/en-us/security/operations/incident-response-playbook-password-spray)
 * [Detect password spray in Azure Identity Protection](https://learn.microsoft.com/en-us/security/operations/incident-response-playbook-password-spray#detect-password-spray-in-azure-identity-protection)
