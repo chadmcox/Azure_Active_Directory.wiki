@@ -2,8 +2,8 @@
 This involves setting up password protection policies that prevent the use of weak or commonly used passwords, which are easily exploited during password spray attacks.
 [link](https://learn.microsoft.com/en-us/entra/identity/authentication/howto-password-ban-bad-on-premises-deploy)
 
-## 2. Deploy Identity Protection Risk Based Conditional Access Policies
-### Enable a Sign-in risk based conditional access policy
+## 2. Deploy Identity Protection risk based conditional access policies
+### Enable a sign-in risk based conditional access policy
 This policy requires users to complete MFA when a sign-in attempt is deemed risky, such as sign-ins from new devices or locations.
 [link](https://learn.microsoft.com/en-us/entra/id-protection/howto-identity-protection-configure-risk-policies#sign-in-risk-policy-in-conditional-access) 
 
@@ -11,19 +11,19 @@ This policy requires users to complete MFA when a sign-in attempt is deemed risk
 Similar to sign-in risk policies, user risk policies require users to perform actions like password changes or MFA if their account exhibits behaviors indicative of being compromised.
 [link](https://learn.microsoft.com/en-us/entra/id-protection/howto-identity-protection-configure-risk-policies#user-risk-policy-in-conditional-access) 
 
-## 3. Common Conditional Access policy - Require MFA for all users 
+## 3. Common conditional access policy - require MFA for all users 
 A baseline policy that mandates MFA for all users to reduce the likelihood of unauthorized access.
 [link](https://learn.microsoft.com/en-us/entra/identity/conditional-access/howto-conditional-access-policy-all-users-mfa)
 
-## 4. Configure Conditional Access in Microsoft Defender for Endpoint
+## 4. Configure conditional access in Microsoft Defender for Endpoint
 Conditional Access with Defender for Endpoint allows for the evaluation of device risk during the sign-in process, ensuring that only secure devices can access corporate resources.
 [link](https://learn.microsoft.com/en-us/defender-endpoint/configure-conditional-access)
 
-## 5. Create a device-based Conditional Access policy: 
+## 5. Create a device-based conditional access policy: 
 This policy restricts access to corporate resources to devices that meet your organization’s compliance standards, such as having up-to-date antivirus software or being managed by your organization.
 [link](https://learn.microsoft.com/en-us/mem/intune/protect/create-conditional-access-intune)
 
-## 6. Block legacy authentication with Microsoft Entra Conditional Access
+## 6. Block legacy authentication with Microsoft Entra conditional access
 Legacy authentication protocols do not support MFA, making them vulnerable to password spray attacks. Blocking these protocols enhances security.
 [link](https://learn.microsoft.com/en-us/entra/identity/conditional-access/block-legacy-authentication)
 
