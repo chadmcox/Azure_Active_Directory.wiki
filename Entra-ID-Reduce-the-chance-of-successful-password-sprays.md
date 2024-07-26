@@ -38,3 +38,4 @@ Identifying and restricting access to PowerShell endpoints that are commonly tar
 * [Alert classification for password spray attacks](https://learn.microsoft.com/en-us/defender-xdr/alert-classification-password-spray-attack)
 * [Protect your business from password sprays with Microsoft DART recommendations](https://www.microsoft.com/en-us/security/blog/2021/10/26/protect-your-business-from-password-sprays-with-microsoft-dart-recommendations/?msockid=148b5dff5a546f7522e349df5b186ed8)
 * [Hunting for Low and Slow Password Sprays Using Machine Learning](https://techcommunity.microsoft.com/t5/microsoft-sentinel-blog/hunting-for-low-and-slow-password-sprays-using-machine-learning/ba-p/3592052)
+* [Your Pa$$word doesn't matter](https://techcommunity.microsoft.com/t5/microsoft-entra-blog/your-pa-word-doesn-t-matter/ba-p/731984?country=bg&culture=bg-bg)
