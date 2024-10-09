@@ -5,6 +5,7 @@
 * [Azure AD Enterprise Applications](https://github.com/chadmcox/Azure_Active_Directory/wiki/Azure-AD-Enterprise-Applications)
 * [Azure AD Conditional Access Policies](https://github.com/chadmcox/Azure_Active_Directory/wiki/Azure-AD-Conditional-Access-Policies)
 * [Entra ID Identity Protection](https://github.com/chadmcox/Azure_Active_Directory/wiki/Entra-ID-Protection)
+* [Entra ID Password Spray](https://github.com/chadmcox/Azure_Active_Directory/wiki/Entra-ID-Password-Spray)
 * [Azure AD Multi Factor Authentication](https://github.com/chadmcox/Azure_Active_Directory/wiki/Azure-AD-Multi-Factor-Authentication)
 * [Azure AD Self Service Password Reset](https://github.com/chadmcox/Azure_Active_Directory/wiki/Azure-AD-Self-Service-Password-Reset)
 
