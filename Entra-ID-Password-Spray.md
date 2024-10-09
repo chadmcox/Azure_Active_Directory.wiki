@@ -10,3 +10,4 @@
 * [Azure AD and ADFS best practices: Defending against password spray attacks](https://www.microsoft.com/en-us/microsoft-365/blog/2018/03/05/azure-ad-and-adfs-best-practices-defending-against-password-spray-attacks/?msockid=148b5dff5a546f7522e349df5b186ed8)
 * [Hunting for Low and Slow Password Sprays Using Machine Learning](https://techcommunity.microsoft.com/t5/microsoft-sentinel-blog/hunting-for-low-and-slow-password-sprays-using-machine-learning/ba-p/3592052)
 * [Spray 365: A New Twist On Office 365 Password Spraying](https://www.depthsecurity.com/blog/spray-365-a-new-twist-on-office-365-password-spraying/)
+* [Midnight Blizzard: Guidance for responders on nation-state attack](https://www.microsoft.com/en-us/security/blog/2024/01/25/midnight-blizzard-guidance-for-responders-on-nation-state-attack/?msockid=148b5dff5a546f7522e349df5b186ed8)
