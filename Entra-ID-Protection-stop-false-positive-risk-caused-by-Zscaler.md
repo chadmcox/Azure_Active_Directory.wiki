@@ -1,5 +1,7 @@
 _**False positives will clear up as the model recognizes the MFA prompts.  Meaning this is not necessary, one concern that has been communicated to me is man in the middle from a proxy may be missed.**_
 
+Also it is recommended by Zscaler to consider doing a direct to the Microsoft M365 logon urls so that the appropriate conditional access policy is applied.  [best practices for microsoft365 and zscaler](https://www.zscaler.com/resources/white-papers/best-practices-for-microsoft365-and-zscaler.pdf)
+
 But maybe you are concerned with the volume of false positives.
 
 If you are reading this your organization probably has a conditional access policy in place that only requires multifactor authentication from untrusted networks.  The issue is when an organization leverages solutions like ZScaler or Umbrella it looks like the user is traveling all over the United  States or World.  Unfortunately Entra ID Protection struggles with this and usually starts flagging the sign-in risk which could end up either blocking the user or repeatedly prompts the user to provide MFA and if you trust the location the MFA requirement usually goes away, which makes it seem like not a good solution.
