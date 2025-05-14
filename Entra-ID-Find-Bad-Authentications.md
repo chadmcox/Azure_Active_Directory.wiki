@@ -35,6 +35,7 @@ However, it has limitations:
 * It's not ideal for interactive or high-trust enterprise apps because it doesn't support device compliance or strong identity signals.
 * It's user-friendly but less auditable, making governance harder.
 * There’s no way to tie the token to the requesting device, so it's not suitable for scenarios where device identity or posture is critical.
+
 Microsoft recommends using interactive flows with broker support (like Authorization Code with PKCE) whenever possible for enterprise and security-sensitive apps.
 
 * Run this in log analytics where the Entra signinlogs and non interactive logs are stored.
