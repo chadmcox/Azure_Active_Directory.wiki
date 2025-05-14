@@ -1,5 +1,7 @@
 ## Legacy Authentication
 
+Legacy authentication protocols like POP, IMAP, SMTP, and older Office clients don't support modern security features such as multi-factor authentication (MFA), conditional access, or risk-based policies in Microsoft Entra. These outdated protocols create significant security gaps, making it easier for attackers to exploit credentials through brute-force or phishing attacks. Since they bypass Entra ID Protection signals, legacy authentication is a major vector for compromised sign-ins. Disabling it is a key step in reducing risk and enforcing modern, secure access controls.
+
 * Run this in log analytics where the Entra signinlogs and non interactive logs are stored.
 
 ```
