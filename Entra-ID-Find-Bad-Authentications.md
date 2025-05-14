@@ -17,6 +17,8 @@ union SigninLogs, AADNonInteractiveUserSignInLogs
 
 ## ROPC
 
+ROPC is a legacy authentication flow where users enter their credentials directly into the client app, bypassing modern authentication features like MFA, conditional access, and identity protection signals. Since the password is handled by the app, it increases the risk of credential theft or misuse. ROPC also lacks support for modern security features like device compliance or strong user signals, making it difficult to enforce zero trust principles. Microsoft recommends avoiding ROPC and using interactive, brokered flows instead—especially in security-conscious environments.
+
 * Run this in log analytics where the Entra signinlogs and non interactive logs are stored.
 
 ```
@@ -27,6 +29,13 @@ union SigninLogs, AADNonInteractiveUserSignInLogs
 ```
 
 ## Device Code
+
+The Device Code flow is designed for devices without browsers (e.g., smart TVs, command-line tools). It prompts users to authenticate on a separate device, which does support MFA and conditional access, unlike ROPC. That makes it more secure than ROPC and legacy auth.
+However, it has limitations:
+* It's not ideal for interactive or high-trust enterprise apps because it doesn't support device compliance or strong identity signals.
+* It's user-friendly but less auditable, making governance harder.
+* There’s no way to tie the token to the requesting device, so it's not suitable for scenarios where device identity or posture is critical.
+Microsoft recommends using interactive flows with broker support (like Authorization Code with PKCE) whenever possible for enterprise and security-sensitive apps.
 
 * Run this in log analytics where the Entra signinlogs and non interactive logs are stored.
 
