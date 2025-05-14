@@ -25,3 +25,13 @@ union SigninLogs, AADNonInteractiveUserSignInLogs
 ```
 
 ## Device Code
+
+* Run this in log analytics where the Entra signinlogs and non interactive logs are stored.
+
+```
+let excludeapps = pack_array("Windows Sign In","Microsoft Authenticator App","Microsoft Authentication Broker","Microsoft Account Controls V2","Microsoft Intune Company Portal","Microsoft Mobile Application Management");
+union SigninLogs, AADNonInteractiveUserSignInLogs
+| where TimeGenerated >= ago(14d) and AppDisplayName !in (excludeapps) and HomeTenantId == ResourceTenantId and ResultType == 0
+| where AuthenticationProtocol=="deviceCode"
+| project TimeGenerated, UserPrincipalName,ResultType, ResultDescription,UserAgent, IPAddress, Location,AppDisplayName,ResourceDisplayName, AuthenticationProtocol, AuthenticationRequirement 
+```
