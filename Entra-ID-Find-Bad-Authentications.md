@@ -2,7 +2,7 @@
 
 * Run this in log analytics where the Entra signinlogs and non interactive logs are stored.
 
-`
+```
 union SigninLogs, AADNonInteractiveUserSignInLogs
 | where TimeGenerated > ago(14d) and ResultType == 0
 | extend ClientAppUsed = iff(isempty(ClientAppUsed) == true, "Unknown", ClientAppUsed)  
@@ -10,7 +10,7 @@ union SigninLogs, AADNonInteractiveUserSignInLogs
 | where isLegacyAuth == "Yes"
 | distinct Category,UserDisplayName, UserPrincipalName=tolower(UserPrincipalName), AppDisplayName, ClientAppUsed, isLegacyAuth, UserAgent
 | project  Category,UserDisplayName, UserPrincipalName=tolower(UserPrincipalName), AppDisplayName, ClientAppUsed, isLegacyAuth, UserAgent
-`
+```
 
 
 ## ROPC
