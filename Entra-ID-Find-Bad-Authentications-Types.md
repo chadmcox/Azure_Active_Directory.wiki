@@ -2,7 +2,7 @@
 
 Legacy authentication protocols like POP, IMAP, SMTP, and older Office clients don't support modern security features such as multi-factor authentication (MFA), conditional access, or risk-based policies in Microsoft Entra. These outdated protocols create significant security gaps, making it easier for attackers to exploit credentials through brute-force or phishing attacks. Since they bypass Entra ID Protection signals, legacy authentication is a major vector for compromised sign-ins. Disabling it is a key step in reducing risk and enforcing modern, secure access controls.
 
-[Block legacy authentication with Conditional Access](https://learn.microsoft.com/en-us/entra/identity/conditional-access/policy-block-legacy-authentication)
+[Conditional Access Policy: Block legacy authentication with Conditional Access](https://learn.microsoft.com/en-us/entra/identity/conditional-access/policy-block-legacy-authentication)
 
 * Run this in log analytics where the Entra signinlogs and non interactive logs are stored.
 
@@ -40,7 +40,7 @@ However, it has limitations:
 
 Microsoft recommends using interactive flows with broker support (like Authorization Code with PKCE) whenever possible for enterprise and security-sensitive apps.
 
-[Device code flow policies](https://learn.microsoft.com/en-us/entra/identity/conditional-access/policy-block-authentication-flows)
+[Conditional Access Policy: Device code flow policies](https://learn.microsoft.com/en-us/entra/identity/conditional-access/policy-block-authentication-flows)
 
 * Run this in log analytics where the Entra signinlogs and non interactive logs are stored.
 
